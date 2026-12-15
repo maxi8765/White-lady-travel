@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en-AU">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Turtleman 33 | In the Land of the Incas</title>
+<style>
+*{box-sizing:border-box}
+body{height:100vh;height:100dvh;margin:0;display:flex;flex-direction:column;color:#19372f;background:#fffdf7;font:16px/1.45 Arial,sans-serif}
+header{display:flex;gap:12px 24px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:13px clamp(14px,4vw,50px);border-bottom:1px solid #c5c5b7}
+h1{font:normal clamp(20px,3vw,28px)/1.2 Georgia,serif;margin:0}
+a{color:#19372f;text-underline-offset:4px}
+nav{display:flex;gap:22px;align-items:center}
+#save{background:#19372f;color:white;padding:9px 14px;text-decoration:none}
+main{margin:auto;text-align:center;padding:12px 18px}
+img{max-height:52vh;width:auto;max-width:90%}
+object{flex:1;width:100%;min-height:0;border:0}
+[hidden]{display:none}
+</style>
+<header>
+<h1>Turtleman 33 · In the Land of the Incas</h1>
+<nav><a href="../../#archive">All comics</a><a id="save" download="Issue_33.pdf" hidden>Download PDF</a></nav>
+</header>
+<main id="wait">
+<img src="cover.webp" alt="Turtleman at Machu Picchu">
+<p id="message" role="status">Opening the 37-page PDF…</p>
+<noscript>Enable JavaScript to open the PDF.</noscript>
+</main>
+<script>
+async function assemblePDF() {
+  const files = Array.from({length: 6}, (_, n) => 'Issue_33.pdf.part' + String(n).padStart(2, '0'))
+  const parts = await Promise.all(files.map(async file => {
+    const response = await fetch(file)
+    if (!response.ok) throw new Error('Missing PDF part')
+    return response.arrayBuffer()
+  }))
+  const pdf = new Blob(parts, {type: 'application/pdf'})
+  if (pdf.size !== 17282847) throw new Error('Incorrect PDF size')
+  if (window.crypto && crypto.subtle) {
+    const digest = new Uint8Array(await crypto.subtle.digest('SHA-256', await pdf.arrayBuffer()))
+    const sha = Array.from(digest, b => b.toString(16).padStart(2, '0')).join('')
+    if (sha !== '098c09c983f2de1bc8596137036bfa7da8a590a10e8578e2010dabc6bef51895') throw new Error('PDF checksum mismatch')
+  }
+  return pdf
+}
+async function openIssue() {
+  const url = URL.createObjectURL(await assemblePDF())
+  const page = Number(new URLSearchParams(location.hash.slice(1)).get('page')) || 1
+  const save = document.getElementById('save')
+  save.href = url
+  save.hidden = false
+  if (navigator.pdfViewerEnabled === false) {
+    document.getElementById('message').textContent = 'Select Download PDF to open the comic in your PDF reader.'
+    return
+  }
+  const reader = document.createElement('object')
+  reader.type = 'application/pdf'
+  reader.data = url + '#page=' + Math.min(37, Math.max(1, Math.floor(page)))
+  reader.setAttribute('aria-label', 'Turtleman issue 33')
+  reader.textContent = 'Select Download PDF to open the comic in your PDF reader.'
+  document.getElementById('wait').hidden = true
+  document.body.appendChild(reader)
+}
+openIssue().catch(() => {
+  document.getElementById('message').textContent = 'The PDF could not be loaded. Reload this page or select All comics to read the individual pages.'
+})
+</script>
+</html>

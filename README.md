@@ -14,3 +14,15 @@ From the repository root run `python3 -m http.server 8000` and open [localhost:8
 * Comic descriptions are in `archive.js`, the page search index is in `pages.js` and the artwork is in `trips/`.
 
 The site can be served from the root of a static host. This is a standalone copy. Changes here do not automatically update the separately hosted ChatGPT Site.
+
+## Original issue 33 PDF
+
+The 37 pages load directly as images in the comic viewer. For the original PDF, `trips/33/Issue_33.html` loads six parts in order and presents the complete file for reading or downloading. Serve the site over HTTP or HTTPS so the browser can fetch them.
+
+To restore the original file locally from a checkout, run this command from the repository root.
+
+```sh
+cat trips/33/Issue_33.pdf.part0[0-5] > Issue_33.pdf
+```
+
+The SHA-256 of the original 17,282,847-byte file is `098c09c983f2de1bc8596137036bfa7da8a590a10e8578e2010dabc6bef51895`.
