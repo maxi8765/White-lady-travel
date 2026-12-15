@@ -113,3 +113,20 @@ article h3{clear:both}
 @media(max-width:860px){.columns{gap:4%}.dispatch .plan{padding-inline:17px}.dispatch .plan section p{font-size:15px}.dispatch .plan section a{font-size:20px}}
 @media(max-width:730px){.columns{display:block;margin-top:18px}.dispatch .plan{padding:0 16px 17px}.dispatch .plan section{padding:15px 0}.dispatch .plan section p{font-size:16px}.dispatch .diary{font-size:29px}.dispatch{padding:30px 0 38px}.dispatch .prose{margin-top:24px}.dispatch .byline small{font-size:11px;max-width:74%}.dispatch .byline{margin-bottom:10px}#quick{font-size:13px;bottom:8px}#quick select{padding-left:12px;padding-right:30px;background-position:right 10px center}#quick a,#quick button{padding:14px}.modes{gap:6px}.dispatch h2{font-size:35px}.dispatch .plan .ask p{font-size:18px!important}}
 @media(max-width:390px){.modes button{font-size:11.3px}.modes{gap:3px}#quick{font-size:12px}}
+.shortlabel{display:none}
+.stay{font-family:Arial,sans-serif;margin-top:17px;border-left:3px solid var(--red);padding:1px 0 1px 16px}
+.stay strong{display:block;font:bold 21px/1.18 Georgia,serif;letter-spacing:-.42px}
+.stay .facts{font-size:14px;color:#44584f;padding:6px 0 8px;line-height:1.45}
+.stay .past{display:block;font-size:13px;color:#52635a;margin:11px 0 3px}
+.dispatch .plan section .stay small,.airEntry .stay small{font-size:11px;line-height:1.5;letter-spacing:1.3px;margin:0 0 6px}
+.dispatch .plan section .stay .staylink,.airEntry .staylink{display:inline-block;font:bold 14px/1.4 Arial,sans-serif;letter-spacing:normal;text-decoration:underline;text-underline-offset:3px;color:#943920;margin:10px 0 3px}
+.dispatch .plan section .stay .staylink:hover,.airEntry .staylink:hover{color:#18372f}
+.airEntry{border-top:1px solid var(--rule);padding:30px 0;display:grid;grid-template-columns:35% 1fr;gap:6%;align-items:start}
+.airEntry h3{font-size:clamp(27px,2.5vw,39px);margin-bottom:14px}
+.airEntry small{margin-top:0;line-height:1.45}
+.airEntry .stay:first-child{margin-top:0}
+.airEntry .stay+.stay{margin-top:25px}
+.airEntry p{font:16px/1.46 Arial,sans-serif;margin:0;max-width:43em}
+.alsoAir{display:block;color:var(--red);font:14px/1.45 Arial;margin-top:7px}
+@media(max-width:850px){.modes{gap:14px}.modes button{font-size:14px}}
+@media(max-width:730px){.airEntry{display:block;padding:24px 0}.airEntry h3{margin:0 0 3px}.airEntry .underline{font-size:14px;margin-bottom:20px}.longlabel{display:none}.shortlabel{display:inline}.modes{gap:5px;justify-content:space-between;flex-wrap:wrap}.modes button{font-size:14px}.modes #clear{padding-block:7px;flex-basis:100%;text-align:left}.stay{padding-left:12px}.stay strong{font-size:20px}.stay .facts{font-size:13px}}

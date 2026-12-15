@@ -82,6 +82,15 @@ const guides=[
    89,
    75,
    80
+  ],
+  "stays": [
+   {
+    "name": "Rumi Wasi Inn – Stone House",
+    "area": "Ollantaytambo",
+    "room": "1469725882005834964",
+    "details": "4 guests · 2 bedrooms · 2 bathrooms",
+    "tip": "I’d keep this house as a base in the Sacred Valley and take one small bag on the train for the night at Machu Picchu."
+   }
   ]
  },
  {
@@ -90,7 +99,7 @@ const guides=[
   "place": "Lima",
   "title": "Which pisco sour?",
   "h": "Barranco, Lima",
-  "hd": "Choose an apartment near the clifftop parks in Barranco for mornings with an ocean view. I’d trade a second bedroom for a balcony here.",
+  "hd": "For the sea view I’d choose a place on the Barranco cliffs. Check that the terrace belongs to the flat, especially if it’s the photograph that’s sold you the place.",
   "f": "Isolina, Barranco",
   "fd": "Start with one slow-cooked main to share. Ask how many it feeds before committing to a second.",
   "a": "Puente de los Suspiros, Barranco",
@@ -102,6 +111,15 @@ const guides=[
    104,
    99,
    98
+  ],
+  "stays": [
+   {
+    "name": "A unique tower with sea and park view",
+    "area": "Barranco, Lima",
+    "room": "815435261887655330",
+    "details": "4 guests · 2 bedrooms · 2½ bathrooms",
+    "tip": "The living room opens onto a rooftop terrace overlooking the Pacific. I’d have breakfast up there and leave the hot tub for sunset."
+   }
   ]
  },
  {
@@ -162,22 +180,40 @@ const guides=[
   "ad": "Collect the car in Sarandë, spend a night in the old town and walk up to the castle before the day trippers arrive.",
   "t": "Can you send a pin for the car park and meet us there? The pin for the front door is no use to a driver.",
   "body": "Santa Room, Old Bazaar. Our host collected us on foot for the last fifty metres, which were almost vertical.¶At Odaja the waiter brought stuffed peppers, qifqi and yoghurt. I would have ordered another plate of the rice balls if I’d known the walk home was all uphill.¶We picked up a car at the port in Sarandë. By Gjirokastër I had worked out that a blue line on a phone can represent a road, a staircase or somebody’s front verandah.¶A man on a chair indicated that we should reverse. Another man came out of his shop to assist. A third went inside and fetched a cushion for the first man.¶We left the car where they told us. In the morning the three of them were there again. I think they were interested to see how we were going to get it out.",
-  "comic": 31
+  "comic": 31,
+  "stays": [
+   {
+    "name": "Santa Room – Old Bazaar Center",
+    "area": "Gjirokastër",
+    "room": "971676527563034790",
+    "details": "3 guests · 1 bedroom · 2 beds",
+    "tip": "I’d choose it for dinner in the bazaar and a morning at the castle. Ask for the parking pin before driving up the hill."
+   }
+  ]
  },
  {
   "date": "202609",
   "country": "Greece",
   "place": "Corfu",
   "title": "The blue scooter",
-  "h": "Kassiopi, Corfu",
-  "hd": "Base yourself a lane back from the harbour in Kassiopi for swimming and dinner on foot. A self-contained place like Sunny Nest suits a longer stay.",
+  "h": "Corfu Old Town, Greece",
+  "hd": "I’d stay at Sunny Nest in the old town and head up to Kassiopi for a swim and lunch. That leaves the evening free for a walk to dinner.",
   "f": "Kassiopi Harbour, Corfu",
   "fd": "Pick a harbour taverna with sardines on the board. Ask the price by weight before agreeing to a whole fish.",
   "a": "Bataria Beach, Kassiopi",
   "ad": "Walk round the headland to Bataria, have a swim and come back for a late lunch. Take shoes you can wear on pebbles.",
   "t": "How far is the walk back uphill from the beach and is there somewhere to park?",
   "body": "Sunny Nest. There was a line for wet bathers behind the lemon tree and somebody had thoughtfully left pegs.¶We ate grilled sardines at a little taverna on the harbour at Kassiopi. The owner split the last lemon between us and the table behind.¶Ian and I arrived on the island from opposite directions. He had already hired a scooter and acquired a quite detailed knowledge of what a second scooter would cost if I refused to get on the first.¶By Kassiopi I was very happy with the arrangement. We swam, had lunch and came back to a car park full of identical blue scooters.¶I recognised ours by the elastic band I’d put round the broken latch on the basket. Ian was impressed. I let him think it was the only one I’d tried.",
-  "comic": 31
+  "comic": 31,
+  "stays": [
+   {
+    "name": "Sunny Nest",
+    "area": "Corfu Old Town",
+    "room": "1485278733310142779",
+    "details": "3 guests · 1 bedroom · 1 bed listed",
+    "tip": "You can walk out for dinner in the old town. If there are three of you, establish exactly where the third person sleeps."
+   }
+  ]
  },
  {
   "date": "202609",
@@ -349,15 +385,24 @@ const guides=[
   "country": "Australia",
   "place": "Adelaide & Mount Pleasant",
   "title": "The cottage with the good knives",
-  "h": "Plum Cottage, Mount Pleasant South Australia",
-  "hd": "I’d take a cottage with a proper kitchen and do the food shopping in Adelaide on the way out.",
+  "h": "Plum Cottage, McLaren Vale",
+  "hd": "Buy supplies at Adelaide Central Market on the way to McLaren Vale. I’d keep Mount Pleasant for a separate drive through the hills.",
   "f": "Adelaide Central Market",
   "fd": "Assemble a picnic of local cheese, bread and smallgoods. Go before leaving town and check market days.",
   "a": "Mount Pleasant Farmers Market, South Australia",
   "ad": "Plan a Saturday around the farmers market and a slow drive through the hills.",
   "t": "What’s already in the pantry and how late can we collect the keys if we stop for groceries?",
-  "body": "Plum Cottage in Mount Pleasant. There was a chopping board the size of a school desk and a drawer of properly sharp knives.¶At Adelaide Central Market we bought cheese, peaches and enough salami to make a respectable lunch. We had eaten most of it by the car.¶I arrived in Adelaide two days before the boys. By the time they joined me I’d inspected the market, made friends with a cheese man and established that we would need a much bigger fridge.¶At the cottage I sliced the last peach very thinly and laid it on a plate with the cheese. Ian looked at the arrangement and asked if we were expecting somebody.¶We were. The rest of the family turned up with a second lot of everything we’d bought at the market. I got the big board out again.",
-  "comic": 12
+  "body": "Plum Cottage in McLaren Vale. There was a chopping board the size of a school desk and a drawer of properly sharp knives.¶At Adelaide Central Market we bought cheese, peaches and enough salami to make a respectable lunch. We had eaten most of it by the car.¶I arrived in Adelaide two days before the boys. By the time they joined me I’d inspected the market, made friends with a cheese man and established that we would need a much bigger fridge.¶At the cottage I sliced the last peach very thinly and laid it on a plate with the cheese. Ian looked at the arrangement and asked if we were expecting somebody.¶We were. The rest of the family turned up with a second lot of everything we’d bought at the market. I got the big board out again.",
+  "comic": 12,
+  "stays": [
+   {
+    "name": "Plum Cottage",
+    "area": "McLaren Vale",
+    "room": "25432085",
+    "details": "6 guests · 3 bedrooms · Garden and verandah",
+    "tip": "I’d book this one for a family lunch on the verandah. The Shiraz Trail is close enough to make hiring bikes worthwhile."
+   }
+  ]
  },
  {
   "date": "202603",
@@ -417,7 +462,16 @@ const guides=[
   "ad": "Hire bikes for a morning circuit. Allow time to get off and push on the sandy bits and finish on the west coast for sunset.",
   "t": "How far is the bungalow from the boat landing on foot and how close is the nearest late-night bar?",
   "body": "A three-bedroom villa in Legian, then a little bungalow at My Gili Paradise with a sandy path to the door.¶Our favourite dinner was corn cooked over charcoal on Gili T. The boy brushed it with chilli butter and gave Viv the brush to do his own.¶There were three bedrooms in the villa and a small boy asleep sideways in our bed. I lay awake listening to the fireworks and mentally dividing the nightly rate by the number of rooms in use.¶At Trans Studio we spent an entire afternoon indoors on a tropical island. Two days later, on another tropical island, Viv spent an entire afternoon digging a channel from a puddle to the sea.¶He went down before breakfast to check on it. The tide had done a beautiful job of the last metre.",
-  "comic": 5
+  "comic": 5,
+  "stays": [
+   {
+    "name": "3BR Villa at Legian",
+    "area": "Legian, Bali",
+    "room": "19915695",
+    "details": "7 guests · 3 bedrooms · 4 beds · Pool",
+    "tip": "Three bedrooms are handy when the grandparents come too. Ask for a photo of the pool access from the living area before booking with small children."
+   }
+  ]
  },
  {
   "date": "2026",
@@ -492,7 +546,16 @@ const guides=[
   "ad": "Ask for a short, guided ride in the foothills and leave time to stop for views on the road to Santiago.",
   "t": "How long are we in the saddle and can a beginner turn back with a guide?",
   "body": "The man asked me to describe my riding ability. I told him I could get on a stationary horse from a reasonably high step. He nodded and brought me precisely the right horse.¶At the end of the ride the horse went straight back to the step. I’d have paid extra for that.",
-  "comic": 6
+  "comic": 6,
+  "stays": [
+   {
+    "name": "Apartment in Providencia, Costanera Center",
+    "area": "Santiago, Chile",
+    "room": "1075430679174193247",
+    "details": "4 guests · 2 bedrooms · 3 beds",
+    "tip": "Our booking called it Departamento E, Casa Cardoch. It’s an attic apartment with lift access, which I’d appreciate after the drive over the Andes."
+   }
+  ]
  },
  {
   "date": "202512",
@@ -515,14 +578,23 @@ const guides=[
   "place": "Buenos Aires",
   "title": "Three addresses in one city",
   "h": "Hilton Buenos Aires",
-  "hd": "Use Puerto Madero for conference days. Move to an apartment in Recoleta if you want neighbourhood cafés on the doorstep.",
+  "hd": "Use Puerto Madero for the conference. For the rest of the trip I’d take an apartment opposite the market in San Telmo.",
   "f": "El Preferido de Palermo",
   "fd": "Book lunch and share a milanesa. Leave room for an ice cream on the walk back.",
   "a": "Recoleta Cemetery",
   "ad": "Spend a morning in Recoleta, then head to Palermo for a long lunch and a look at the shops.",
   "t": "Can I leave a suitcase with you between the apartment checkout and hotel check-in?",
   "body": "I went from a shared flat to the Hilton and then back to a flat. By the third move I could have given a talk on accommodation in Buenos Aires.¶The only thing I left behind was a half bottle of wine. I considered a fourth move.",
-  "comic": 6
+  "comic": 6,
+  "stays": [
+   {
+    "name": "Art&Design in Historic Center",
+    "area": "San Telmo, Buenos Aires",
+    "room": "48458709",
+    "details": "3 guests · 2 bedrooms · 1 bathroom",
+    "tip": "The apartment is opposite San Telmo Market. I’d choose it for a weekend of browsing and eating, then ask about the stairs to the third floor."
+   }
+  ]
  },
  {
   "date": "202509",
@@ -537,7 +609,23 @@ const guides=[
   "ad": "Walk by the river in Kyoto after the market. Leave a whole Tokyo day free if you’re doing Disney.",
   "t": "Can you send a photo of the parking entrance and the maximum vehicle width?",
   "body": "Our Kyoto host asked us to look for a ring a previous guest had lost. Viv went over the house on his hands and knees.¶We found a coin, a hairpin and the back of an earring. I sent a photograph of the collection. The host knew who owned the earring.",
-  "comic": null
+  "comic": null,
+  "stays": [
+   {
+    "name": "PDO Inn Sangenjaya Art Residence",
+    "area": "Tokyo",
+    "room": "985734923911238494",
+    "details": "9 guests · 3 bedrooms · 1 bathroom",
+    "tip": "It’s a short walk to Sangenjaya station. I’d work out the morning shower arrangements before inviting all nine people."
+   },
+   {
+    "name": "Chiyonoya",
+    "area": "Higashiyama, Kyoto",
+    "room": "37606568",
+    "details": "9 guests · 3 bedrooms · 2 bathrooms",
+    "tip": "For me the draw is the garden-facing bath in this traditional Kyoto townhouse. Check who is happy sleeping on a futon."
+   }
+  ]
  },
  {
   "date": "202508",
@@ -612,7 +700,16 @@ const guides=[
   "ad": "Book one exhibition and leave the rest of the day for a river walk and the playground at Birrarung Marr.",
   "t": "Can we leave and come back on the same exhibition ticket?",
   "body": "I offered Viv a choice between an exhibition and a tram ride. He studied the map, selected the exhibition furthest away and asked whether we could change trams twice.¶I’d underestimated the appeal of public transport.",
-  "comic": null
+  "comic": null,
+  "stays": [
+   {
+    "name": "Fun and Cheeky 70s Styled City Apartment",
+    "area": "Melbourne",
+    "room": "736328324587806372",
+    "details": "8 guests · 3 bedrooms · 2 bathrooms",
+    "tip": "Six beds make this useful for two families travelling together. I’d ask for the bedroom layout before the children allocate themselves a room each."
+   }
+  ]
  },
  {
   "date": "2025",
@@ -732,7 +829,16 @@ const guides=[
   "ad": "Walk up to the viewpoint before sunset. Keep the morning free for snorkelling with a local guide.",
   "t": "Is the room on the beach side of the road and do you provide reef shoes in children’s sizes?",
   "body": "I asked for breakfast as close to the beach as possible. The first wave shifted my left thong several metres along the shore.¶Our waiter moved the table back a little and brought me the thong on his tray.",
-  "comic": null
+  "comic": null,
+  "stays": [
+   {
+    "name": "YuraAmed Villa 2",
+    "area": "Amed, Bali",
+    "room": "1144713077391036583",
+    "details": "4 guests · 2 bedrooms · 2 bathrooms · Pool",
+    "tip": "I’d go for this one with another couple. A bathroom each and a pool back at the house make the walk from the beach quite acceptable."
+   }
+  ]
  },
  {
   "date": "202406",
@@ -1137,7 +1243,16 @@ const guides=[
   "ad": "Walk the coast towards Tamarama in the morning and finish by the baths at Bronte.",
   "t": "How many steps are there from the park to our front gate with a tired child?",
   "body": "On the way down Viv ran ahead of us counting the stairs. On the way up he suggested I carry him.¶I asked him how many steps there were. He said he’d stopped counting when he got to a lot.",
-  "comic": null
+  "comic": null,
+  "stays": [
+   {
+    "name": "Bronte Beach Views by The Scout Group",
+    "area": "Bronte, Sydney",
+    "room": null,
+    "details": "Whole apartment · 3 beds",
+    "tip": "I’d ask for the number of stairs on the way back from the beach. The view from the living room only tells you half the story."
+   }
+  ]
  },
  {
   "date": "202001",
@@ -1152,7 +1267,16 @@ const guides=[
   "ad": "Check visiting hours then combine the palace with a late walk along the riverfront.",
   "t": "Can you send the address in Khmer, a photograph of the entrance and a map pin that all agree?",
   "body": "The address of our hotel didn’t match the map. Ian was at a truck stop trying to tell a tuk-tuk driver where to take him.¶I sent a picture of the front door. The driver recognised the building opposite.",
-  "comic": null
+  "comic": null,
+  "stays": [
+   {
+    "name": "TeaHouse Hotel – Two Bedroom Suite",
+    "area": "Phnom Penh",
+    "room": null,
+    "details": "Hotel suite · 2 bedrooms",
+    "tip": "Send the driver a photograph of the entrance. Our booking and the map disagreed about the address."
+   }
+  ]
  },
  {
   "date": "202001",
@@ -1242,7 +1366,16 @@ const guides=[
   "ad": "Catch a ferry to Circular Quay. For the return I’d time it so the light is still on the bridge.",
   "t": "Which ferry wharf do you mean when you say it’s a five-minute walk?",
   "body": "The second time we stayed in Balmain I went straight to the bakery I’d liked in November. The woman asked if I wanted the usual.¶I’d been away four weeks. I began to wonder how many times I’d been in there the first weekend.",
-  "comic": null
+  "comic": null,
+  "stays": [
+   {
+    "name": "Luxurious Renovated Home in East Balmain with Garden",
+    "area": "Balmain East, Sydney",
+    "room": null,
+    "details": "Whole home · Garden",
+    "tip": "I’d look for a garden again, particularly with a child who has had quite enough of sitting on a plane."
+   }
+  ]
  },
  {
   "date": "201810",
@@ -1258,6 +1391,30 @@ const guides=[
   "t": "Can we use a shower before leaving for the overnight flight via Singapore?",
   "body": "I put Viv to bed on the plane, declined dinner and skipped the film. We treated it like any other night at home.¶It worked beautifully until somebody came down the aisle offering me a hot breakfast in what I considered the middle of the night.",
   "comic": null
+ },
+ {
+  "date": "201810",
+  "country": "Australia",
+  "place": "Eltham, Melbourne",
+  "title": "The bedroom inspection",
+  "h": "Eltham, Victoria",
+  "hd": "I’d choose Eltham for a few days among the gardens and galleries north-east of Melbourne. For meetings in the city I’d stay closer in.",
+  "f": "Second Home, Eltham",
+  "fd": "Have a late breakfast in the old factory on Brougham Street. I’d leave time for a second coffee.",
+  "a": "Montsalvat, Eltham",
+  "ad": "Allow a couple of hours to walk through the buildings and gardens at Montsalvat. Check the exhibition calendar and admission times before setting out.",
+  "t": "Is there a step up to the bed and can we get in on both sides?",
+  "body": "I’d been told the bedroom was in a nook. I have learnt that a nook can be anything from a perfectly good bedroom without a door to a shelf with a mattress.¶I climbed in to see how difficult it would be to get out in the middle of the night. When Ian came looking for me forty minutes later I was still conducting the inspection.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "Cosy, Creative and Central – Eltham",
+    "area": "Eltham, Victoria",
+    "room": "19040009",
+    "details": "2 guests · Studio · Kitchen and garden",
+    "tip": "The booking called it Modern, Self Contained and Central. The studio has its own entrance and a small step up to the bed."
+   }
+  ]
  },
  {
   "date": "201809",
@@ -1317,22 +1474,47 @@ const guides=[
   "ad": "Start on the flatter streets around the Mission. Give the children a long stop at the playground.",
   "t": "Is there a travel cot with a mattress and sheet or do we need to bring our own?",
   "body": "I’d been asking about a portacot on Church Street for weeks. When we arrived I set it up and showed Viv his bed.¶He applauded, threw his bear in and went to sleep on me.",
-  "comic": null
+  "comic": null,
+  "stays": [
+   {
+    "name": "Live like you own Church Street in SF",
+    "area": "San Francisco",
+    "room": "23150717",
+    "details": "2 guests listed · 1 bedroom · 2 beds",
+    "tip": "It’s handy for Dolores Park. The listing now says two guests, so check the policy on babies and cots before making family plans."
+   }
+  ]
  },
  {
   "date": "201805",
   "country": "Australia",
   "place": "Sydney with a baby",
   "title": "The garden or the loft?",
-  "h": "Paddington, Sydney",
-  "hd": "I’d take the garden apartment over a loft while travelling with a pram. Check the steps from the street before deciding.",
+  "h": "Ultimo, Sydney",
+  "hd": "I’d choose Ultimo for a short city stay with a pram. A garden flat and a loft made for two very different weekends.",
   "f": "Paddington Markets, Sydney",
   "fd": "Have lunch at the stalls on a Saturday and let each adult browse alone for ten minutes.",
   "a": "Centennial Park, Sydney",
   "ad": "Take the pram for a circuit of the ponds, then walk back through the terraces.",
   "t": "Are the bedroom and bathroom on the same level and can I wheel the pram inside?",
   "body": "In May we had a garden. In July we had a loft. Both were described as ideal for a young family.¶I developed a new appreciation of a bedroom on the same floor as the teaspoons, kettle and baby bottles.",
-  "comic": null
+  "comic": null,
+  "stays": [
+   {
+    "name": "Luxurious & Location – Central Garden",
+    "area": "Ultimo, Sydney",
+    "room": null,
+    "details": "May visit · Whole apartment",
+    "tip": "I’d choose the garden apartment with a pram. Check the steps between the street and the front door."
+   },
+   {
+    "name": "Designer’s Loft",
+    "area": "Sydney",
+    "room": null,
+    "details": "July visit · Loft",
+    "tip": "Ask which floor the bathroom is on. You’ll find out how much that matters on the first night with a baby."
+   }
+  ]
  },
  {
   "date": "201804",
@@ -1347,7 +1529,16 @@ const guides=[
   "ad": "Find the teaching room and parking the day before the course. Leave a break for a walk through the campus.",
   "t": "Is there a quiet room where I can work after the baby goes to bed?",
   "body": "I packed all my course notes into the car and drove to Armidale with Viv. At the apartment I spread everything over the dining table.¶He selected the reading list and ate the corner with the due dates.",
-  "comic": null
+  "comic": null,
+  "stays": [
+   {
+    "name": "Armidale Ace Apartments",
+    "area": "Armidale, NSW",
+    "room": null,
+    "details": "Self-contained apartment",
+    "tip": "A dining table you can study at after the children go to sleep is worth asking about."
+   }
+  ]
  },
  {
   "date": "201804",
@@ -1362,7 +1553,16 @@ const guides=[
   "ad": "Take the headland walk early. Come back to the bay with a picnic to watch the sun go down over the water.",
   "t": "How many steps lead to our particular shack and where can we unload?",
   "body": "I’d been very particular about booking a place with a view of the sunset. Just before sunset everybody decided to go for a walk to see it.¶We ended up directly below our own verandah.",
-  "comic": null
+  "comic": null,
+  "stays": [
+   {
+    "name": "Kin Kin Cottage Retreat",
+    "area": "Kin Kin, Queensland",
+    "room": null,
+    "details": "Cottage · Noosa hinterland",
+    "tip": "I’d stop here before the long drive north. Check what you need to bring for breakfast before leaving town."
+   }
+  ]
  },
  {
   "date": "201802",
@@ -1467,7 +1667,16 @@ const guides=[
   "ad": "Walk the old stone streets near the Criterion and leave an evening for the penguins. Carry on to Dunedin the next day.",
   "t": "Can we park beside the apartment and is there a level route into town?",
   "body": "For my birthday we flew to Sydney and then drove a substantial part of the South Island of New Zealand. Ian and I had different flights home.¶At the airport he asked whether I’d enjoyed my birthday. I told him I was still having it.",
-  "comic": null
+  "comic": null,
+  "stays": [
+   {
+    "name": "Suite 3 – Spacious living area",
+    "area": "Dunedin, New Zealand",
+    "room": null,
+    "details": "Apartment · Self check-in",
+    "tip": "With a long drive between stops I’d choose somewhere we could let ourselves in after dinner."
+   }
+  ]
  },
  {
   "date": "201701",
@@ -1542,22 +1751,47 @@ const guides=[
   "ad": "Start at the temple, walk alongside the Mekong and come back by the quieter Nam Khan side of the peninsula.",
   "t": "Does the bedroom open onto the road or the garden and is there an early airport transfer?",
   "body": "We booked two nights in Ban Khili. On the first morning I walked the length of the peninsula to see whether I’d chosen the right end.¶On the second morning I repeated the walk to buy something from a bakery at the other end.",
-  "comic": null
+  "comic": null,
+  "stays": [
+   {
+    "name": "A Treasure in a World Heritage City",
+    "area": "Ban Khili, Luang Prabang",
+    "room": null,
+    "details": "Whole house · First two nights",
+    "tip": "I’d take the house on the peninsula if most of the day will be spent walking between the temples and the river."
+   },
+   {
+    "name": "Time Stops in Matata GH’s Bungalow 1",
+    "area": "Ban Aham, Luang Prabang",
+    "room": null,
+    "details": "Private room · Second two nights",
+    "tip": "The second booking was a private room. Check which facilities you’ll be sharing before you move out of a whole house."
+   }
+  ]
  },
  {
   "date": "201603",
   "country": "Australia",
   "place": "Sydney & the Easter coast",
   "title": "Five people and a beach house",
-  "h": "Northern Beaches, Sydney",
-  "hd": "For Easter I’d choose a house with two bathrooms and a covered deck. Check how the fifth person sleeps.",
-  "f": "Palm Beach, Sydney",
-  "fd": "Buy fish and chips by the water and take bread and fruit back for breakfast.",
-  "a": "Barrenjoey Lighthouse",
-  "ad": "Walk up from the Pittwater side in the morning and have a picnic by the water afterwards.",
+  "h": "Castaways Beach, Queensland",
+  "hd": "For the Sydney stop I’d stay near the workshop. For Easter I’d choose a house on the Sunshine Coast with room for five and a covered deck.",
+  "f": "Sunshine Beach Surf Club, Queensland",
+  "fd": "I’d book lunch overlooking the water and leave the kitchen at the house for breakfast.",
+  "a": "Noosa National Park, Sunshine Beach",
+  "ad": "Start with a walk along Sunshine Beach and choose a stretch of the national park tracks to suit the youngest walker.",
   "t": "Is the fifth bed in a bedroom or is it the only sofa in the living room?",
   "body": "A beach house for five required a certain amount of negotiation about who was getting which bed. We settled it in the car.¶When we opened the door every agreement made south of the driveway ceased to apply.",
-  "comic": null
+  "comic": null,
+  "stays": [
+   {
+    "name": "Noosa Family Home",
+    "area": "Castaways Beach, Queensland",
+    "room": "10620121",
+    "details": "Whole home · Easter on the Sunshine Coast",
+    "tip": "Our booking called it Peaceful, Quiet, Clean at Beach. With five of us I’d want to see the sleeping arrangements before agreeing to anything."
+   }
+  ]
  },
  {
   "date": "201511",
@@ -1587,7 +1821,16 @@ const guides=[
   "ad": "Watch the morning dancing in the park. Ask a local cycle guide for a route through the smaller streets.",
   "t": "Can you arrange bikes in our sizes and somewhere to keep them overnight?",
   "body": "I’d spent a good deal of time finding an apartment from which we could cycle everywhere. On the first morning we walked round the corner for breakfast.¶By the time we’d finished looking in the shops we’d walked most of the proposed ride.",
-  "comic": null
+  "comic": null,
+  "stays": [
+   {
+    "name": "Grand Boutique 2B Home – Central Shanghai",
+    "area": "Shanghai",
+    "room": null,
+    "details": "Apartment · Two bedrooms",
+    "tip": "If you plan to hire bikes, check where they can be locked up overnight."
+   }
+  ]
  },
  {
   "date": "201508",
@@ -1602,7 +1845,16 @@ const guides=[
   "ad": "Head down to the river at Brunswick Heads and come back to Mullum for a quiet evening.",
   "t": "Is firewood supplied and is there a dining table inside if it rains?",
   "body": "We’d agreed that everyone would bring something for dinner. When we unpacked we had four cheeses, two loaves of bread and a cake.¶It was one of the better catered weekends I can remember.",
-  "comic": null
+  "comic": null,
+  "stays": [
+   {
+    "name": "Classic Mullumbimby Home",
+    "area": "Mullumbimby, NSW",
+    "room": null,
+    "details": "Whole house",
+    "tip": "I’d take a house with enough room for everyone to have dinner inside if the weather turns."
+   }
+  ]
  },
  {
   "date": "201506",

@@ -47,22 +47,24 @@ const names=[...new Set(guides.flatMap(countries))].sort(),years=[...new Set(gui
 const options=(a,label)=>'<option value="">'+label+'</option>'+a.map(x=>'<option>'+x+'</option>').join('')
 nation.innerHTML=options(names,'All countries')
 year.innerHTML=options(years,'All years')
-const keys=guides.map(g=>fold([...Object.values(g),when(g),g.country==='Ecuador'&&g.photos&&g.photos[0]!==61?'Galapagos':'',g.country==='United Kingdom'?'UK England':'',g.country==='United States'?'USA':'',g.comic?'Turtleman '+g.comic:''].join(' ')))
+const keys=guides.map(g=>fold([...Object.values(g),...(g.stays||[]).flatMap(s=>["Airbnb",s.area,s.name,s.details,s.tip]),when(g),g.country==='Ecuador'&&g.photos&&g.photos[0]!==61?'Galapagos':'',g.country==='United Kingdom'?'UK England':'',g.country==='United States'?'USA':'',g.comic?'Turtleman '+g.comic:''].join(' ')))
 const slugs=guides.map(g=>g.date+'-'+fold(g.place).replaceAll(' ','-'))
 let mode='all',results=[]
 const pin='<svg aria-hidden="true" width="19" height="23" viewBox="0 0 20 24" fill="none" stroke="currentColor" stroke-width="1.45"><path d="M3 2h14v19l-7-5-7 5Z"/></svg>'
 function listing(){
  const words=fold(query.value).split(' ')
- results=guides.map((g,i)=>i).filter(i=>(!nation.value||countries(guides[i]).includes(nation.value))&&(!year.value||guides[i].date.startsWith(year.value))&&words.every(w=>keys[i].includes(w)))
+ results=guides.map((g,i)=>i).filter(i=>(mode!=="air"||guides[i].stays?.length)&&(!nation.value||countries(guides[i]).includes(nation.value))&&(!year.value||guides[i].date.startsWith(year.value))&&words.every(w=>keys[i].includes(w)))
  $('.total').textContent=results.length+' stor'+(results.length===1?'y':'ies')
+ if(mode==='air'){const n=results.reduce((sum,i)=>sum+guides[i].stays.length,0);$('.total').textContent=n+(n===1?' stay':' stays')}
  clear.hidden=!(nation.value||year.value||query.value||mode!=='all')
  list.innerHTML=results.map(i=>{
  const g=guides[i]
  if(mode==='all')return fullStory(i)
- return `<button class="entry" onclick="story(${i})"><time>${when(g)}</time><b><i>${g.country}</i>${g.place}</b><span>${mode==='all'?g.title:'<strong>'+g[mode]+'</strong>'+g[mode+'d']}</span>${pin}</button>`
+ if(mode==='air')return airEntry(g,i)
+ return `<button class="entry" onclick="story(${i})"><time>${when(g)}</time><b><i>${g.country}</i>${g.place}</b><span>${mode==='all'?g.title:'<strong>'+g[mode]+'</strong>'+g[mode+'d']+(mode==='h'&&g.stays?'<em class="alsoAir">Airbnb · '+g.stays.map(s=>s.name).join(' / ')+'</em>':'')}</span>${pin}</button>`
  }).join('')||'<p class="empty">No guides match those choices. <button class="underline" onclick="resetList()">Show all destinations</button></p>'
 }
-function choose(m){mode=m;document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===mode));listing()}
+function choose(m){if(m==='air'&&location.hash!=='#airbnb')history.replaceState(null,'','#airbnb');else if(m!=='air'&&location.hash==='#airbnb')history.replaceState(null,'','#guides');mode=m;document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===mode));listing()}
 function resetList(){nation.value=year.value=query.value='';choose('all')}
 clear.onclick=resetList
 nation.onchange=year.onchange=query.oninput=()=>listing()
@@ -74,9 +76,20 @@ $('#featured').innerHTML=feature.map(([i,label,line])=>{
 }).join('')
 function mapTo(q){return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q)}
 function link(text,url){return `<a href="${url.startsWith('https://')?url:mapTo(url)}" target="_blank" rel="noopener noreferrer">${text}</a>`}
+function stayBlocks(g){
+ return (g.stays||[]).map(s=>{
+  const url=s.room?'https://www.airbnb.com/rooms/'+s.room:''
+  const heading=s.room?'Airbnb':'Past Airbnb stay'
+  return `<div class="stay"><small>${heading} · ${s.area}</small><strong>${s.name}</strong><div class="facts">${s.details}</div><p>${s.tip}</p>${url?`<a class="staylink" target="_blank" rel="noopener noreferrer" href="${url}" aria-label="View ${s.name} and photos on Airbnb">View listing and photos on Airbnb</a>`:'<span class="past">Current listing unconfirmed</span>'}</div>`
+ }).join('')
+}
+function airEntry(g,i){
+ return `<article class="airEntry"><div><small>${g.country} · ${when(g)}</small><h3>${g.place}</h3><button class="underline" onclick="story(${i})">Read the full story</button></div><div>${stayBlocks(g)}</div></article>`
+}
+
 function recommend(g,label,key){
  const name=g[key],q=name+(countries(g).length>1||name.includes(g.country)?'':', '+g.country)
- return `<section><small>${label}</small><div>${link(name,q)}<p>${g[key+'d']}</p></div></section>`
+ return `<section><small>${label}</small><div>${link(name,q)}<p>${g[key+'d']}</p>${key==='h'?stayBlocks(g):''}</div></section>`
 }
 function gallery(g){
  if(!g.photos)return ''
@@ -135,7 +148,7 @@ function searchPosts(){
 }
 $('#intro').textContent=`${trips.length} issues and ${Object.values(pages).flat().length} pages from Ian’s travel comics. Choose an issue to see the route and read the complete comic.`
 listing();renderBooks()
-function openRoute(){const i=slugs.findIndex(s=>location.hash==='#guide-'+s);if(i>=0)story(i)}
+function openRoute(){if(location.hash==="#airbnb"){choose("air");$("#guides").scrollIntoView();return}const i=slugs.findIndex(s=>location.hash==='#guide-'+s);if(i>=0)story(i)}
 openRoute();window.addEventListener('hashchange',openRoute)
 const jump=$('#jump')
 jump.innerHTML=options(years,'Jump to year')
