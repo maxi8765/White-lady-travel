@@ -16,7 +16,15 @@ const guides=[
   "photos": [
    27,
    38
-  ]
+  ],
+  "stops": {
+   "Ecuador": [
+    "San Cristóbal",
+    "Puerto Baquerizo Moreno",
+    "Galápagos",
+    "Española"
+   ]
+  }
  },
  {
   "date": "202612",
@@ -39,7 +47,14 @@ const guides=[
    45,
    47,
    40
-  ]
+  ],
+  "stops": {
+   "Ecuador": [
+    "Santa Cruz",
+    "Puerto Ayora",
+    "Galápagos"
+   ]
+  }
  },
  {
   "date": "202612",
@@ -60,7 +75,12 @@ const guides=[
    59,
    63,
    66
-  ]
+  ],
+  "stops": {
+   "Ecuador": [
+    "Quito"
+   ]
+  }
  },
  {
   "date": "202612",
@@ -89,9 +109,20 @@ const guides=[
     "area": "Ollantaytambo",
     "room": "1469725882005834964",
     "details": "4 guests · 2 bedrooms · 2 bathrooms",
-    "tip": "I’d keep this house as a base in the Sacred Valley and take one small bag on the train for the night at Machu Picchu."
+    "tip": "I’d keep this house as a base in the Sacred Valley and take one small bag on the train for the night at Machu Picchu.",
+    "cities": [
+     "Ollantaytambo"
+    ],
+    "country": "Peru"
    }
-  ]
+  ],
+  "stops": {
+   "Peru": [
+    "Ollantaytambo",
+    "Machu Picchu",
+    "Aguas Calientes"
+   ]
+  }
  },
  {
   "date": "202612",
@@ -118,9 +149,20 @@ const guides=[
     "area": "Barranco, Lima",
     "room": "815435261887655330",
     "details": "4 guests · 2 bedrooms · 2½ bathrooms",
-    "tip": "The living room opens onto a rooftop terrace overlooking the Pacific. I’d have breakfast up there and leave the hot tub for sunset."
+    "tip": "The living room opens onto a rooftop terrace overlooking the Pacific. I’d have breakfast up there and leave the hot tub for sunset.",
+    "cities": [
+     "Lima",
+     "Barranco"
+    ],
+    "country": "Peru"
    }
-  ]
+  ],
+  "stops": {
+   "Peru": [
+    "Lima",
+    "Barranco"
+   ]
+  }
  },
  {
   "date": "202611",
@@ -135,7 +177,12 @@ const guides=[
   "ad": "Go up for the view on a clear morning and come down for a long lunch in Bellavista.",
   "t": "Can we use the pool and change rooms after checkout on the day of a late flight?",
   "body": "Mandarin Oriental, Santiago. I could see the pool from my room, which is about as close as I got to it until Friday.¶At Liguria I had pastel de choclo under a sweet, blistered lid of corn. The waiter brought a spoon as well as a fork.¶I got to Santiago a week ahead of the boys and spent six days making a list of places to take them. By the time they arrived most of the places were shut, we had a flight to Lima and Ian wanted an espresso.¶We found a café with three tables and a dog occupying the only bit of shade. Viv sat down beside him. The woman brought the dog a bowl of water, then came back with a glass for Viv.¶I’d had a perfectly good week. I’d forgotten how much more I see at the height of an eight-year-old.",
-  "comic": 33
+  "comic": 33,
+  "stops": {
+   "Chile": [
+    "Santiago"
+   ]
+  }
  },
  {
   "date": "202610",
@@ -150,7 +197,12 @@ const guides=[
   "ad": "Take a harbour ferry out of Landungsbrücken and walk back through the old warehouse district afterwards.",
   "t": "Which entrance should I use to walk to the congress centre and how long does it really take?",
   "body": "Grand Elysée Hamburg. The breakfast room had a man whose entire responsibility appeared to be the eggs.¶At Brücke 10 I ate a herring roll on the waterfront. The onions stayed with me for the afternoon session.¶The congress provided a bus to dinner. I missed it because I’d gone down to the harbour to look at the little ferries and got on one.¶There was a woman beside me with a shopping trolley full of leeks. When we got to the end of the route she got off, did something at a kiosk and got back on again. We travelled all the way back together in companionable silence.¶At dinner somebody asked if I’d managed to see anything of Hamburg. I gave him a very good account of the port. He’d been on the bus for an hour and a quarter.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Germany": [
+    "Hamburg"
+   ]
+  }
  },
  {
   "date": "202610",
@@ -165,7 +217,12 @@ const guides=[
   "ad": "Walk through the old town to the market before lunch. Leave the beer garden for the afternoon.",
   "t": "Can our group sit together for breakfast and can we leave the bags before the first room is ready?",
   "body": "Augusten Hotel München. Close enough to the station to wheel a suitcase there without making a family announcement.¶At the Augustiner-Keller we shared roast pork, potato dumplings and a radish cut into one continuous spiral.¶I had amended the hotel booking so many times I was slightly surprised the woman at reception was still prepared to speak to me. She read back the rooms. Everybody had a bed. I decided against asking about the pillows.¶At the beer garden we squeezed in beside a family who had brought a proper tablecloth. By the second round we were passing their mustard and they were helping Viv work out how far the radish would stretch.¶The next morning Ian asked who the other four people were who’d waved to him in the breakfast room. I told him they were the mustard people.",
-  "comic": 31
+  "comic": 31,
+  "stops": {
+   "Germany": [
+    "Munich"
+   ]
+  }
  },
  {
   "date": "202609",
@@ -187,9 +244,19 @@ const guides=[
     "area": "Gjirokastër",
     "room": "971676527563034790",
     "details": "3 guests · 1 bedroom · 2 beds",
-    "tip": "I’d choose it for dinner in the bazaar and a morning at the castle. Ask for the parking pin before driving up the hill."
+    "tip": "I’d choose it for dinner in the bazaar and a morning at the castle. Ask for the parking pin before driving up the hill.",
+    "cities": [
+     "Gjirokastër"
+    ],
+    "country": "Albania"
    }
-  ]
+  ],
+  "stops": {
+   "Albania": [
+    "Sarandë",
+    "Gjirokastër"
+   ]
+  }
  },
  {
   "date": "202609",
@@ -211,9 +278,19 @@ const guides=[
     "area": "Corfu Old Town",
     "room": "1485278733310142779",
     "details": "3 guests · 1 bedroom · 1 bed listed",
-    "tip": "You can walk out for dinner in the old town. If there are three of you, establish exactly where the third person sleeps."
+    "tip": "You can walk out for dinner in the old town. If there are three of you, establish exactly where the third person sleeps.",
+    "cities": [
+     "Corfu"
+    ],
+    "country": "Greece"
    }
-  ]
+  ],
+  "stops": {
+   "Greece": [
+    "Corfu",
+    "Kassiopi"
+   ]
+  }
  },
  {
   "date": "202609",
@@ -228,7 +305,13 @@ const guides=[
   "ad": "Walk from the cathedral through Elm Hill, then take the lanes to Norwich Market. It works well with jet-lagged children.",
   "t": "If the flight is late will there still be someone at reception and somewhere to get supper?",
   "body": "A little room at the Maids Head with a window over the lane. I could have touched the building opposite with a decent umbrella.¶At the Grosvenor Fish Bar we had haddock and chips. Viv discovered the English meaning of a small portion.¶Viv and I went from Brisbane to Hong Kong to Amsterdam to Norwich. He got off the last plane, looked at the low grey sky and asked if we had arrived yesterday.¶My mother asked whether we’d eaten. I went through the meals on the three flights and eventually conceded that I had no idea. She put the kettle on.¶There’s a cup of tea you can only get in England after an Australian flight. It’s made in whichever mug was nearest the kettle and you usually wake up to find it cold beside you.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "United Kingdom": [
+    "Norwich",
+    "Norfolk"
+   ]
+  }
  },
  {
   "date": "202609",
@@ -243,7 +326,13 @@ const guides=[
   "ad": "Take the beachfront path north before breakfast. Leave the name badge in the room.",
   "t": "Does my room have a usable balcony with two chairs or is the photograph from a suite?",
   "body": "At Broadbeach I had a balcony wide enough for a chair and the open door, provided I sat sideways.¶At the surf club I ordered grilled snapper, chips and the salad that somehow always slides under the fish.¶I went for an early walk along the beach in my swimmers, a shirt and, as it turned out, my conference lanyard.¶A woman passing me on the sand said good morning Nicola. I was still trying to place her when a man running in the other direction said the same thing. I’d been worrying all week about remembering the names of people I see once a year. I thought everybody else had been making a heroic effort.¶I noticed the lanyard when it floated up in front of my face.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Gold Coast",
+    "Broadbeach"
+   ]
+  }
  },
  {
   "date": "202609",
@@ -258,7 +347,13 @@ const guides=[
   "ad": "Reserve the hill for an early start and the museum for the hotter part of the day.",
   "t": "Will you hold our bags after checkout and arrange a car in time for the island flight?",
   "body": "Ian came to Corfu via Athens and I came via Norwich. He’d conducted a study of what happened to the price of lunch as you walked away from the Acropolis.¶I asked where the cheapest lunch was. He said he’d got hungry before he could find out.",
-  "comic": 31
+  "comic": 31,
+  "stops": {
+   "Greece": [
+    "Athens",
+    "Corfu"
+   ]
+  }
  },
  {
   "date": "202608",
@@ -273,7 +368,15 @@ const guides=[
   "ad": "Spend a morning exploring the bay and the coast towards Rungkang. Keep the last afternoon free for Jimbaran beach and grilled fish.",
   "t": "Do you collect from the airport and what transport is available for anyone who isn’t surfing?",
   "body": "Bali Garden on arrival, Ekas Surf Resort on Lombok and The Open House in Jimbaran for the last night. Three very different breakfasts.¶On Jimbaran beach we picked a snapper from the ice and had it grilled over coconut husks with sambal and rice.¶Hocko had a fairly clear idea of what he would do with a piece of land on Lombok. I had a fairly clear idea of where I’d put the pool. Unfortunately it was where he wanted to drive in.¶At Ekas the boys went down to the water and I spent a very happy hour moving imaginary bathrooms around. I’d got eight rooms, a linen cupboard and a little bar facing the sunset into the plan by lunch.¶“Where are the staff going to live?” Ian asked. I gave them the best room. Somebody has to be there in February when the roof leaks.",
-  "comic": 27
+  "comic": 27,
+  "stops": {
+   "Indonesia": [
+    "Bali",
+    "Jimbaran",
+    "Lombok",
+    "Ekas"
+   ]
+  }
  },
  {
   "date": "202607",
@@ -288,7 +391,12 @@ const guides=[
   "ad": "Start at Wategos and take the coastal track towards the lighthouse. Leave time for the climb back if you’re going the other way.",
   "t": "Which bedrooms face the road and which nights is there live music nearby?",
   "body": "Outrigger Bay for the quiet nights, then the Beach Hotel for the night we’d decided to go out.¶At the Beachy I had prawns, a wedge of lemon and the last of somebody else’s chips while we waited for the band.¶I had booked two hotels in the same town so that we could walk home from the pub. The first hotel, I discovered on arrival, was also within walking distance of the pub.¶On moving day I wheeled my bag past a group of people who’d been having breakfast when we went out for coffee. They were still there when I came back for Ian’s jacket. A woman asked if we’d had a nice holiday.¶I told her it had been lovely and we were off to the other end of the street.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Byron Bay"
+   ]
+  }
  },
  {
   "date": "202606",
@@ -303,7 +411,12 @@ const guides=[
   "ad": "Combine the museum and Bến Thành in one outing. Leave the afternoon free for iced coffee.",
   "t": "Will you send a photograph of the entrance and the nearest intersection for the driver?",
   "body": "NiK Hotel Nguyen Trai. I asked for a twin room at the back and got a view of a courtyard full of orchids.¶At a pavement stall near Bến Thành I had bánh xèo with a basket of herbs. A woman at the next table showed me how much lettuce was required.¶I’d been asked to find a hotel close to a particular hostel. The distance between the two doors was about seventy metres. In those seventy metres there was a road to cross.¶I stood there so long that the lady selling iced coffee brought me a stool. Then she sold me a coffee. I was halfway through it when she picked up her basket, took my elbow and walked me across.¶On the way back I bought another coffee. By then I understood the fare.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Vietnam": [
+    "Ho Chi Minh City"
+   ]
+  }
  },
  {
   "date": "202605",
@@ -318,7 +431,13 @@ const guides=[
   "ad": "For a short layover keep it local. Have a shower, walk over for a meal and allow time to get back to the right terminal.",
   "t": "My flight lands after midnight. Will you hold the room for that arrival and can you confirm the check-in date in writing?",
   "body": "Savoy Hotel Manila. I walked in about one in the morning after discovering that the Belmont was full.¶The kitchen at the Savoy sent up garlic rice with two fried eggs. Breakfast at that hour was a very sound idea.¶My flight had been cancelled. The airline offered to collect us all, put us on a bus and take us to a hotel as soon as everybody had located their checked luggage.¶This is precisely the sort of situation in which I like to demonstrate the considerable advantages of carry-on. I walked briskly to the Belmont where they didn’t have a room. I then walked rather less briskly to the Savoy.¶The girl asked if I’d like a wake-up call. I asked what day it was. She turned the little calendar on her desk round so that we could both have a look.",
-  "comic": 20
+  "comic": 20,
+  "stops": {
+   "Philippines": [
+    "Manila",
+    "Pasay"
+   ]
+  }
  },
  {
   "date": "202605",
@@ -333,7 +452,12 @@ const guides=[
   "ad": "Start in the market, follow the Thames towards the Globe and cross the Millennium Bridge to St Paul’s.",
   "t": "Which station exit gets me to the hotel without dragging a case round the block?",
   "body": "London Bridge Hotel. I used the little seat in the lobby more than any of the furniture in my room.¶We had pies and a pint at the Barrowboy & Banker. I went back the following evening because I knew exactly how far it was from the door.¶At an international conference in London you can spend an entire afternoon travelling between two Australians who work in adjoining suburbs in Melbourne.¶I left a rooftop bar early to make a dinner on the other side of the river. The woman beside me on the Tube was wearing the same badge. We compared invitations. She’d just come from the dinner and was on her way to the rooftop bar.¶We got off at London Bridge, took our shoes off under a table in the pub and had the longest uninterrupted conversation of the week.",
-  "comic": 20
+  "comic": 20,
+  "stops": {
+   "United Kingdom": [
+    "London"
+   ]
+  }
  },
  {
   "date": "202604",
@@ -348,7 +472,12 @@ const guides=[
   "ad": "Take a morning for the gallery and a walk round Merrion Square. Cross Ha’penny Bridge on the way to dinner.",
   "t": "Does the room share a wall or floor with a bar or a late-night venue?",
   "body": "Drury Court Hotel. I asked for a quiet room and was given one looking into the middle of the building.¶At The Long Hall we had a drink before dinner. At The Winding Stair I ordered the smoked fish and then wondered why we’d bothered to order anything else.¶We left Viv with the grandparents and went to Dublin for three nights. By the second morning we’d both independently looked up the price of bringing him over.¶In Temple Bar a man with a guitar asked where everybody came from. When he got to Brisbane the woman behind me asked which bit. It took us about six minutes to establish that we had once had the same dentist.¶I rang home. Viv was unavailable. He was having a very good holiday too.",
-  "comic": 20
+  "comic": 20,
+  "stops": {
+   "Ireland": [
+    "Dublin"
+   ]
+  }
  },
  {
   "date": "202604",
@@ -363,7 +492,15 @@ const guides=[
   "ad": "Put the Surrey walk and the Norfolk family visit on separate days. For a wet afternoon try booking a private swim by the hour.",
   "t": "Can everyone staying in the cottage sit down at the same table and how many cars will fit?",
   "body": "We took a cottage near Leatherhead with a dining table that extended in both directions. So did the family.¶The pub in Bookham did a roast with a Yorkshire pudding big enough to accommodate most of the vegetables.¶My mother had booked us a private swimming pool for an hour. The novelty of having a whole pool to ourselves was such that the first twenty minutes were spent getting in and out of it to answer the door to relatives.¶We drove down to Surrey for the gardens at Painshill. Viv loved the crystal grotto. I liked the little bench just outside, where I could hear him explaining the geology to a lady who worked there.¶Back at the cottage we put both leaves in the dining table and ate with the kitchen door open so the last person could sit down.",
-  "comic": 16
+  "comic": 16,
+  "stops": {
+   "United Kingdom": [
+    "Norfolk",
+    "Surrey",
+    "Leatherhead",
+    "Great Bookham"
+   ]
+  }
  },
  {
   "date": "202604",
@@ -378,7 +515,15 @@ const guides=[
   "ad": "Browse the bazaar, have lunch upstairs then take a ferry from Eminönü for a view of the city from the water.",
   "t": "Is there a bath in the actual room category I’m booking? Where will our driver be able to stop?",
   "body": "Cronton Design Hotel, close to the Spice Bazaar. I tried the bath before I unpacked.¶At Pandeli we sat among the blue tiles and ate aubergine, lamb and a quince dessert with a cloud of cream.¶We had been through Manila and Muscat by the time we got to Istanbul. At reception I was offered tea, Turkish delight and a very detailed introduction to the history of the building. I would have exchanged all three for a flannel.¶The following morning I went out for ten minutes to buy toothpaste. I came back with two little bowls, dried figs and a towel large enough to cover a dining table.¶When we changed planes in Amsterdam, Viv asked if that was where we’d bought the toothpaste. We still hadn’t bought any.",
-  "comic": 16
+  "comic": 16,
+  "stops": {
+   "Türkiye": [
+    "Istanbul"
+   ],
+   "Oman": [
+    "Muscat"
+   ]
+  }
  },
  {
   "date": "202603",
@@ -400,9 +545,20 @@ const guides=[
     "area": "McLaren Vale",
     "room": "25432085",
     "details": "6 guests · 3 bedrooms · Garden and verandah",
-    "tip": "I’d book this one for a family lunch on the verandah. The Shiraz Trail is close enough to make hiring bikes worthwhile."
+    "tip": "I’d book this one for a family lunch on the verandah. The Shiraz Trail is close enough to make hiring bikes worthwhile.",
+    "cities": [
+     "McLaren Vale"
+    ],
+    "country": "Australia"
    }
-  ]
+  ],
+  "stops": {
+   "Australia": [
+    "Adelaide",
+    "Mount Pleasant",
+    "McLaren Vale"
+   ]
+  }
  },
  {
   "date": "202603",
@@ -417,7 +573,13 @@ const guides=[
   "ad": "Walk from the market through the city lanes and take the train out west for dinner.",
   "t": "Is there a washer and dryer in the apartment and can we leave bags on our last day?",
   "body": "Brady Apartment Hotel in Hardware Lane. There was a washing machine in the apartment and a perfectly good bar downstairs.¶We started with jam doughnuts at Queen Victoria Market. Dinner in Sunshine was a vast bowl of phở with a garden on a side plate.¶I had planned a very civilised morning at the market before the party. We bought flowers, a present and a bag of hot doughnuts. By the time we reached the tram, jam had run down the good shirt.¶I went back to the apartment and put a load through the wash. At home I would have resented every minute of this. In Melbourne I went downstairs, ordered a glass of wine and watched people in Hardware Lane deciding where to have lunch.¶I’m considering moving our laundry to a licensed premises.",
-  "comic": 11
+  "comic": 11,
+  "stops": {
+   "Australia": [
+    "Melbourne",
+    "Sunshine"
+   ]
+  }
  },
  {
   "date": "202602",
@@ -432,7 +594,13 @@ const guides=[
   "ad": "Hire bikes or take a walk in Bicentennial Park before the gates open. Check the venue entrance on the way back.",
   "t": "Can we drop our bags before check-in and which exit from the venue is closest to the hotel?",
   "body": "Paradox in the city on Friday, Quest at Olympic Park on Saturday. I like being able to see the venue from the lift.¶We had dumplings and cucumber salad in a little place in Homebush. Viv ate the last one while we were politely offering it to each other.¶The advantage of moving to a hotel beside the venue is that when the event finishes you can be in bed before the people in the car park have started their engines.¶The disadvantage is that in the morning you are still beside the venue. At seven we were the only people in a plaza designed for eighty thousand. A man in a high-vis shirt was blowing a single leaf from one side to the other.¶We took our coffee outside and watched until he got it.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Sydney",
+    "Sydney Olympic Park"
+   ]
+  }
  },
  {
   "date": "202602",
@@ -447,7 +615,12 @@ const guides=[
   "ad": "Watch the fishmongers at the market then walk down to the waterfront for the ferry views.",
   "t": "Can I leave the suitcase and change clothes here before my first meeting if the room isn’t ready?",
   "body": "Hilton Garden Inn Seattle. My room had an armchair by the window and enough floor space to rehearse a talk at full stride.¶At Pike Place I had a paper cup of chowder and followed a woman carrying a bunch of tulips to a stall selling hot little doughnuts.¶I flew in through Vancouver, got to the market early and stood exactly where a man was about to throw a large fish. The woman next to me moved me gently by the elbow.¶I’d been practising for a panel at the AUTM meeting. When the time came there were about fifty people in the room, including several Australians I’d already told my best story to over dinner.¶The first question was from one of them. He asked me to tell the story again. It’s an extremely useful thing to have a few compatriots in the audience.",
-  "comic": 9
+  "comic": 9,
+  "stops": {
+   "United States": [
+    "Seattle"
+   ]
+  }
  },
  {
   "date": "202601",
@@ -469,9 +642,22 @@ const guides=[
     "area": "Legian, Bali",
     "room": "19915695",
     "details": "7 guests · 3 bedrooms · 4 beds · Pool",
-    "tip": "Three bedrooms are handy when the grandparents come too. Ask for a photo of the pool access from the living area before booking with small children."
+    "tip": "Three bedrooms are handy when the grandparents come too. Ask for a photo of the pool access from the living area before booking with small children.",
+    "cities": [
+     "Legian",
+     "Bali"
+    ],
+    "country": "Indonesia"
    }
-  ]
+  ],
+  "stops": {
+   "Indonesia": [
+    "Legian",
+    "Bali",
+    "Lombok",
+    "Gili Trawangan"
+   ]
+  }
  },
  {
   "date": "2026",
@@ -486,7 +672,12 @@ const guides=[
   "ad": "Take an evening walk round the plaza and follow the stream towards the market. Check exhibition times before you go.",
   "t": "Which station exit has a lift and where does the airport bus stop for this hotel?",
   "body": "I asked Ian to send me a photograph of his hotel in Seoul. He sent me a photograph of a cat on the plane.¶Over the next two days I learnt a great deal about the cat and very little about the hotel. I shall have to go myself.",
-  "comic": 26
+  "comic": 26,
+  "stops": {
+   "South Korea": [
+    "Seoul"
+   ]
+  }
  },
  {
   "date": "2026",
@@ -501,7 +692,13 @@ const guides=[
   "ad": "Check the opening days and spend an hour at the studio before the evening starts.",
   "t": "Can you get me a taxi before reception opens and do you have an express checkout?",
   "body": "Ian’s hotel report from Sydney consisted of the words “close to the pub”. I asked whether he’d slept well.¶He said he’d slept very well. I’ve since added a question to the form about what time the guest went to bed.",
-  "comic": 28
+  "comic": 28,
+  "stops": {
+   "Australia": [
+    "Sydney",
+    "Surry Hills"
+   ]
+  }
  },
  {
   "date": "2026",
@@ -516,7 +713,14 @@ const guides=[
   "ad": "Take a morning down at the bay. Check the destination on the light rail before boarding for Randwick.",
   "t": "Which stop is nearest the room and what does the front of the tram say?",
   "body": "Ian rang from a tram to tell me he’d caught the wrong one. I asked him what it said on the front.¶He said he was inside it. I had to concede the point.",
-  "comic": 7
+  "comic": 7,
+  "stops": {
+   "Australia": [
+    "Sydney",
+    "Randwick",
+    "Malabar"
+   ]
+  }
  },
  {
   "date": "2026",
@@ -531,7 +735,13 @@ const guides=[
   "ad": "Look at the home fixtures before planning the evening. Make a separate trip to the Gateway Arch in daylight.",
   "t": "Which terminal should I go to for check-in and what is the current route from the hotel?",
   "body": "Ian sent a detailed account of the underground train at Houston airport. I asked about the bed at the Marriott.¶He said he’d have to think about it. He could, however, have drawn the entire railway from memory.",
-  "comic": 8
+  "comic": 8,
+  "stops": {
+   "United States": [
+    "Houston",
+    "St Louis"
+   ]
+  }
  },
  {
   "date": "202512",
@@ -553,9 +763,21 @@ const guides=[
     "area": "Santiago, Chile",
     "room": "1075430679174193247",
     "details": "4 guests · 2 bedrooms · 3 beds",
-    "tip": "Our booking called it Departamento E, Casa Cardoch. It’s an attic apartment with lift access, which I’d appreciate after the drive over the Andes."
+    "tip": "Our booking called it Departamento E, Casa Cardoch. It’s an attic apartment with lift access, which I’d appreciate after the drive over the Andes.",
+    "cities": [
+     "Santiago"
+    ],
+    "country": "Chile"
    }
-  ]
+  ],
+  "stops": {
+   "Argentina": [
+    "Mendoza"
+   ],
+   "Chile": [
+    "Santiago"
+   ]
+  }
  },
  {
   "date": "202512",
@@ -570,7 +792,12 @@ const guides=[
   "ad": "Walk the cobbles down to the river for sunset. Do the lighthouse and old streets in the morning.",
   "t": "Will you hold our bags between checkout and the afternoon ferry back to Buenos Aires?",
   "body": "Everyone from the ferry took the same photograph of a very pretty lane. I stood to one side waiting for them to finish. Ian pointed out that the next ferry was probably due.¶We went back after dinner. The lane was empty and the light was lovely. My phone was charging in the hotel.",
-  "comic": 6
+  "comic": 6,
+  "stops": {
+   "Uruguay": [
+    "Colonia del Sacramento"
+   ]
+  }
  },
  {
   "date": "202511",
@@ -592,9 +819,20 @@ const guides=[
     "area": "San Telmo, Buenos Aires",
     "room": "48458709",
     "details": "3 guests · 2 bedrooms · 1 bathroom",
-    "tip": "The apartment is opposite San Telmo Market. I’d choose it for a weekend of browsing and eating, then ask about the stairs to the third floor."
+    "tip": "The apartment is opposite San Telmo Market. I’d choose it for a weekend of browsing and eating, then ask about the stairs to the third floor.",
+    "cities": [
+     "San Telmo",
+     "Buenos Aires"
+    ],
+    "country": "Argentina"
    }
-  ]
+  ],
+  "stops": {
+   "Argentina": [
+    "Buenos Aires",
+    "San Telmo"
+   ]
+  }
  },
  {
   "date": "202509",
@@ -616,16 +854,30 @@ const guides=[
     "area": "Tokyo",
     "room": "985734923911238494",
     "details": "9 guests · 3 bedrooms · 1 bathroom",
-    "tip": "It’s a short walk to Sangenjaya station. I’d work out the morning shower arrangements before inviting all nine people."
+    "tip": "It’s a short walk to Sangenjaya station. I’d work out the morning shower arrangements before inviting all nine people.",
+    "cities": [
+     "Tokyo"
+    ],
+    "country": "Japan"
    },
    {
     "name": "Chiyonoya",
     "area": "Higashiyama, Kyoto",
     "room": "37606568",
     "details": "9 guests · 3 bedrooms · 2 bathrooms",
-    "tip": "For me the draw is the garden-facing bath in this traditional Kyoto townhouse. Check who is happy sleeping on a futon."
+    "tip": "For me the draw is the garden-facing bath in this traditional Kyoto townhouse. Check who is happy sleeping on a futon.",
+    "cities": [
+     "Kyoto"
+    ],
+    "country": "Japan"
    }
-  ]
+  ],
+  "stops": {
+   "Japan": [
+    "Tokyo",
+    "Kyoto"
+   ]
+  }
  },
  {
   "date": "202508",
@@ -640,7 +892,12 @@ const guides=[
   "ad": "Walk the beach first thing, then take a mangrove boat trip while the day is still cool.",
   "t": "Where does our boat actually land and will somebody help with bags if we step into water?",
   "body": "I’d packed one respectable pair of shoes in case we went somewhere smart. At the smartest place on the beach there was a little shelf for shoes at the entrance.¶I wore mine home from Brisbane airport to justify bringing them.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Indonesia": [
+    "Nusa Lembongan"
+   ]
+  }
  },
  {
   "date": "202505",
@@ -655,7 +912,12 @@ const guides=[
   "ad": "Give the waterfront a morning and keep the afternoon free for the pool.",
   "t": "Can we use the pool after checkout and is there a shower before our flight?",
   "body": "Lunch became a pool party. Several of us bought bathers from the hotel shop at a price normally associated with a weekend away.¶After the closing party I thought I’d lost my phone. Someone had handed it in. The first thing I saw when I switched it on was the receipt for the bathers.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "United States": [
+    "San Diego"
+   ]
+  }
  },
  {
   "date": "202505",
@@ -670,7 +932,13 @@ const guides=[
   "ad": "Do the historic centre of Philadelphia on foot. In LA start at the Golden Gopher and walk to Seven Grand.",
   "t": "Will the Los Angeles bars take a group of our size on the night we want to go?",
   "body": "I volunteered to do a trial run of our night out. We managed the Golden Gopher and Seven Grand. We couldn’t get into La Cita.¶At breakfast a colleague asked if I thought we ought to try the whole thing again. She’d missed the research.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "United States": [
+    "Philadelphia",
+    "Los Angeles"
+   ]
+  }
  },
  {
   "date": "202504",
@@ -685,7 +953,13 @@ const guides=[
   "ad": "Enjoy a slow day on White Beach, then save the island-hopping boat for El Nido.",
   "t": "Does the boat collect us at the beach or do we need a transfer to town? What’s included in the quote?",
   "body": "I thought I’d be very efficient and pack a separate bag for each boat trip. By the second island I had one bag of wet things and another of slightly less wet things.¶A line on the verandah moved to the top of my list of hotel amenities.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Philippines": [
+    "Boracay",
+    "El Nido"
+   ]
+  }
  },
  {
   "date": "202504",
@@ -707,9 +981,19 @@ const guides=[
     "area": "Melbourne",
     "room": "736328324587806372",
     "details": "8 guests · 3 bedrooms · 2 bathrooms",
-    "tip": "Six beds make this useful for two families travelling together. I’d ask for the bedroom layout before the children allocate themselves a room each."
+    "tip": "Six beds make this useful for two families travelling together. I’d ask for the bedroom layout before the children allocate themselves a room each.",
+    "cities": [
+     "Melbourne"
+    ],
+    "country": "Australia"
    }
-  ]
+  ],
+  "stops": {
+   "Australia": [
+    "Melbourne",
+    "South Wharf"
+   ]
+  }
  },
  {
   "date": "2025",
@@ -724,7 +1008,15 @@ const guides=[
   "ad": "Walk the gardens early and leave a generous margin for the ride across town. Save a rooftop drink for sunset.",
   "t": "How long will the drive take at the hour of my appointment on a weekday?",
   "body": "My contribution to Ian’s trip to India was to drive him to the airport. When he rang from a rooftop bar I asked how I’d gone with the transfer.¶He said the driver had been excellent but had insisted on discussing the bins.",
-  "comic": 4
+  "comic": 4,
+  "stops": {
+   "India": [
+    "Bengaluru"
+   ],
+   "Singapore": [
+    "Singapore"
+   ]
+  }
  },
  {
   "date": "202412",
@@ -739,7 +1031,13 @@ const guides=[
   "ad": "Visit the gardens in the morning then drive to Grande Anse for the late light.",
   "t": "Is the terrace private and how steep is the walk back from the village with groceries?",
   "body": "I sent Ian out for a baguette and he came back with two, one of them considerably shorter. He said he’d bought an extra one in case the bakery was shut tomorrow.¶We had the same conversation every morning for six days.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Guadeloupe": [
+    "Basse-Terre",
+    "Deshaies"
+   ]
+  }
  },
  {
   "date": "202412",
@@ -754,7 +1052,14 @@ const guides=[
   "ad": "Walk over for a morning on the sand and leave enough time to shower before the airport run.",
   "t": "Can you store our beach gear and let us use a shower after we’ve handed in the key?",
   "body": "I’d carefully separated the beach clothes from the plane clothes. On arrival in Los Angeles the wet bathers were in a bag with the one cardigan I’d brought.¶Viv offered me his jumper. It made a very serviceable scarf.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "United States": [
+    "Miami",
+    "Los Angeles",
+    "Surfside"
+   ]
+  }
  },
  {
   "date": "202411",
@@ -769,7 +1074,12 @@ const guides=[
   "ad": "Check the day’s vessel schedule before heading out to the locks. Walk the Cinta Costera in the cool of the evening.",
   "t": "Which viewing time gives us the best chance of seeing a large ship go through?",
   "body": "I asked a man beside me at the locks which ship we were waiting for. He pointed to the one in front of me.¶I’d been looking at a great wall of containers for ten minutes under the impression it was a building.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Panama": [
+    "Panama City"
+   ]
+  }
  },
  {
   "date": "202411",
@@ -784,7 +1094,13 @@ const guides=[
   "ad": "Make a morning of the tiled steps and Santa Teresa. Visit Paulista’s galleries before you leave São Paulo.",
   "t": "Can a driver drop us at the front door in Santa Teresa and how many steps follow?",
   "body": "I learnt my first useful Portuguese from the small print on a bottle of Corona. At dinner I recognised three of the words on the menu.¶They were all in the drinks section. We ordered by observing the table to our left.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Brazil": [
+    "São Paulo",
+    "Rio de Janeiro"
+   ]
+  }
  },
  {
   "date": "202410",
@@ -799,7 +1115,13 @@ const guides=[
   "ad": "Put the beach first and the pool second. Save a wet afternoon for an indoor attraction at Resorts World.",
   "t": "Can a child sleep in our room on the existing bedding and is their breakfast included?",
   "body": "Ian had a conference. Viv and I had three days to establish which pool we liked best.¶On the last morning I offered him another attraction. He said we hadn’t tried the first pool in the afternoon. We extended the study.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Singapore": [
+    "Sentosa",
+    "Singapore"
+   ]
+  }
  },
  {
   "date": "202409",
@@ -814,7 +1136,13 @@ const guides=[
   "ad": "Walk the foreshore after the heat eases. Check the market nights if you want to browse.",
   "t": "Can I see a photo of the actual living room and can you confirm which floor it’s on?",
   "body": "The flat on the sixtieth floor looked superb in the photographs. I removed six cushions, a wooden bowl and three substantial books in order to sit down with a cup of tea.¶There was nowhere to put the cup.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Gold Coast",
+    "Surfers Paradise"
+   ]
+  }
  },
  {
   "date": "202409",
@@ -836,9 +1164,20 @@ const guides=[
     "area": "Amed, Bali",
     "room": "1144713077391036583",
     "details": "4 guests · 2 bedrooms · 2 bathrooms · Pool",
-    "tip": "I’d go for this one with another couple. A bathroom each and a pool back at the house make the walk from the beach quite acceptable."
+    "tip": "I’d go for this one with another couple. A bathroom each and a pool back at the house make the walk from the beach quite acceptable.",
+    "cities": [
+     "Amed",
+     "Bali"
+    ],
+    "country": "Indonesia"
    }
-  ]
+  ],
+  "stops": {
+   "Indonesia": [
+    "Amed",
+    "Bali"
+   ]
+  }
  },
  {
   "date": "202406",
@@ -853,7 +1192,14 @@ const guides=[
   "ad": "Arrange a guided boat outing from Flores. Give Gili Air a few quiet days of its own after the return through Bali.",
   "t": "Which stops are included, how long is each crossing and do you collect us at the hotel?",
   "body": "I had told Viv we were going to see a dragon. He wanted to know how close we’d get. I said we’d do precisely as the ranger asked.¶He considered this for a while and asked whether the dragon would be doing the same.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Indonesia": [
+    "Labuan Bajo",
+    "Gili Air",
+    "Komodo"
+   ]
+  }
  },
  {
   "date": "202405",
@@ -868,7 +1214,12 @@ const guides=[
   "ad": "Pair the aquarium with World of Coca-Cola if you’ve got children. Leave a night for music at Northside Tavern.",
   "t": "What time does the music start and can we book a table for the whole group?",
   "body": "I asked for a small taste of grits so I could say I’d had them. The second bowl was mine.¶At the aquarium I sent Viv a photograph of the belugas. He rang to ask if I’d been to the Coca-Cola place yet.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "United States": [
+    "Atlanta"
+   ]
+  }
  },
  {
   "date": "202404",
@@ -883,7 +1234,13 @@ const guides=[
   "ad": "Take the ferry to Manly, cross the Corso and walk along to Shelly Beach. Come back in daylight for the harbour views.",
   "t": "Can we leave our bags on Sunday and collect them after the ferry gets back?",
   "body": "By the time I found dinner I wanted a bowl of soup more than I’d ever wanted a three-course meal.¶The next night I found myself in a country and western bar called Jolene’s. It turns out I can remember all the words provided everybody else sings them first.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Sydney",
+    "Manly"
+   ]
+  }
  },
  {
   "date": "202403",
@@ -898,7 +1255,12 @@ const guides=[
   "ad": "Choose either Questacon or the National Gallery for the morning. Allow time to get back to the lake afterwards.",
   "t": "Do we need a timed entry and what happens if we’re late getting down the highway?",
   "body": "We held a family vote on what to do in Canberra. The two people who wanted Questacon went to Canberra.¶I received a succession of photographs demonstrating why I should have voted differently.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Canberra"
+   ]
+  }
  },
  {
   "date": "202312",
@@ -913,7 +1275,15 @@ const guides=[
   "ad": "Take the morning in Bernal for views of the rock. Get to Guanajuato in daylight so you can sort out the car.",
   "t": "Is there somewhere to unload at street level before we park?",
   "body": "I bought one small painted bowl in Valle de Bravo. By San Miguel I had bought enough crockery to entertain six people provided three of them were prepared to wait.¶Ian asked how I intended to get it home with carry-on. I told him I was still looking for a suitable bag.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Mexico": [
+    "Valle de Bravo",
+    "Guanajuato",
+    "San Miguel de Allende",
+    "Bernal"
+   ]
+  }
  },
  {
   "date": "202311",
@@ -928,7 +1298,13 @@ const guides=[
   "ad": "Take an early trip to the pyramids. Confirm the language of the tour and save the mariachi for the evening.",
   "t": "Is the guide giving the commentary in English on our actual departure?",
   "body": "At midnight I sat in my dressing gown eating enchiladas and wishing I could hear a mariachi band. The following day I toured the pyramids in Spanish, attended a tequila party and heard two mariachi bands.¶I was very careful what I wished for on the third day.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Mexico": [
+    "Mexico City",
+    "Teotihuacán"
+   ]
+  }
  },
  {
   "date": "202311",
@@ -943,7 +1319,12 @@ const guides=[
   "ad": "Walk along the bay towards the Golden Gate Bridge. Check the cloud before driving across for a second view.",
   "t": "If I pay for the preceding night, can you mark the booking for a morning arrival?",
   "body": "I landed at six and was in bed by a quarter past seven. Three hours later I was on my way out to see the bridges.¶The receptionist who’d checked me in was still there. She asked how I’d slept with the genuine interest of a woman who had arranged the whole thing.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "United States": [
+    "San Francisco"
+   ]
+  }
  },
  {
   "date": "202311",
@@ -958,7 +1339,12 @@ const guides=[
   "ad": "Walk through the gardens to the museum, then head back to Chinatown for lunch.",
   "t": "Do you offer a late Sunday checkout and how much extra is it?",
   "body": "I’d booked a late flight to make the most of Sunday. We spent the first hour deciding where to leave our luggage and the next two hours at lunch.¶We now leave the luggage at the hotel and go straight to lunch.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Melbourne"
+   ]
+  }
  },
  {
   "date": "202309",
@@ -973,7 +1359,16 @@ const guides=[
   "ad": "Set aside a morning for the antiques and canals. Break the drive from Rome with an overnight stop on the coast.",
   "t": "Can the car cross the border and what is the full cost of returning it in France?",
   "body": "I’d brought a very sensible dress to a wedding in Provence. It could be rolled into a ball and put in a handbag.¶It spent most of Italy in that condition. The night before the wedding I hung it in the bathroom and made everybody have a hot shower.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Italy": [
+    "Rome"
+   ],
+   "France": [
+    "Provence",
+    "L’Isle-sur-la-Sorgue"
+   ]
+  }
  },
  {
   "date": "202309",
@@ -988,7 +1383,15 @@ const guides=[
   "ad": "Reserve a time for the Catacombs on a day without luggage. Leave the last morning for the train.",
   "t": "Can you hold our cases while we visit the Catacombs and how long should we allow to get back?",
   "body": "We’d flown from Brisbane through Singapore to attend a wedding in Norfolk. On the way we took Viv underground in Paris to look at several million dead people.¶At the wedding a relative asked him what he’d enjoyed most about Europe. I could see it coming.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "France": [
+    "Paris"
+   ],
+   "United Kingdom": [
+    "Norfolk"
+   ]
+  }
  },
  {
   "date": "202305",
@@ -1003,7 +1406,12 @@ const guides=[
   "ad": "Take the ferry from HarbourFront. Allow a generous gap between the return crossing and a flight out of Changi.",
   "t": "Which terminal will the driver meet and what time should we leave for the return sailing?",
   "body": "I’d sent Ian the ferry tickets, the hotel confirmation and a map of the terminal. He asked which country we’d be having lunch in.¶I had to look. I’d allowed for the crossing and forgotten to change my watch.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Indonesia": [
+    "Batam"
+   ]
+  }
  },
  {
   "date": "202305",
@@ -1018,7 +1426,13 @@ const guides=[
   "ad": "Explore the shophouses, walk along Club Street and stop at the food centre. Go out again after dark.",
   "t": "With the extra bed made up, can we still reach the bathroom and open the door?",
   "body": "My room at the Scarlet was all velvet and gold. I tried to imagine where Viv would sleep when the boys arrived.¶I moved a chair, measured the space with my feet and rang reception. They asked how tall he was. I’d only just measured the room.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Singapore": [
+    "Chinatown",
+    "Singapore"
+   ]
+  }
  },
  {
   "date": "202304",
@@ -1033,7 +1447,12 @@ const guides=[
   "ad": "Book both directions before planning lunch. If you enjoy markets, reserve Saturday morning for Salamanca.",
   "t": "How far uphill is the return walk from the wharf and does the apartment have heating in each bedroom?",
   "body": "Our table lost the conference quiz. On the ferry to MONA I came up with the name of the actor we’d spent ten minutes trying to remember.¶I sent it to the group. Someone replied with the capital of Bolivia.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Hobart"
+   ]
+  }
  },
  {
   "date": "202304",
@@ -1048,7 +1467,13 @@ const guides=[
   "ad": "Walk down to the seafront and ride the snails. Check opening days outside the summer holidays.",
   "t": "Can you see the snail ride from our window or does sea view mean leaning out sideways?",
   "body": "I’d just been to see the Hotel Ocean and was feeling a bit sorry for myself about the less glamorous establishment next door. Then I looked out of my window and there were the snails I’d ridden at Viv’s age.¶It was freezing. I couldn’t persuade a single member of my family to come with me. I’d quite forgotten how unreasonable adults can be.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "United Kingdom": [
+    "Great Yarmouth",
+    "Norfolk"
+   ]
+  }
  },
  {
   "date": "202304",
@@ -1063,7 +1488,12 @@ const guides=[
   "ad": "Choose a short canal cruise, walk through the flower market and keep an hour for the trip back to your bags.",
   "t": "Can we leave luggage before check-in and is there a lift that reaches our floor?",
   "body": "I bought a hoodie and attempted to carry the rest of my shopping through the airport in a Corona bag. A handle began to give way.¶I bought a gold suitcase. It was the first time I’d had a genuinely good reason to buy a suitcase at an airport.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Netherlands": [
+    "Amsterdam"
+   ]
+  }
  },
  {
   "date": "202304",
@@ -1078,7 +1508,13 @@ const guides=[
   "ad": "Start at the museum and picnic under the trees in Carlton Gardens. Keep a tram ride in reserve for tired legs.",
   "t": "Can we get the pram all the way to the room without folding it?",
   "body": "Viv and I each chose a cake. Ian said he’d just have a taste of mine.¶I went back to the counter and ordered the same thing again. The woman put a third fork on the tray without being asked.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Melbourne",
+    "Carlton"
+   ]
+  }
  },
  {
   "date": "202212",
@@ -1093,7 +1529,13 @@ const guides=[
   "ad": "Take a slow walk down Flinders Lane, look at the street art and carry on to the river before dinner.",
   "t": "Do you need our menu choices in advance if the whole table is sharing?",
   "body": "I was halfway through explaining how much I was enjoying the first course when somebody told me it was tongue.¶I finished it. On the walk home I tried to remember which of my children I’d most recently told to try something before deciding they didn’t like it.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Sydney",
+    "Melbourne"
+   ]
+  }
  },
  {
   "date": "202210",
@@ -1108,7 +1550,13 @@ const guides=[
   "ad": "Keep the wedding morning clear for a swim and a hair appointment. In Bangkok take an evening river boat ride when the meetings finish.",
   "t": "Can you arrange a sitter, tell us their hours and put us in touch before we arrive?",
   "body": "I managed to arrange a babysitter in Bangkok and rang Ian to see if he could still make the reception. He asked what he should wear.¶I’d been so occupied getting us both out of the room that I’d given no thought to what either of us would look like once we got there.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Thailand": [
+    "Bangkok",
+    "Phuket"
+   ]
+  }
  },
  {
   "date": "202207",
@@ -1123,7 +1571,14 @@ const guides=[
   "ad": "Take the train up and the cableway back if both are operating. Arrange the transfer between the terminals before setting out.",
   "t": "Will your shuttle collect us from Palm Cove or only from central Cairns?",
   "body": "I conducted a small experiment to see how the three of us might get on in a campervan. Everybody packed a bag and put it on the bed.¶When I came back Viv had taken my bag off the bed to make room for his Lego.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Cairns",
+    "Palm Cove",
+    "Kuranda"
+   ]
+  }
  },
  {
   "date": "202206",
@@ -1138,7 +1593,13 @@ const guides=[
   "ad": "Combine the gallery with lunch in Chippendale. In Noosa take the coastal walk before breakfast.",
   "t": "Which Central exit should I use and what landmark will I see when I come out?",
   "body": "I got lost around Central twice in one day. On the second lap a man asked me for directions.¶He wanted the hotel I was staying in. By the time we got there we were both quite pleased with ourselves.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Sydney",
+    "Noosa"
+   ]
+  }
  },
  {
   "date": "202205",
@@ -1153,7 +1614,12 @@ const guides=[
   "ad": "Choose one Smithsonian museum for the morning. Try an indoor climbing session or a whisky bar in the evening.",
   "t": "Does the museum require a timed pass for the day we’re visiting?",
   "body": "I went looking for somewhere without a white tablecloth. I had pancakes and bottomless tea with a janitor from the Department of Labor.¶He wanted to know what I was doing in Washington. I told him about the conference, the hired climbing shoes and the underground whisky bar. He asked which one I was claiming on expenses.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "United States": [
+    "Washington, DC"
+   ]
+  }
  },
  {
   "date": "202204",
@@ -1168,7 +1634,12 @@ const guides=[
   "ad": "Walk the path towards the creek and take bikes if you have them. Leave the car in the garage until checkout.",
   "t": "Can we store bicycles somewhere other than the balcony?",
   "body": "We’d brought the bikes so we could leave the car behind. At breakfast I discovered the lock was still on the kitchen bench in Brisbane.¶We chose a café with a table immediately beside the bikes and spent a very pleasant morning there.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Kingscliff"
+   ]
+  }
  },
  {
   "date": "202109",
@@ -1183,7 +1654,13 @@ const guides=[
   "ad": "Start at the ocean pool and follow the headland path towards Shelly Beach. Stop at the lookouts.",
   "t": "Is the balcony shaded in the morning and are there enough chairs for all of us?",
   "body": "I had a book, a cup of tea and a very good view of the ocean. Viv needed me to watch him jump into the pool.¶I watched the first thirty jumps. Apparently the thirty-first was the one he’d been practising.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Caloundra",
+    "Sunshine Coast"
+   ]
+  }
  },
  {
   "date": "202105",
@@ -1198,7 +1675,12 @@ const guides=[
   "ad": "Spend the hottest part of the afternoon inside the museum, then head towards Mindil Beach.",
   "t": "What nights is the sunset market running during our stay and how do we get back afterwards?",
   "body": "At the market I chose a laksa and walked down to the sand to watch the sunset. It was an ambitious meal to eat sitting on a slope in white trousers.¶I watched the last of the sun go down standing up.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Darwin"
+   ]
+  }
  },
  {
   "date": "202102",
@@ -1213,7 +1695,13 @@ const guides=[
   "ad": "Follow the sandstone shoreline towards Walsh Bay and come back through the terraces.",
   "t": "Is there building work near the bedroom and what time does it start on weekdays?",
   "body": "We had a tiny bedroom with an excellent view of a building site. I could tell you exactly when the first shift came on.¶I took my tea up to the roof. The foreman was already there in the distance, having his.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Sydney",
+    "Millers Point"
+   ]
+  }
  },
  {
   "date": "202007",
@@ -1228,7 +1716,13 @@ const guides=[
   "ad": "Walk beside the river, let the children loose in the park and leave time for the Sunday market if it’s on.",
   "t": "Can we push two tables together and is there space for the pram?",
   "body": "At dinner we spent half an hour agreeing where to meet for breakfast. In the morning we all walked past the agreed café and sat down at the one with a vacant table.¶Everybody arrived on time.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Sunshine Coast",
+    "Maroochydore"
+   ]
+  }
  },
  {
   "date": "202002",
@@ -1250,9 +1744,20 @@ const guides=[
     "area": "Bronte, Sydney",
     "room": null,
     "details": "Whole apartment · 3 beds",
-    "tip": "I’d ask for the number of stairs on the way back from the beach. The view from the living room only tells you half the story."
+    "tip": "I’d ask for the number of stairs on the way back from the beach. The view from the living room only tells you half the story.",
+    "cities": [
+     "Sydney",
+     "Bronte"
+    ],
+    "country": "Australia"
    }
-  ]
+  ],
+  "stops": {
+   "Australia": [
+    "Sydney",
+    "Bronte"
+   ]
+  }
  },
  {
   "date": "202001",
@@ -1274,9 +1779,18 @@ const guides=[
     "area": "Phnom Penh",
     "room": null,
     "details": "Hotel suite · 2 bedrooms",
-    "tip": "Send the driver a photograph of the entrance. Our booking and the map disagreed about the address."
+    "tip": "Send the driver a photograph of the entrance. Our booking and the map disagreed about the address.",
+    "cities": [
+     "Phnom Penh"
+    ],
+    "country": "Cambodia"
    }
-  ]
+  ],
+  "stops": {
+   "Cambodia": [
+    "Phnom Penh"
+   ]
+  }
  },
  {
   "date": "202001",
@@ -1291,7 +1805,20 @@ const guides=[
   "ad": "Break the journey via Phú Quốc and Sihanoukville. Keep the first full island day for the beach.",
   "t": "Which pier does our ferry use and can somebody meet us there with the bags?",
   "body": "After Bangkok, Ho Chi Minh City, Phú Quốc and a night in Sihanoukville I was ready to stay put. The bungalow had a hammock.¶I got into it with a book. On the ferry home I discovered I was still using the boarding pass as a bookmark on page one.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Vietnam": [
+    "Ho Chi Minh City",
+    "Phú Quốc"
+   ],
+   "Cambodia": [
+    "Koh Rong",
+    "Sihanoukville"
+   ],
+   "Thailand": [
+    "Bangkok"
+   ]
+  }
  },
  {
   "date": "201911",
@@ -1306,7 +1833,14 @@ const guides=[
   "ad": "Keep an hour between classes for the gallery and a coffee. Save the family shopping for Melbourne.",
   "t": "Is the table in the picture a usable desk and is there a power point beside it?",
   "body": "I spent several hours choosing an apartment for three nights in Melbourne. Ian asked how many I’d looked at.¶I told him I’d narrowed it down to six. They were all in the same building.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Armidale",
+    "Melbourne",
+    "Sydney"
+   ]
+  }
  },
  {
   "date": "201907",
@@ -1321,7 +1855,15 @@ const guides=[
   "ad": "Take the ferry upriver and walk back along the foreshore. On the Gold Coast allow a whole day for the resort pools.",
   "t": "Which pool is heated on our dates and how close is the room to the children’s play area?",
   "body": "I made an itinerary for the week. Viv found the map of the resort and made one of his own.¶We managed both by letting him choose the morning activity and declining to specify when morning finished.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Noosa",
+    "Noosaville",
+    "Gold Coast",
+    "Mermaid Beach"
+   ]
+  }
  },
  {
   "date": "201903",
@@ -1336,7 +1878,17 @@ const guides=[
   "ad": "Wait for a clear morning to go up. Keep a second day free in case the clouds settle in.",
   "t": "Is the family room on the ground floor and can we get from the terrace to the sand?",
   "body": "I’d booked the room closest to the beach so I wouldn’t be carting sand through the resort.¶We kept it all in the room instead. I found enough in the bottom of my handbag in Singapore to fill a small eggcup.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Malaysia": [
+    "Penang",
+    "George Town",
+    "Langkawi"
+   ],
+   "Singapore": [
+    "Singapore"
+   ]
+  }
  },
  {
   "date": "201901",
@@ -1351,7 +1903,15 @@ const guides=[
   "ad": "Allow time for a slow drive along the west coast and a late afternoon on the beach. Keep the last Bali night close to your departure point.",
   "t": "Does the transfer price cover the whole family and all the luggage?",
   "body": "I’d packed enough clothes for a week. A woman down the road washed, dried and folded the lot before I’d finished deciding what to wear to dinner.¶For the return flight I had the best packed bag of my life.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Indonesia": [
+    "Bali",
+    "Lombok",
+    "Sanur",
+    "Senggigi"
+   ]
+  }
  },
  {
   "date": "201812",
@@ -1373,9 +1933,20 @@ const guides=[
     "area": "Balmain East, Sydney",
     "room": null,
     "details": "Whole home · Garden",
-    "tip": "I’d look for a garden again, particularly with a child who has had quite enough of sitting on a plane."
+    "tip": "I’d look for a garden again, particularly with a child who has had quite enough of sitting on a plane.",
+    "cities": [
+     "Sydney",
+     "Balmain"
+    ],
+    "country": "Australia"
    }
-  ]
+  ],
+  "stops": {
+   "Australia": [
+    "Sydney",
+    "Balmain"
+   ]
+  }
  },
  {
   "date": "201810",
@@ -1390,7 +1961,13 @@ const guides=[
   "ad": "Look for street art first thing, go back to the pool at lunchtime and head out again for dinner.",
   "t": "Can we use a shower before leaving for the overnight flight via Singapore?",
   "body": "I put Viv to bed on the plane, declined dinner and skipped the film. We treated it like any other night at home.¶It worked beautifully until somebody came down the aisle offering me a hot breakfast in what I considered the middle of the night.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Malaysia": [
+    "George Town",
+    "Penang"
+   ]
+  }
  },
  {
   "date": "201810",
@@ -1412,9 +1989,20 @@ const guides=[
     "area": "Eltham, Victoria",
     "room": "19040009",
     "details": "2 guests · Studio · Kitchen and garden",
-    "tip": "The booking called it Modern, Self Contained and Central. The studio has its own entrance and a small step up to the bed."
+    "tip": "The booking called it Modern, Self Contained and Central. The studio has its own entrance and a small step up to the bed.",
+    "cities": [
+     "Eltham",
+     "Melbourne"
+    ],
+    "country": "Australia"
    }
-  ]
+  ],
+  "stops": {
+   "Australia": [
+    "Eltham",
+    "Melbourne"
+   ]
+  }
  },
  {
   "date": "201809",
@@ -1429,7 +2017,13 @@ const guides=[
   "ad": "Book a guided outing to the wrecks and leave the evening free for sunset on the bay.",
   "t": "Can we get into our room when the launch arrives and where can we change if we can’t?",
   "body": "The children were delighted with the bunks on the landing. At dinner one of them tried a beanbag on the beach and quietly disappeared.¶By the time I’d organised a table inside, she’d found a beanbag for every one of us. I gave up the table.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Tangalooma",
+    "Moreton Island"
+   ]
+  }
  },
  {
   "date": "201808",
@@ -1444,7 +2038,13 @@ const guides=[
   "ad": "Take the town walk in the middle of the day and keep an eye out for the old shopfronts.",
   "t": "Does the heating reach the bedrooms and can it be switched on before a late arrival?",
   "body": "I bought a jumper in Adelaide in case it was cold in Armidale. When I got there I put it on over the jumper I was wearing.¶The woman at the desk said it had warmed up considerably.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Adelaide",
+    "Armidale"
+   ]
+  }
  },
  {
   "date": "201807",
@@ -1459,7 +2059,12 @@ const guides=[
   "ad": "Walk among the trees early and go back to the apartment for the midday sleep. Visit the river in the evening.",
   "t": "Can you confirm a cot in the room and enough space for it away from the air conditioner?",
   "body": "Ian had flown ahead so I gave him one job. Find somewhere we could sit with a sleeping baby and order a drink.¶By the time we arrived he had inspected a very large number of suitable establishments.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Singapore": [
+    "Singapore"
+   ]
+  }
  },
  {
   "date": "201806",
@@ -1481,9 +2086,18 @@ const guides=[
     "area": "San Francisco",
     "room": "23150717",
     "details": "2 guests listed · 1 bedroom · 2 beds",
-    "tip": "It’s handy for Dolores Park. The listing now says two guests, so check the policy on babies and cots before making family plans."
+    "tip": "It’s handy for Dolores Park. The listing now says two guests, so check the policy on babies and cots before making family plans.",
+    "cities": [
+     "San Francisco"
+    ],
+    "country": "United States"
    }
-  ]
+  ],
+  "stops": {
+   "United States": [
+    "San Francisco"
+   ]
+  }
  },
  {
   "date": "201805",
@@ -1505,16 +2119,31 @@ const guides=[
     "area": "Ultimo, Sydney",
     "room": null,
     "details": "May visit · Whole apartment",
-    "tip": "I’d choose the garden apartment with a pram. Check the steps between the street and the front door."
+    "tip": "I’d choose the garden apartment with a pram. Check the steps between the street and the front door.",
+    "cities": [
+     "Sydney",
+     "Ultimo"
+    ],
+    "country": "Australia"
    },
    {
     "name": "Designer’s Loft",
     "area": "Sydney",
     "room": null,
     "details": "July visit · Loft",
-    "tip": "Ask which floor the bathroom is on. You’ll find out how much that matters on the first night with a baby."
+    "tip": "Ask which floor the bathroom is on. You’ll find out how much that matters on the first night with a baby.",
+    "cities": [
+     "Sydney"
+    ],
+    "country": "Australia"
    }
-  ]
+  ],
+  "stops": {
+   "Australia": [
+    "Sydney",
+    "Ultimo"
+   ]
+  }
  },
  {
   "date": "201804",
@@ -1536,9 +2165,19 @@ const guides=[
     "area": "Armidale, NSW",
     "room": null,
     "details": "Self-contained apartment",
-    "tip": "A dining table you can study at after the children go to sleep is worth asking about."
+    "tip": "A dining table you can study at after the children go to sleep is worth asking about.",
+    "cities": [
+     "Armidale"
+    ],
+    "country": "Australia"
    }
-  ]
+  ],
+  "stops": {
+   "Australia": [
+    "Melbourne",
+    "Armidale"
+   ]
+  }
  },
  {
   "date": "201804",
@@ -1560,9 +2199,19 @@ const guides=[
     "area": "Kin Kin, Queensland",
     "room": null,
     "details": "Cottage · Noosa hinterland",
-    "tip": "I’d stop here before the long drive north. Check what you need to bring for breakfast before leaving town."
+    "tip": "I’d stop here before the long drive north. Check what you need to bring for breakfast before leaving town.",
+    "cities": [
+     "Kin Kin"
+    ],
+    "country": "Australia"
    }
-  ]
+  ],
+  "stops": {
+   "Australia": [
+    "Kin Kin",
+    "Seventeen Seventy"
+   ]
+  }
  },
  {
   "date": "201802",
@@ -1577,7 +2226,14 @@ const guides=[
   "ad": "Check which tracks are open and take the coastal walk towards Tallebudgera Creek.",
   "t": "From the front door do we cross a road, a car park or just the grass to get to the sand?",
   "body": "I’d ticked beachfront on the booking form. We could see the beach quite clearly through a gap between two Norfolk Island pines.¶I found an excellent spot under one of them and spent the rest of the weekend there.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Gold Coast",
+    "Burleigh Heads",
+    "Noosa"
+   ]
+  }
  },
  {
   "date": "201712",
@@ -1592,7 +2248,13 @@ const guides=[
   "ad": "Walk across the bridge to The Rocks and return by ferry while everyone still has some energy.",
   "t": "Is there an oven big enough for a family lunch and can we borrow a roasting dish?",
   "body": "The owner asked how many people would be staying. I told her. She then asked how many people would be coming to lunch.¶I asked if I could ring her back after I’d spoken to my family.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Sydney",
+    "Kirribilli"
+   ]
+  }
  },
  {
   "date": "201711",
@@ -1607,7 +2269,12 @@ const guides=[
   "ad": "Go early, allow time for the stairs and save the air-conditioned shops for later.",
   "t": "Which station is closest on foot and do we have to cross a major road to get there?",
   "body": "One hotel was handy for dinner and the other was a couple of stops from the caves. Ian asked how many times I intended to visit the caves.¶We stayed handy for dinner.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Malaysia": [
+    "Kuala Lumpur"
+   ]
+  }
  },
  {
   "date": "201709",
@@ -1622,7 +2289,12 @@ const guides=[
   "ad": "Spend the morning beside the tea-coloured water and finish at Pat Morton Lookout for the coastal view.",
   "t": "Is it a level walk to the lake with a pram and is there somewhere to lock up bikes?",
   "body": "I’d packed an entire basket for a morning at the lake. We got as far as the first picnic table.¶Every time I offered to move on, someone suggested we might as well have another cup of tea while the kettle was hot.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Lennox Head"
+   ]
+  }
  },
  {
   "date": "201707",
@@ -1637,7 +2309,13 @@ const guides=[
   "ad": "Compare the two bays on foot and leave an afternoon clear to sit at Kuto. Check local access with the host.",
   "t": "Which transfers and meals can you confirm for our dates and is the outdoor setting private?",
   "body": "I’d paid particular attention to the little table and two chairs outside our room. Ian wondered whether we’d use them.¶On our last morning we had breakfast there in our swimmers and discussed whether it was worth getting dressed for lunch.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "New Caledonia": [
+    "Nouméa",
+    "Isle of Pines"
+   ]
+  }
  },
  {
   "date": "201706",
@@ -1652,7 +2330,15 @@ const guides=[
   "ad": "Fit the markets and Fishing Boat Harbour into the Perth weekend. In Melbourne leave an hour to explore the arcades.",
   "t": "Does the bedroom face the service lane and what time do the deliveries arrive?",
   "body": "I ordered a very hot cappuccino without the coffee. The Melbourne barista paused long enough for both of us to consider what I’d said.¶He brought me a hot milk with chocolate on top. It was exactly what I wanted.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Sydney",
+    "Perth",
+    "Melbourne",
+    "Fremantle"
+   ]
+  }
  },
  {
   "date": "201702",
@@ -1674,9 +2360,21 @@ const guides=[
     "area": "Dunedin, New Zealand",
     "room": null,
     "details": "Apartment · Self check-in",
-    "tip": "With a long drive between stops I’d choose somewhere we could let ourselves in after dinner."
+    "tip": "With a long drive between stops I’d choose somewhere we could let ourselves in after dinner.",
+    "cities": [
+     "Dunedin"
+    ],
+    "country": "New Zealand"
    }
-  ]
+  ],
+  "stops": {
+   "New Zealand": [
+    "Christchurch",
+    "Queenstown",
+    "Oamaru",
+    "Dunedin"
+   ]
+  }
  },
  {
   "date": "201701",
@@ -1691,7 +2389,20 @@ const guides=[
   "ad": "Take a slow day on the Broads, then allow a separate day for the family at Center Parcs. Buy winter shoes as soon as you land.",
   "t": "Is there standing room in the loft and can the children get to the bathroom at night?",
   "body": "In Epsom I bought a SIM card and winter shoes. Back in Leatherhead the shoes went under the lowest part of the loft roof.¶Every morning I got down on my hands and knees to find them and remembered why I’d left them there.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "United Kingdom": [
+    "Surrey",
+    "Norfolk",
+    "Leatherhead",
+    "Norwich",
+    "Stalham",
+    "Epsom"
+   ],
+   "China": [
+    "Shanghai"
+   ]
+  }
  },
  {
   "date": "201612",
@@ -1706,7 +2417,12 @@ const guides=[
   "ad": "Start from Main Beach and walk towards Tea Tree Bay. Turn around while the youngest is still enjoying the walk.",
   "t": "Can I collect the keys after the Friday drive up from Brisbane and where do I park first?",
   "body": "I left work, collected the children and drove to Noosa. On arrival someone asked what we were doing tomorrow.¶I told them the first activity would be breakfast and the organiser was still considering her options.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Noosa"
+   ]
+  }
  },
  {
   "date": "201609",
@@ -1721,7 +2437,14 @@ const guides=[
   "ad": "Ask the local team to plan a day on the reef around the conditions and a shore day for a village visit by arrangement.",
   "t": "Who meets the boat, where exactly do we land and what is the alternative if the crossing changes?",
   "body": "I wrote to tell the resort to expect us by dinghy. It was the first time I’d been able to give that answer to a hotel asking for my flight number.¶At the other end a man took my bag and asked whether the contents needed drying. I said it might be best to assume they did.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Papua New Guinea": [
+    "Fergusson Island",
+    "Tawali",
+    "Milne Bay"
+   ]
+  }
  },
  {
   "date": "201608",
@@ -1736,7 +2459,15 @@ const guides=[
   "ad": "On a short family visit keep the museum and the waterfront together. Give the airport run its own generous margin.",
   "t": "Will reception store a small bag for the day if we arrive well before the rooms are ready?",
   "body": "After several trips to Sydney and Adelaide I’d become quite good at packing for one night. Then I went to Hobart for the day with the children.¶We took more food than I’d packed for a week away.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Brisbane",
+    "Sydney",
+    "Adelaide",
+    "Hobart"
+   ]
+  }
  },
  {
   "date": "201604",
@@ -1758,16 +2489,32 @@ const guides=[
     "area": "Ban Khili, Luang Prabang",
     "room": null,
     "details": "Whole house · First two nights",
-    "tip": "I’d take the house on the peninsula if most of the day will be spent walking between the temples and the river."
+    "tip": "I’d take the house on the peninsula if most of the day will be spent walking between the temples and the river.",
+    "cities": [
+     "Luang Prabang"
+    ],
+    "country": "Laos"
    },
    {
     "name": "Time Stops in Matata GH’s Bungalow 1",
     "area": "Ban Aham, Luang Prabang",
     "room": null,
     "details": "Private room · Second two nights",
-    "tip": "The second booking was a private room. Check which facilities you’ll be sharing before you move out of a whole house."
+    "tip": "The second booking was a private room. Check which facilities you’ll be sharing before you move out of a whole house.",
+    "cities": [
+     "Luang Prabang"
+    ],
+    "country": "Laos"
    }
-  ]
+  ],
+  "stops": {
+   "Laos": [
+    "Luang Prabang"
+   ],
+   "Thailand": [
+    "Bangkok"
+   ]
+  }
  },
  {
   "date": "201603",
@@ -1789,9 +2536,22 @@ const guides=[
     "area": "Castaways Beach, Queensland",
     "room": "10620121",
     "details": "Whole home · Easter on the Sunshine Coast",
-    "tip": "Our booking called it Peaceful, Quiet, Clean at Beach. With five of us I’d want to see the sleeping arrangements before agreeing to anything."
+    "tip": "Our booking called it Peaceful, Quiet, Clean at Beach. With five of us I’d want to see the sleeping arrangements before agreeing to anything.",
+    "cities": [
+     "Castaways Beach",
+     "Noosa"
+    ],
+    "country": "Australia"
    }
-  ]
+  ],
+  "stops": {
+   "Australia": [
+    "Sydney",
+    "Castaways Beach",
+    "Sunshine Beach",
+    "Noosa"
+   ]
+  }
  },
  {
   "date": "201511",
@@ -1806,7 +2566,13 @@ const guides=[
   "ad": "Cycle round the island early, then leave the afternoon for getting ready. Allow flexibility in the journey home.",
   "t": "If a sailing or flight is cancelled can we extend our room and on what terms?",
   "body": "We got married on Gili T. A volcano then took an interest in the flights out of Bali.¶People had asked how long we intended to stay for the honeymoon. It was the first decision about the wedding that neither of us had to make.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Indonesia": [
+    "Gili Trawangan",
+    "Lombok"
+   ]
+  }
  },
  {
   "date": "201509",
@@ -1828,9 +2594,18 @@ const guides=[
     "area": "Shanghai",
     "room": null,
     "details": "Apartment · Two bedrooms",
-    "tip": "If you plan to hire bikes, check where they can be locked up overnight."
+    "tip": "If you plan to hire bikes, check where they can be locked up overnight.",
+    "cities": [
+     "Shanghai"
+    ],
+    "country": "China"
    }
-  ]
+  ],
+  "stops": {
+   "China": [
+    "Shanghai"
+   ]
+  }
  },
  {
   "date": "201508",
@@ -1852,9 +2627,19 @@ const guides=[
     "area": "Mullumbimby, NSW",
     "room": null,
     "details": "Whole house",
-    "tip": "I’d take a house with enough room for everyone to have dinner inside if the weather turns."
+    "tip": "I’d take a house with enough room for everyone to have dinner inside if the weather turns.",
+    "cities": [
+     "Mullumbimby"
+    ],
+    "country": "Australia"
    }
-  ]
+  ],
+  "stops": {
+   "Australia": [
+    "Mullumbimby",
+    "Brunswick Heads"
+   ]
+  }
  },
  {
   "date": "201506",
@@ -1869,7 +2654,14 @@ const guides=[
   "ad": "Walk down from Parliament through the arcades, stopping for lunch. Do the Adelaide market before the return flight.",
   "t": "Can you turn laundry around overnight and what is the cut-off for handing it in?",
   "body": "I packed one respectable black dress for Melbourne, Adelaide and Sydney. It appeared in three sets of photographs with the same people.¶In Sydney somebody asked where I’d bought it. I decided the experiment had been a success.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Melbourne",
+    "Adelaide",
+    "Sydney"
+   ]
+  }
  },
  {
   "date": "201504",
@@ -1884,7 +2676,12 @@ const guides=[
   "ad": "Walk over the bridge early and watch the river traffic. Come back after dinner to compare the lights.",
   "t": "Can we use a shower on departure day before the overnight flight via Sydney?",
   "body": "I’d changed my flight so I could spend an extra morning in Shanghai. I used it to walk across the same bridge I’d walked across in December.¶This time I stopped halfway and rang Ian to tell him how much warmer it was.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "China": [
+    "Shanghai"
+   ]
+  }
  },
  {
   "date": "201504",
@@ -1899,7 +2696,13 @@ const guides=[
   "ad": "Walk the boardwalk towards the spit and come back by the marina. Put a swim before breakfast on the list.",
   "t": "Can we leave the car in the garage for an hour after checkout?",
   "body": "We had a suite for one night. I opened every cupboard on arrival, found a complete set of saucepans and shut the doors again.¶We ate prawns out of the paper on the balcony. I did use a plate for the shells.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Mooloolaba",
+    "Sunshine Coast"
+   ]
+  }
  },
  {
   "date": "201412",
@@ -1914,7 +2717,12 @@ const guides=[
   "ad": "Give the garden an early start and take the long way back along the river. Pack a warm coat for December.",
   "t": "Can you put each guest’s full name on the booking confirmation before sending it through?",
   "body": "At the embassy I discovered that the hotel appeared to be expecting Ian. I was the one standing there with the paperwork.¶I asked him to add my name to the booking. For the next five nights I got considerable satisfaction from signing for breakfast.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "China": [
+    "Shanghai"
+   ]
+  }
  },
  {
   "date": "201308",
@@ -1929,7 +2737,13 @@ const guides=[
   "ad": "Walk from the old civic district along the river and head indoors at lunchtime. Return to collect your bag before the airport run.",
   "t": "If I arrive at seven in the morning can I have a shower before the room is ready?",
   "body": "I left Brisbane at night and arrived in Singapore in time for breakfast. At the hotel they asked if I’d had breakfast on the plane.¶I said yes. The woman at the desk gave me directions to the nearest place for breakfast.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Singapore": [
+    "Singapore",
+    "Chinatown"
+   ]
+  }
  },
  {
   "date": "201303",
@@ -1944,6 +2758,12 @@ const guides=[
   "ad": "Walk through the Domain to the gallery and carry on towards the harbour if the afternoon is free.",
   "t": "Can you put me in a room away from the street and hold my bag until the workshop finishes?",
   "body": "I sent Ian an email headed London to tell him I’d landed in Sydney. I wanted to know how his trip was going.¶I found the message years later and spent several minutes wondering what on earth I’d been doing in London.",
-  "comic": null
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Sydney",
+    "Darlinghurst"
+   ]
+  }
  }
 ]

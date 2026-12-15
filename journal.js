@@ -10,7 +10,7 @@ function renderBooks(){
  const selection=trips.filter(t=>(!dest.value||t.c.includes(dest.value))&&(!whoFilter.value||t.who===whoFilter.value))
  $('#books').innerHTML=selection.map(t=>`<button class="book" onclick="trip(${t.id})"><img loading="lazy" src="trips/${t.id}/cover.webp" alt=""><div><small>${t.who} · Issue ${t.id}</small><h3>${t.title}</h3><p>${t.route}</p><p>${pages[t.id].length} pages</p></div></button>`).join('')||'<p>No trips match both filters. <button onclick="browse()">Show all trips</button></p>'
 }
-function browse(c=''){box.close();dest.value=c;whoFilter.value='';renderBooks();$('#archive').scrollIntoView()}
+function browse(c=''){box.close();if(!directory.hidden){toggleIndex(false);history.pushState(null,'','#archive')}dest.value=c;whoFilter.value='';renderBooks();$('#archive').scrollIntoView()}
 dest.onchange=whoFilter.onchange=renderBooks
 const seattle={6:'Departure',12:'Via Canada',15:'Seattle, the wine bar and the cantina',18:'The long day',19:'The post-game blues',24:'A night in Seattle',27:'The conference and a night out',29:'Homeward bound'}
 function trip(id){
@@ -42,20 +42,116 @@ const direct={0:[['Casa Blanca','Casa Blanca San Cristobal Galapagos'],['Casa Op
 const nation=$('#nation'),year=$('#year'),query=$('#query'),list=$('#list'),clear=$('#clear')
 const months='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')
 const when=g=>(g.date.length>4?months[Number(g.date.slice(4))-1]+' ':'')+g.date.slice(0,4)
-const countries=g=>g.country.split(' & ')
-const names=[...new Set(guides.flatMap(countries))].sort(),years=[...new Set(guides.map(g=>g.date.slice(0,4)))]
+// Keep each stop with its own country, even on multi-country itineraries.
+const stopsOf=g=>g.stops||{[g.country]:[g.place]}
+const countries=g=>Object.keys(stopsOf(g))
+const alphabetise=(a,b)=>a.localeCompare(b,'en-AU',{sensitivity:'base'})
+const placeKey=s=>fold(s).replaceAll(' ','-')
+const areas=new Map()
+function addArea(country,city,i){
+ const key=placeKey(country)+(city?'/'+placeKey(city):'')
+ if(!areas.has(key))areas.set(key,{key,country,city,ids:new Set()})
+ areas.get(key).ids.add(i)
+}
+guides.forEach((g,i)=>{
+ for(const [country,stops] of Object.entries(stopsOf(g))){
+  addArea(country,'',i)
+  stops.forEach(city=>addArea(country,city,i))
+ }
+})
+const countryList=[...areas.values()].filter(a=>!a.city).sort((a,b)=>alphabetise(a.country,b.country))
+const names=countryList.map(a=>a.country),years=[...new Set(guides.map(g=>g.date.slice(0,4)))]
+const directory=$('#destinations'),areaBar=$('#areaBar')
+let activeArea=null
+const storyCount=n=>n+' '+(n===1?'story':'stories')
+const initial=s=>fold(s).charAt(0).toUpperCase()
+const arrow='<svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 10H17M11 4L17 10L11 16"/></svg>'
+function matchingStays(g){
+ const stays=g.stays||[]
+ if(!nation.value)return stays
+ return stays.filter(s=>(s.country||countries(g)[0])===nation.value&&(!activeArea?.city||!s.cities||s.cities.includes(activeArea.city)))
+}
+function buildIndex(){
+ const letters=[...new Set(names.map(initial))]
+ $('#indexCount').textContent=names.length+' countries and territories · '+storyCount(guides.length)
+ $('#alphabet').innerHTML=letters.map(l=>'<a href="#destinations/'+l+'" aria-label="Countries starting with '+l+'">'+l+'</a>').join('')
+ let previous=''
+ $('#places').innerHTML=countryList.map(country=>{
+  const {key,ids}=country
+  const letter=initial(country.country)
+  const first=letter!==previous
+  previous=letter
+  const cities=[...areas.values()].filter(c=>c.city&&c.country===country.country).sort((a,b)=>alphabetise(a.city,b.city))
+  return `<section class="placeGroup" ${first?'id="destinations/'+letter+'"':''}>
+   <h3><a id="index-${key}" href="#places/${key}">${country.country}<span>${storyCount(ids.size)} ${arrow}</span></a></h3>
+   <ul>${cities.map(c=>`<li><a id="index-${c.key}" href="#places/${c.key}"><span>${c.city}</span><span>${c.ids.size>1?storyCount(c.ids.size):''} ${arrow}</span></a></li>`).join('')}</ul>
+  </section>`
+ }).join('')
+}
+function toggleIndex(open){
+ directory.hidden=!open
+ for(const sel of ['.cover','#journal'])$(sel).hidden=open
+ $('#indexLink').setAttribute('aria-current',open?'page':'false')
+ document.title=open?'Country and city index | White Lady Travel':'White Lady Travel | Nicola Maxwell'
+}
+function showIndex(key){
+ if(box.open)box.close()
+ toggleIndex(true)
+ const item=areas.has(key)?document.getElementById('index-'+key):null
+ const letter=/^[A-Z]$/.test(key)?document.getElementById('destinations/'+key):null
+ if(item){
+  item.scrollIntoView({block:'center'})
+  item.focus({preventScroll:true})
+ }else if(letter){
+  letter.scrollIntoView()
+  letter.querySelector('a').focus({preventScroll:true})
+ }else{
+  window.scrollTo(0,0)
+  $('#directoryTitle').focus({preventScroll:true})
+ }
+}
+function setArea(area){
+ activeArea=area
+ areaBar.hidden=!area
+ const back=area?'#destinations/'+area.key:'#destinations'
+ $('#returnIndex').href=back
+ $('#quickIndex').href=back
+ $('#areaTitle').textContent=area?[...new Set([area.city,area.country].filter(Boolean))].join(', '):'Travel stories'
+ $('#visits').open=false
+ $('#toIndex').hidden=!!area
+ nation.value=area?area.country:''
+}
+function showArea(area){
+ setArea(area)
+ year.value=query.value=''
+ choose('all')
+ $('#guides').scrollIntoView()
+ $('#areaTitle').focus({preventScroll:true})
+}
+function visitLinks(){
+ const links=$('#visits')
+ links.hidden=!activeArea||results.length<2||mode!=='all'
+ if(links.hidden){links.innerHTML='';return}
+ links.innerHTML='<summary>Choose a visit</summary>'+results.map(i=>`<a href="#guide-${slugs[i]}"><time>${when(guides[i])}</time><span>${guides[i].title}</span>${arrow}</a>`).join('')
+}
+buildIndex()
+$('#alphabet').addEventListener('click',e=>{
+ const a=e.target.closest('a')
+ if(a&&a.hash===location.hash){e.preventDefault();openRoute()}
+})
 const options=(a,label)=>'<option value="">'+label+'</option>'+a.map(x=>'<option>'+x+'</option>').join('')
 nation.innerHTML=options(names,'All countries')
 year.innerHTML=options(years,'All years')
-const keys=guides.map(g=>fold([...Object.values(g),...(g.stays||[]).flatMap(s=>["Airbnb",s.area,s.name,s.details,s.tip]),when(g),g.country==='Ecuador'&&g.photos&&g.photos[0]!==61?'Galapagos':'',g.country==='United Kingdom'?'UK England':'',g.country==='United States'?'USA':'',g.comic?'Turtleman '+g.comic:''].join(' ')))
+const keys=guides.map(g=>fold([...Object.values(g),...Object.keys(stopsOf(g)),...Object.values(stopsOf(g)).flat(),...(g.stays||[]).flatMap(s=>["Airbnb",s.area,s.name,s.details,s.tip]),when(g),g.country==='Ecuador'&&g.photos&&g.photos[0]!==61?'Galapagos':'',g.country==='United Kingdom'?'UK England':'',g.country==='United States'?'USA':'',g.comic?'Turtleman '+g.comic:''].join(' ')))
 const slugs=guides.map(g=>g.date+'-'+fold(g.place).replaceAll(' ','-'))
 let mode='all',results=[]
 const pin='<svg aria-hidden="true" width="19" height="23" viewBox="0 0 20 24" fill="none" stroke="currentColor" stroke-width="1.45"><path d="M3 2h14v19l-7-5-7 5Z"/></svg>'
 function listing(){
  const words=fold(query.value).split(' ')
- results=guides.map((g,i)=>i).filter(i=>(mode!=="air"||guides[i].stays?.length)&&(!nation.value||countries(guides[i]).includes(nation.value))&&(!year.value||guides[i].date.startsWith(year.value))&&words.every(w=>keys[i].includes(w)))
- $('.total').textContent=results.length+' stor'+(results.length===1?'y':'ies')
- if(mode==='air'){const n=results.reduce((sum,i)=>sum+guides[i].stays.length,0);$('.total').textContent=n+(n===1?' stay':' stays')}
+ results=guides.map((g,i)=>i).filter(i=>(!activeArea||activeArea.ids.has(i))&&(mode!=="air"||matchingStays(guides[i]).length)&&(!nation.value||countries(guides[i]).includes(nation.value))&&(!year.value||guides[i].date.startsWith(year.value))&&words.every(w=>keys[i].includes(w)))
+ $('.total').textContent=storyCount(results.length)
+ visitLinks()
+ if(mode==='air'){const n=results.reduce((sum,i)=>sum+matchingStays(guides[i]).length,0);$('.total').textContent=n+(n===1?' stay':' stays')}
  clear.hidden=!(nation.value||year.value||query.value||mode!=='all')
  list.innerHTML=results.map(i=>{
  const g=guides[i]
@@ -64,10 +160,15 @@ function listing(){
  return `<button class="entry" onclick="story(${i})"><time>${when(g)}</time><b><i>${g.country}</i>${g.place}</b><span>${mode==='all'?g.title:'<strong>'+g[mode]+'</strong>'+g[mode+'d']+(mode==='h'&&g.stays?'<em class="alsoAir">Airbnb · '+g.stays.map(s=>s.name).join(' / ')+'</em>':'')}</span>${pin}</button>`
  }).join('')||'<p class="empty">No guides match those choices. <button class="underline" onclick="resetList()">Show all destinations</button></p>'
 }
-function choose(m){if(m==='air'&&location.hash!=='#airbnb')history.replaceState(null,'','#airbnb');else if(m!=='air'&&location.hash==='#airbnb')history.replaceState(null,'','#guides');mode=m;document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===mode));listing()}
-function resetList(){nation.value=year.value=query.value='';choose('all')}
+function choose(m){if(!activeArea&&m==='air'&&location.hash!=='#airbnb')history.replaceState(null,'','#airbnb');else if(m!=='air'&&location.hash==='#airbnb')history.replaceState(null,'','#guides');mode=m;document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===mode));listing()}
+function resetList(){if(activeArea||location.hash.startsWith('#guide-'))history.replaceState(null,'','#guides');setArea(null);year.value=query.value='';choose('all')}
 clear.onclick=resetList
-nation.onchange=year.onchange=query.oninput=()=>listing()
+nation.onchange=()=>{
+ const country=nation.value
+ if(activeArea){setArea(null);nation.value=country;history.replaceState(null,'',mode==='air'?'#airbnb':'#guides')}
+ listing()
+}
+year.onchange=query.oninput=()=>listing()
 document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>choose(b.dataset.mode))
 const feature=[[0,'San Cristóbal, Galápagos','Three hotels worth a look and one question to ask about the sea lions.'],[3,'Machu Picchu, Peru','Where to sleep before an early start and where to have lunch before the train.'],[2,'Quito, Ecuador','A room in the old town, potato soup and a market selling second-hand number plates.']]
 $('#featured').innerHTML=feature.map(([i,label,line])=>{
@@ -76,15 +177,15 @@ $('#featured').innerHTML=feature.map(([i,label,line])=>{
 }).join('')
 function mapTo(q){return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q)}
 function link(text,url){return `<a href="${url.startsWith('https://')?url:mapTo(url)}" target="_blank" rel="noopener noreferrer">${text}</a>`}
-function stayBlocks(g){
- return (g.stays||[]).map(s=>{
+function stayBlocks(g,stays=g.stays||[]){
+ return stays.map(s=>{
   const url=s.room?'https://www.airbnb.com/rooms/'+s.room:''
   const heading=s.room?'Airbnb':'Past Airbnb stay'
   return `<div class="stay"><small>${heading} · ${s.area}</small><strong>${s.name}</strong><div class="facts">${s.details}</div><p>${s.tip}</p>${url?`<a class="staylink" target="_blank" rel="noopener noreferrer" href="${url}" aria-label="View ${s.name} and photos on Airbnb">View listing and photos on Airbnb</a>`:'<span class="past">Current listing unconfirmed</span>'}</div>`
  }).join('')
 }
 function airEntry(g,i){
- return `<article class="airEntry"><div><small>${g.country} · ${when(g)}</small><h3>${g.place}</h3><button class="underline" onclick="story(${i})">Read the full story</button></div><div>${stayBlocks(g)}</div></article>`
+ return `<article class="airEntry"><div><small>${g.country} · ${when(g)}</small><h3>${g.place}</h3><button class="underline" onclick="story(${i})">Read the full story</button></div><div>${stayBlocks(g,matchingStays(g))}</div></article>`
 }
 
 function recommend(g,label,key){
@@ -105,6 +206,7 @@ function switchPhoto(id,btn){
 function story(i){
  if(!guides[i])return
  if(box.open)box.close()
+ if(!directory.hidden)toggleIndex(false)
  if(!results.includes(i))resetList()
  else if(mode!=='all')choose('all')
  const anchor='guide-'+slugs[i]
@@ -148,7 +250,39 @@ function searchPosts(){
 }
 $('#intro').textContent=`${trips.length} issues and ${Object.values(pages).flat().length} pages from Ian’s travel comics. Choose an issue to see the route and read the complete comic.`
 listing();renderBooks()
-function openRoute(){if(location.hash==="#airbnb"){choose("air");$("#guides").scrollIntoView();return}const i=slugs.findIndex(s=>location.hash==='#guide-'+s);if(i>=0)story(i)}
+function openRoute(){
+ const route=location.hash.slice(1)
+ if(route==='destinations'||route.startsWith('destinations/')){
+  showIndex(route.slice('destinations/'.length))
+  return
+ }
+ const wasOpen=!directory.hidden
+ toggleIndex(false)
+ if(route.startsWith('places/')){
+  const area=areas.get(route.slice(7))
+  if(area){showArea(area);return}
+  showIndex('');return
+ }
+ if(route==='airbnb'){
+  setArea(null)
+  year.value=query.value=''
+  choose('air')
+  $('#guides').scrollIntoView()
+  return
+ }
+ if(route==='guides'){
+  resetList()
+  $('#guides').scrollIntoView()
+  return
+ }
+ if(route==='archive'){
+  $('#archive').scrollIntoView()
+  return
+ }
+ const i=slugs.findIndex(s=>route==='guide-'+s)
+ if(i>=0){story(i);return}
+ if(wasOpen||activeArea){resetList();window.scrollTo(0,0)}
+}
 openRoute();window.addEventListener('hashchange',openRoute)
 const jump=$('#jump')
 jump.innerHTML=options(years,'Jump to year')
