@@ -10,7 +10,7 @@ function renderBooks(){
  const selection=trips.filter(t=>(!dest.value||t.c.includes(dest.value))&&(!whoFilter.value||t.who===whoFilter.value))
  $('#books').innerHTML=selection.map(t=>`<button class="book" onclick="trip(${t.id})"><img loading="lazy" src="trips/${t.id}/cover.webp" alt=""><div><small>${t.who} · Issue ${t.id}</small><h3>${t.title}</h3><p>${t.route}</p><p>${pages[t.id].length} pages</p></div></button>`).join('')||'<p>No trips match both filters. <button onclick="browse()">Show all trips</button></p>'
 }
-function browse(c=''){box.close();if(!directory.hidden){toggleIndex(false);history.pushState(null,'','#archive')}dest.value=c;whoFilter.value='';renderBooks();$('#archive').scrollIntoView()}
+function browse(c=''){box.close();if(!directory.hidden||!$('#travelMap').hidden){toggleIndex(false);history.pushState(null,'','#archive')}dest.value=c;whoFilter.value='';renderBooks();$('#archive').scrollIntoView()}
 dest.onchange=whoFilter.onchange=renderBooks
 const seattle={6:'Departure',12:'Via Canada',15:'Seattle, the wine bar and the cantina',18:'The long day',19:'The post-game blues',24:'A night in Seattle',27:'The conference and a night out',29:'Homeward bound'}
 function trip(id){
@@ -89,6 +89,8 @@ function buildIndex(){
  }).join('')
 }
 function toggleIndex(open){
+ $('#travelMap').hidden=true
+ $('#mapLink').setAttribute('aria-current','false')
  directory.hidden=!open
  for(const sel of ['.cover','#journal'])$(sel).hidden=open
  $('#indexLink').setAttribute('aria-current',open?'page':'false')
@@ -115,6 +117,7 @@ function setArea(area){
  areaBar.hidden=!area
  const back=area?'#destinations/'+area.key:'#destinations'
  $('#returnIndex').href=back
+ $('#areaMap').href=area?'#map/'+area.key:'#map'
  $('#quickIndex').href=back
  $('#areaTitle').textContent=area?[...new Set([area.city,area.country].filter(Boolean))].join(', '):'Travel stories'
  $('#visits').open=false
@@ -206,7 +209,7 @@ function switchPhoto(id,btn){
 function story(i){
  if(!guides[i])return
  if(box.open)box.close()
- if(!directory.hidden)toggleIndex(false)
+ if(!directory.hidden||!$('#travelMap').hidden)toggleIndex(false)
  if(!results.includes(i))resetList()
  else if(mode!=='all')choose('all')
  const anchor='guide-'+slugs[i]
@@ -216,7 +219,7 @@ function story(i){
 function fullStory(i){
  const g=guides[i],extra=direct[i]||[]
  return `<article class="dispatch" id="guide-${slugs[i]}">
- <div class="byline"><small>${g.country} · ${when(g)}</small><a class="perma" href="#guide-${slugs[i]}" aria-label="Link to ${g.place}">Story link</a></div>
+ <div class="byline"><small>${g.country} · ${when(g)}</small><div><a class="perma mapTrip" href="#map/guide-${slugs[i]}" aria-label="Map for ${g.place}">Map</a><a class="perma" href="#guide-${slugs[i]}" aria-label="Link to ${g.place}">Story link</a></div></div>
  <h2>${g.place}</h2>
  <div class="columns">
  <div class="plan">${recommend(g,'Where to stay','h')}${recommend(g,'Where to eat','f')}${recommend(g,'What to do','a')}
@@ -249,14 +252,46 @@ function searchPosts(){
  };input.oninput();input.focus()
 }
 $('#intro').textContent=`${trips.length} issues and ${Object.values(pages).flat().length} pages from Ian’s travel comics. Choose an issue to see the route and read the complete comic.`
+let mapReady,openMap
+function showMap(key){
+ if(box.open)box.close()
+ toggleIndex(false)
+ $('.cover').hidden=$('#journal').hidden=true
+ $('#travelMap').hidden=false
+ $('#mapLink').setAttribute('aria-current','page')
+ document.title='Travel map | White Lady Travel'
+ window.scrollTo(0,0)
+ $('#mapTitle').focus({preventScroll:true})
+ if(!mapReady){
+  mapReady=new Promise((resolve,reject)=>{
+   const lib=document.createElement('script')
+   lib.src='atlas.js?v=7'
+   lib.onload=resolve
+   lib.onerror=reject
+   document.head.appendChild(lib)
+  })
+ }
+ mapReady.then(()=>{
+  if($('#travelMap').hidden)return
+  if(!openMap)openMap=makeMap()
+  openMap(key)
+  $('#mapMessage').hidden=true
+ }).catch(error=>{
+  console.error(error)
+  $('#mapMessage').textContent='The map could not load. Open the country and city index or refresh this page.'
+  $('#mapMessage').hidden=false
+ })
+}
+
 listing();renderBooks()
 function openRoute(){
  const route=location.hash.slice(1)
+ if(route==='map'||route.startsWith('map/')){showMap(route.slice(4));return}
  if(route==='destinations'||route.startsWith('destinations/')){
   showIndex(route.slice('destinations/'.length))
   return
  }
- const wasOpen=!directory.hidden
+ const wasOpen=!directory.hidden||!$('#travelMap').hidden
  toggleIndex(false)
  if(route.startsWith('places/')){
   const area=areas.get(route.slice(7))
