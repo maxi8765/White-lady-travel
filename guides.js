@@ -222,7 +222,10 @@ const guides=[
    "Germany": [
     "Munich"
    ]
-  }
+  },
+  "photos": [
+   200
+  ]
  },
  {
   "date": "202609",
@@ -290,7 +293,11 @@ const guides=[
     "Corfu",
     "Kassiopi"
    ]
-  }
+  },
+  "photos": [
+   201,
+   202
+  ]
  },
  {
   "date": "202609",
@@ -353,7 +360,11 @@ const guides=[
     "Athens",
     "Corfu"
    ]
-  }
+  },
+  "photos": [
+   203,
+   204
+  ]
  },
  {
   "date": "202608",
@@ -376,7 +387,11 @@ const guides=[
     "Lombok",
     "Ekas"
    ]
-  }
+  },
+  "photos": [
+   205,
+   206
+  ]
  },
  {
   "date": "202607",
@@ -437,7 +452,12 @@ const guides=[
     "Manila",
     "Pasay"
    ]
-  }
+  },
+  "photos": [
+   207,
+   208,
+   209
+  ]
  },
  {
   "date": "202605",
@@ -457,7 +477,10 @@ const guides=[
    "United Kingdom": [
     "London"
    ]
-  }
+  },
+  "photos": [
+   210
+  ]
  },
  {
   "date": "202604",
@@ -677,7 +700,11 @@ const guides=[
    "South Korea": [
     "Seoul"
    ]
-  }
+  },
+  "photos": [
+   211,
+   212
+  ]
  },
  {
   "date": "2026",
@@ -741,7 +768,10 @@ const guides=[
     "Houston",
     "St Louis"
    ]
-  }
+  },
+  "photos": [
+   213
+  ]
  },
  {
   "date": "202512",

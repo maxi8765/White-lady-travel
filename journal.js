@@ -90,7 +90,22 @@ function readPage(id,p){
 }
 box.onkeydown=e=>{if(!box.classList.contains('viewer')||e.target.tagName==='SELECT')return;if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();readPage(current,num+(e.key==='ArrowLeft'?-1:1))}}
 
-const captions={27:'The view across the water in the Galápagos',38:'Nicola and Viv on the boat',39:'Out among the islands',40:'Viv at the lighthouse',41:'Along the path by the water',45:'Viv tries on a tortoise shell',47:'Inside the lava tunnel',48:'Over the rooftops to Puerto Ayora',59:'Inside the basilica in Quito',61:'Basílica del Voto Nacional',63:'Looking for a number plate in Plaza Arenas',66:'A stop in the old town',75:'The railway through Aguas Calientes',76:'The three of us at Machu Picchu',80:'A drink in the Sacred Valley',88:'Our room by the river',89:'A walk through Ollantaytambo',98:'A church in the centre of Lima',99:'The Bridge of Sighs in Barranco',104:'The Pacific from Barranco'}
+const captions={27:'The view across the water in the Galápagos',38:'Nicola and Viv on the boat',39:'Out among the islands',40:'Viv at the lighthouse',41:'Along the path by the water',45:'Viv tries on a tortoise shell',47:'Inside the lava tunnel',48:'Over the rooftops to Puerto Ayora',59:'Inside the basilica in Quito',61:'Basílica del Voto Nacional',63:'Looking for a number plate in Plaza Arenas',66:'A stop in the old town',75:'The railway through Aguas Calientes',76:'The three of us at Machu Picchu',80:'A drink in the Sacred Valley',88:'Our room by the river',89:'A walk through Ollantaytambo',98:'A church in the centre of Lima',99:'The Bridge of Sighs in Barranco',104:'The Pacific from Barranco',
+ 200:"Inside an Oktoberfest tent in Munich",
+ 201:"Corfu Town from the water",
+ 202:"Nicola and Ian on the ferry from Corfu",
+ 203:"The Acropolis above the trees in Athens",
+ 204:"Looking down into the Odeon of Herodes Atticus",
+ 205:"Viv on the scooter in Lombok",
+ 206:"Dinner in Lombok",
+ 207:"At the entrance to Manila’s Chinatown",
+ 208:"A cyclist crossing the square in Intramuros",
+ 209:"A jeepney ride through Manila",
+ 210:"Elizabeth Tower and a passing bus at Westminster",
+ 211:"Looking across the rooftops of Seoul",
+ 212:"Under the curves of Dongdaemun Design Plaza in Seoul",
+ 213:"Snow on the footpath near Busch Stadium in St Louis"
+}
 const direct={0:[['Casa Blanca','Casa Blanca San Cristobal Galapagos'],['Casa Opuntia','Casa Opuntia San Cristobal Galapagos'],['Española','Isla Española Galapagos']],1:[['Angermeyer Waterfront Inn','https://angermeyerwaterfrontinn.com/'],['Los Gemelos','Los Gemelos Galapagos']],3:[['Casa del Sol rooms','https://www.casadelsolhotels.com/rooms'],['El Albergue dining','https://en.elalbergue.com/food-beverages/']],4:[['Isolina','https://www.isolina.pe/']],11:[['Kurrawa dining','https://www.kurrawasurf.com.au/bar-and-bistro']]}
 const nation=$('#nation'),year=$('#year'),query=$('#query'),list=$('#list'),clear=$('#clear')
 const months='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')
@@ -253,7 +268,7 @@ function recommend(g,label,key){
 function gallery(g){
  if(!g.photos)return ''
  const p=g.photos[0]
- return `<figure class="gallery"><img class="mainphoto" loading="lazy" alt="${captions[p]}" src="photos/${p}.webp"><figcaption>${captions[p]}</figcaption><div class="film">${g.photos.map(id=>`<button aria-pressed="${id===p}" aria-label="${captions[id]}" onclick="switchPhoto(${id},this)"><img loading="lazy" src="photos/${id}.webp" alt=""></button>`).join('')}</div></figure>`
+ return `<figure class="gallery"><img class="mainphoto" loading="lazy" decoding="async" alt="${captions[p]}" src="photos/${p}.webp"><figcaption>${captions[p]}</figcaption><div class="film"${g.photos.length===1?' hidden':''}>${g.photos.map(id=>`<button aria-pressed="${id===p}" aria-label="${captions[id]}" onclick="switchPhoto(${id},this)"><img loading="lazy" src="photos/${id}.webp" alt=""></button>`).join('')}</div></figure>`
 }
 function switchPhoto(id,btn){
  const figure=btn.closest('figure'),img=figure.querySelector('.mainphoto');img.src='photos/'+id+'.webp';img.alt=captions[id]
