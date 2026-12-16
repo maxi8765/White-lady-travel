@@ -6,12 +6,65 @@ const allCountries=[...new Set(trips.flatMap(t=>t.c))].sort()
 const getTrip=id=>trips.find(t=>t.id===id)
 const fold=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim()
 dest.innerHTML='<option value="">All destinations</option>'+allCountries.map(c=>`<option>${c}</option>`).join('')
-function renderBooks(){
- const selection=trips.filter(t=>(!dest.value||t.c.includes(dest.value))&&(!whoFilter.value||t.who===whoFilter.value))
- $('#books').innerHTML=selection.map(t=>`<button class="book" onclick="trip(${t.id})"><img loading="lazy" src="trips/${t.id}/cover.webp" alt=""><div><small>${t.who} · Issue ${t.id}</small><h3>${t.title}</h3><p>${t.route}</p><p>${pages[t.id].length} pages</p></div></button>`).join('')||'<p>No trips match both filters. <button onclick="browse()">Show all trips</button></p>'
+const comicMenu=$('#comicMenu'),issueToggle=$('#issueToggle'),comicSearch=$('#comicSearch')
+const issueOrder=$('#issueOrder')
+function setShelf(open){
+ comicMenu.hidden=!open
+ issueToggle.setAttribute('aria-expanded',String(open))
+ if(open)comicMenu.scrollTop=0
 }
-function browse(c=''){box.close();if(!directory.hidden||!$('#travelMap').hidden){toggleIndex(false);history.pushState(null,'','#archive')}dest.value=c;whoFilter.value='';renderBooks();$('#archive').scrollIntoView()}
-dest.onchange=whoFilter.onchange=renderBooks
+issueToggle.onclick=()=>setShelf(comicMenu.hidden)
+$('#shelfHead').onkeydown=e=>{
+ if(e.key==='Escape'&&!comicMenu.hidden){setShelf(false);issueToggle.focus()}
+}
+$('#shelfHead').onfocusout=e=>{if(e.relatedTarget&&!e.currentTarget.contains(e.relatedTarget))setShelf(false)}
+window.addEventListener('click',e=>{if(!e.target.closest('#shelfHead'))setShelf(false)})
+$('#issueList').innerHTML=trips.map(t=>`<li><button type="button" onclick="readFromShelf(${t.id})"><b>${t.id}</b><span>${t.title}</span></button></li>`).join('')
+function readFromShelf(id){
+ setShelf(false)
+ issueToggle.focus({preventScroll:true})
+ readPage(id,1)
+}
+function renderBooks(){
+ const terms=fold(comicSearch.value).split(' ')
+ const selection=trips.filter(t=>{
+  const text=fold([t.title,'Issue '+t.id,t.route,t.who,...t.c].join(' '))
+  return (!dest.value||t.c.includes(dest.value))&&(!whoFilter.value||t.who===whoFilter.value)&&terms.every(q=>/^\d+$/.test(q)?Number(q)===t.id:text.includes(q))
+ })
+ if(issueOrder.value==='old')selection.sort((a,b)=>a.id-b.id)
+ else if(issueOrder.value==='az')selection.sort((a,b)=>a.title.localeCompare(b.title,'en-AU'))
+ else selection.sort((a,b)=>b.id-a.id)
+ const n=selection.length,total=selection.reduce((s,t)=>s+pages[t.id].length,0)
+ $('#issueTotal').textContent=n+' issue'+(n===1?'':'s')+' · '+total+' pages'
+ $('#clearIssues').hidden=!(whoFilter.value||dest.value||comicSearch.value||issueOrder.value==='old'||issueOrder.value==='az')
+ $('#books').innerHTML=selection.map(t=>`<article class="comicCard">
+  <button class="comicCover" aria-label="Read issue ${t.id}, ${t.title}" onclick="readPage(${t.id},1)"><img loading="lazy" src="trips/${t.id}/cover.webp" alt="Turtleman issue ${t.id} cover"></button>
+  <div><small>Issue ${t.id} · ${t.who}</small><h2><button onclick="readPage(${t.id},1)">${t.title}</button></h2>
+  <p>${t.route}</p><div class="comicActions"><button onclick="readPage(${t.id},1)">Read ${pages[t.id].length} pages</button>
+  <button aria-label="Trip notes for issue ${t.id}" onclick="trip(${t.id})">Trip notes</button></div></div>
+ </article>`).join('')||'<p class="empty">No matching issues. <button class="underline" onclick="clearComics()">Show all comics</button></p>'
+}
+function clearComics(c=''){
+ dest.value=c;whoFilter.value=comicSearch.value='';issueOrder.value='new';renderBooks()
+}
+function comicsIndex(){
+ setShelf(false)
+ if(box.open)box.close()
+ toggleIndex(false)
+ $('.cover').hidden=$('#journal').hidden=true
+ $('#archive').hidden=false
+ $('#comicLink').setAttribute('aria-current','page')
+ document.title='Turtleman comic index | White Lady Travel'
+ window.scrollTo(0,0)
+ $('#comicTitle').focus({preventScroll:true})
+}
+function browse(c=''){
+ if(location.hash!=='#comics')history.pushState(null,'','#comics')
+ clearComics(c)
+ comicsIndex()
+}
+dest.onchange=whoFilter.onchange=issueOrder.onchange=comicSearch.oninput=renderBooks
+$('#clearIssues').onclick=()=>clearComics()
 const seattle={6:'Departure',12:'Via Canada',15:'Seattle, the wine bar and the cantina',18:'The long day',19:'The post-game blues',24:'A night in Seattle',27:'The conference and a night out',29:'Homeward bound'}
 function trip(id){
  const t=getTrip(id),total=pages[id].length
@@ -89,6 +142,8 @@ function buildIndex(){
  }).join('')
 }
 function toggleIndex(open){
+ $('#archive').hidden=true
+ $('#comicLink').setAttribute('aria-current','false')
  $('#travelMap').hidden=true
  $('#mapLink').setAttribute('aria-current','false')
  directory.hidden=!open
@@ -209,7 +264,7 @@ function switchPhoto(id,btn){
 function story(i){
  if(!guides[i])return
  if(box.open)box.close()
- if(!directory.hidden||!$('#travelMap').hidden)toggleIndex(false)
+ if(!directory.hidden||!$('#travelMap').hidden||!$('#archive').hidden)toggleIndex(false)
  if(!results.includes(i))resetList()
  else if(mode!=='all')choose('all')
  const anchor='guide-'+slugs[i]
@@ -251,7 +306,6 @@ function searchPosts(){
  $('#results').innerHTML=out||'<p>No matches. Try another place or word.</p>'
  };input.oninput();input.focus()
 }
-$('#intro').textContent=`${trips.length} issues and ${Object.values(pages).flat().length} pages from Ian’s travel comics. Choose an issue to see the route and read the complete comic.`
 let mapReady,openMap
 function showMap(key){
  if(box.open)box.close()
@@ -286,12 +340,14 @@ function showMap(key){
 listing();renderBooks()
 function openRoute(){
  const route=location.hash.slice(1)
+ setShelf(false)
+ if(route==='comics'||route==='archive'){comicsIndex();return}
  if(route==='map'||route.startsWith('map/')){showMap(route.slice(4));return}
  if(route==='destinations'||route.startsWith('destinations/')){
   showIndex(route.slice('destinations/'.length))
   return
  }
- const wasOpen=!directory.hidden||!$('#travelMap').hidden
+ const wasOpen=!directory.hidden||!$('#travelMap').hidden||!$('#archive').hidden
  toggleIndex(false)
  if(route.startsWith('places/')){
   const area=areas.get(route.slice(7))
@@ -308,10 +364,6 @@ function openRoute(){
  if(route==='guides'){
   resetList()
   $('#guides').scrollIntoView()
-  return
- }
- if(route==='archive'){
-  $('#archive').scrollIntoView()
   return
  }
  const i=slugs.findIndex(s=>route==='guide-'+s)
