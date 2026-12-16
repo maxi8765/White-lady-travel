@@ -1772,7 +1772,7 @@ const guides=[
    {
     "name": "Bronte Beach Views by The Scout Group",
     "area": "Bronte, Sydney",
-    "room": null,
+    "room": "36953446",
     "details": "Whole apartment · 3 beds",
     "tip": "I’d ask for the number of stairs on the way back from the beach. The view from the living room only tells you half the story.",
     "cities": [
@@ -1807,7 +1807,7 @@ const guides=[
    {
     "name": "TeaHouse Hotel – Two Bedroom Suite",
     "area": "Phnom Penh",
-    "room": null,
+    "room": "21806736",
     "details": "Hotel suite · 2 bedrooms",
     "tip": "Send the driver a photograph of the entrance. Our booking and the map disagreed about the address.",
     "cities": [
@@ -1961,7 +1961,7 @@ const guides=[
    {
     "name": "Luxurious Renovated Home in East Balmain with Garden",
     "area": "Balmain East, Sydney",
-    "room": null,
+    "room": "1352336",
     "details": "Whole home · Garden",
     "tip": "I’d look for a garden again, particularly with a child who has had quite enough of sitting on a plane.",
     "cities": [
@@ -2147,7 +2147,7 @@ const guides=[
    {
     "name": "Luxurious & Location – Central Garden",
     "area": "Ultimo, Sydney",
-    "room": null,
+    "room": "22345526",
     "details": "May visit · Whole apartment",
     "tip": "I’d choose the garden apartment with a pram. Check the steps between the street and the front door.",
     "cities": [
@@ -2159,7 +2159,7 @@ const guides=[
    {
     "name": "Designer’s Loft",
     "area": "Sydney",
-    "room": null,
+    "room": "6947055",
     "details": "July visit · Loft",
     "tip": "Ask which floor the bathroom is on. You’ll find out how much that matters on the first night with a baby.",
     "cities": [
@@ -2193,7 +2193,7 @@ const guides=[
    {
     "name": "Armidale Ace Apartments",
     "area": "Armidale, NSW",
-    "room": null,
+    "room": "5060278",
     "details": "Self-contained apartment",
     "tip": "A dining table you can study at after the children go to sleep is worth asking about.",
     "cities": [
@@ -2227,7 +2227,7 @@ const guides=[
    {
     "name": "Kin Kin Cottage Retreat",
     "area": "Kin Kin, Queensland",
-    "room": null,
+    "room": "23188931",
     "details": "Cottage · Noosa hinterland",
     "tip": "I’d stop here before the long drive north. Check what you need to bring for breakfast before leaving town.",
     "cities": [
@@ -2388,7 +2388,7 @@ const guides=[
    {
     "name": "Suite 3 – Spacious living area",
     "area": "Dunedin, New Zealand",
-    "room": null,
+    "room": "16076434",
     "details": "Apartment · Self check-in",
     "tip": "With a long drive between stops I’d choose somewhere we could let ourselves in after dinner.",
     "cities": [
@@ -2622,7 +2622,7 @@ const guides=[
    {
     "name": "Grand Boutique 2B Home – Central Shanghai",
     "area": "Shanghai",
-    "room": null,
+    "room": "5586513",
     "details": "Apartment · Two bedrooms",
     "tip": "If you plan to hire bikes, check where they can be locked up overnight.",
     "cities": [
