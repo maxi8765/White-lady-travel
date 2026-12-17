@@ -341,7 +341,7 @@ function showMap(key){
  if(!mapReady){
   mapReady=new Promise((resolve,reject)=>{
    const lib=document.createElement('script')
-   lib.src='atlas.js?v=8'
+   lib.src='atlas.js?v=9'
    lib.onload=resolve
    lib.onerror=reject
    document.head.appendChild(lib)
