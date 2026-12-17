@@ -376,3 +376,5 @@ header{position:relative;z-index:5}
 .stats{display:flex;gap:28px;margin:14px 0 6px;padding:14px 0;border-block:1px solid var(--rule)}
 .stats b{display:block;font:30px/1 Georgia;color:var(--red)}
 .stats small{display:block;margin-top:6px;font-size:12px;letter-spacing:.5px}
+button.perma{padding:0;font:13px Arial,sans-serif;border-radius:0;cursor:pointer}
+.shareBox .option{display:block}

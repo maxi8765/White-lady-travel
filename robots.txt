@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://maxi8765.github.io/White-lady-travel/sitemap.xml

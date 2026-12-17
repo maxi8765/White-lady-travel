@@ -15,6 +15,12 @@ From the repository root run `python3 -m http.server 8000` and open [localhost:8
 
 The site can be served from the root of a static host. This is a standalone copy. Changes here do not automatically update the separately hosted ChatGPT Site.
 
+## Sharing and search
+
+Each trip has its own static page in `guide/`, with a preview image in `og/`, so shared links unfurl with a picture and search engines can index every trip. `sitemap.xml` and `robots.txt` point search engines at them.
+
+After editing `guides.js`, rebuild these from the repository root with `python3 tools/build_pages.py` (needs Pillow: `pip install Pillow`). The site address used in the tags is set at the top of that script.
+
 ## Original issue 33 PDF
 
 The 37 pages load directly as images in the comic viewer. For the original PDF, `trips/33/Issue_33.html` loads six parts in order and presents the complete file for reading or downloading. Serve the site over HTTP or HTTPS so the browser can fetch them.

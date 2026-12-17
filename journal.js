@@ -291,7 +291,7 @@ function story(i){
 function fullStory(i){
  const g=guides[i],extra=direct[i]||[]
  return `<article class="dispatch" id="guide-${slugs[i]}">
- <div class="byline"><small>${g.country} · ${when(g)}</small><div><a class="perma mapTrip" href="#map/guide-${slugs[i]}" aria-label="Map for ${g.place}">Map</a><a class="perma" href="#guide-${slugs[i]}" aria-label="Link to ${g.place}">Story link</a></div></div>
+ <div class="byline"><small>${g.country} · ${when(g)}</small><div><a class="perma mapTrip" href="#map/guide-${slugs[i]}" aria-label="Map for ${g.place}">Map</a><a class="perma" href="#guide-${slugs[i]}" aria-label="Link to ${g.place}">Story link</a><button class="perma" onclick="shareTrip(${i})" aria-label="Share ${g.place}">Share</button></div></div>
  <h2>${g.place}</h2>
  <div class="columns">
  <div class="plan"${g.h||g.f||g.a||g.t||extra.length?'':' hidden'}>${recommend(g,'Where to stay','h')}${recommend(g,'Where to eat','f')}${recommend(g,'What to do','a')}
@@ -400,3 +400,13 @@ $('#allStories').onclick=()=>{resetList();$('#guides').scrollIntoView()}
 const progress=$('#quick')
 const tracker=new IntersectionObserver(records=>{for(const r of records)if(r.target.id==='guides')progress.hidden=!r.isIntersecting})
 tracker.observe($('#guides'))
+
+// Share a trip using its static page, which carries the preview image and description.
+function shareTrip(i){
+ const g=guides[i],url=new URL('guide/'+slugs[i]+'.html',location.href.split('#')[0]).href,title=g.place+': '+g.title
+ if(navigator.share){navigator.share({title,url}).catch(()=>{});return}
+ const u=encodeURIComponent(url),t=encodeURIComponent(title)
+ const links=[['WhatsApp','https://wa.me/?text='+t+'%20'+u],['Facebook','https://www.facebook.com/sharer/sharer.php?u='+u],['X','https://x.com/intent/post?url='+u+'&text='+t],['Email','mailto:?subject='+t+'&body='+u]]
+ show('<article class="shareBox"><small>Share</small><h2>'+g.place+'</h2>'+links.map(([n,h])=>'<a class="option" target="_blank" rel="noopener" href="'+h+'">'+n+'</a>').join('')+'<button class="option" id="copyLink">Copy link</button></article>')
+ const c=document.getElementById('copyLink');c.onclick=()=>navigator.clipboard.writeText(url).then(()=>{c.textContent='Link copied'},()=>prompt('Copy this link',url))
+}
