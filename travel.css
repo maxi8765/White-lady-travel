@@ -378,3 +378,10 @@ header{position:relative;z-index:5}
 .stats small{display:block;margin-top:6px;font-size:12px;letter-spacing:.5px}
 button.perma{padding:0;font:13px Arial,sans-serif;border-radius:0;cursor:pointer}
 .shareBox .option{display:block}
+.fanClub{margin:6px 0 18px;padding:14px 16px;background:#f5f1e7;border-top:3px solid var(--red)}
+.fanClub .fans b{display:block;font:34px/1 Georgia,serif;color:var(--red)}.fanClub .fans small{letter-spacing:.5px}
+.fanClub ul{list-style:none;margin:10px 0 0;padding:0;font:14px/1.5 Arial,sans-serif}
+.fanClub li{display:flex;justify-content:space-between;gap:12px;padding:4px 0;border-top:1px solid var(--rule)}
+.fanClub .press{display:block;margin-top:16px}.fanClub .clips li{display:block}.fanClub .clips i{display:block;font:italic 15px Georgia,serif;color:var(--ink)}
+.fanClub .fine{font:12px/1.5 Arial,sans-serif;color:#555;margin:12px 0 0}
+
