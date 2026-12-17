@@ -970,6 +970,26 @@ const guides=[
   }
  },
  {
+  "date": "202507",
+  "country": "Australia",
+  "place": "Byron Bay",
+  "title": "JMSD retreat",
+  "h": "",
+  "hd": "",
+  "f": "",
+  "fd": "",
+  "a": "",
+  "ad": "",
+  "t": "",
+  "body": "The JMSD retreat in Byron Bay, 29 July to 1 August 2025.",
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Byron Bay"
+   ]
+  }
+ },
+ {
   "date": "202505",
   "country": "United States",
   "place": "San Diego",
@@ -1930,6 +1950,26 @@ const guides=[
    "Australia": [
     "Sydney",
     "Millers Point"
+   ]
+  }
+ },
+ {
+  "date": "202012",
+  "country": "Australia",
+  "place": "Byron Bay",
+  "title": "Foundry IP weekend away",
+  "h": "",
+  "hd": "",
+  "f": "",
+  "fd": "",
+  "a": "",
+  "ad": "",
+  "t": "",
+  "body": "The Foundry IP weekend away in Byron Bay, 4 to 6 December 2020.",
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Byron Bay"
    ]
   }
  },
