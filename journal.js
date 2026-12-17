@@ -413,7 +413,7 @@ function shareTrip(i){
 
 // Satire: the follower count and press clippings are jokes, not claims.
 function fanClub(){
- const fans=[['Sea lions, San Cristóbal','612,000'],['Hotel night managers who know my name','3,400'],['Housekeepers I have asked about the other rooms','2,950'],['Iguanas (unverified)','400,000'],['Viv','1, under protest']]
- const press=[['The Turndown Service Times','“The guest we now brief new staff about.”'],['Minibar Weekly','“She checked the fire exits before the minibar. Twice.”'],['The Sea Lion Herald','“Arf.”'],['Lobby Chair Digest','“Has sat in more lobbies than our entire editorial team.”']]
- return '<section class="fanClub"><div class="fans"><b>1,000,000+</b><small>followers*</small></div><ul>'+fans.map(([w,n])=>'<li><span>'+w+'</span><span>'+n+'</span></li>').join('')+'</ul><small class="press">As seen in</small><ul class="clips">'+press.map(([o,q])=>'<li><i>'+o+'</i>'+q+'</li>').join('')+'</ul><p class="fine">*Every sea lion on San Cristóbal was counted twice. They all look the same and none of them would sign the form.</p></section>'
+ const fans=[['Hotel night managers who know my name','3,400'],['Housekeepers I have asked about the other rooms','2,950'],['Viv','1, under protest']]
+ const press=[['The Turndown Service Times','“The guest we now brief new staff about.”'],['Minibar Weekly','“She checked the fire exits before the minibar. Twice.”'],['Lobby Chair Digest','“Has sat in more lobbies than our entire editorial team.”']]
+ return '<section class="fanClub"><div class="fans"><b>1,000,000+</b><small>followers*</small></div><ul>'+fans.map(([w,n])=>'<li><span>'+w+'</span><span>'+n+'</span></li>').join('')+'</ul><small class="press">As seen in</small><ul class="clips">'+press.map(([o,q])=>'<li><i>'+o+'</i>'+q+'</li>').join('')+'</ul><p class="fine">*Includes everyone who has ever been shown the hotel room photos on my phone.</p></section>'
 }
