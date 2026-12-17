@@ -304,8 +304,13 @@ function fullStory(i){
  </div></div>
  </article>`
 }
+function tripStats(){
+ const yrs=guides.map(g=>+g.date.slice(0,4)),first=Math.min(...yrs),last=Math.max(...yrs)
+ const tips=guides.reduce((n,g)=>n+['hd','fd','ad','t'].filter(k=>g[k]).length+(g.stays||[]).filter(s=>s.tip).length,0)
+ return `<div class="stats" aria-label="Trip history"><div><b>${last-first+1}</b><small>years, ${first} to ${last}</small></div><div><b>${guides.length}</b><small>trips</small></div><div><b>${tips}</b><small>travel tips</small></div></div>`
+}
 function about(){
- show(`<article><small>White Lady Travel</small><h2>Nicola Maxwell</h2><img src="nicola.webp" class="bioimg" style="aspect-ratio:auto;width:33%;margin:20px 0 16px 18px" alt="Nicola as Turtlewoman"><p>My dream job is to be a travel agent. I go on holiday and spend quite a bit of it looking at other people’s hotel rooms.</p><p>On San Cristóbal I inspected three hotels before lunch. I’d have liked to see a fourth but Ian and Viv were hungry and I’d already decided where we were eating.</p><p>Ian draws our travels in his Turtleman comics. I’m Turtlewoman, Viv is Turtleboy and this is where I keep the details I’d want before booking the same trip again.</p><p>Tap a place name in a guide to find it on the map. For older trips I’d check the hotel name, the menu and the opening days before setting out.</p><button class="option" onclick="story(0)">My hotel shortlist for San Cristóbal</button><button class="option" onclick="browse()">The Turtleman collection</button></article>`)
+ show(`<article><small>White Lady Travel</small><h2>Nicola Maxwell</h2>${tripStats()}<img src="nicola.webp" class="bioimg" style="aspect-ratio:auto;width:33%;margin:20px 0 16px 18px" alt="Nicola as Turtlewoman"><p>My dream job is to be a travel agent. I go on holiday and spend quite a bit of it looking at other people’s hotel rooms.</p><p>On San Cristóbal I inspected three hotels before lunch. I’d have liked to see a fourth but Ian and Viv were hungry and I’d already decided where we were eating.</p><p>Ian draws our travels in his Turtleman comics. I’m Turtlewoman, Viv is Turtleboy and this is where I keep the details I’d want before booking the same trip again.</p><p>Tap a place name in a guide to find it on the map. For older trips I’d check the hotel name, the menu and the opening days before setting out.</p><button class="option" onclick="story(0)">My hotel shortlist for San Cristóbal</button><button class="option" onclick="browse()">The Turtleman collection</button></article>`)
 }
 function searchPosts(){
  show('<h2>Search guides and comics</h2><input type="search" aria-label="Search guides and comics" placeholder="Try Quito, Lombok or sea lions"><div id="results"></div>')
