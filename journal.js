@@ -403,11 +403,15 @@ tracker.observe($('#guides'))
 
 // Share a trip using its static page, which carries the preview image and description.
 function shareTrip(i){
- const g=guides[i],url=new URL('guide/'+slugs[i]+'.html',location.href.split('#')[0]).href,title=g.place+': '+g.title
+ const g=guides[i]
+ shareLink(new URL('guide/'+slugs[i]+'.html',location.href.split('#')[0]).href,g.place+': '+g.title,g.place)
+}
+function shareSite(){shareLink(location.href.split('#')[0],'White Lady Travel | Nicola Maxwell','White Lady Travel')}
+function shareLink(url,title,label){
  if(navigator.share){navigator.share({title,url}).catch(()=>{});return}
  const u=encodeURIComponent(url),t=encodeURIComponent(title)
  const links=[['WhatsApp','https://wa.me/?text='+t+'%20'+u],['Facebook','https://www.facebook.com/sharer/sharer.php?u='+u],['X','https://x.com/intent/post?url='+u+'&text='+t],['Email','mailto:?subject='+t+'&body='+u]]
- show('<article class="shareBox"><small>Share</small><h2>'+g.place+'</h2>'+links.map(([n,h])=>'<a class="option" target="_blank" rel="noopener" href="'+h+'">'+n+'</a>').join('')+'<button class="option" id="copyLink">Copy link</button></article>')
+ show('<article class="shareBox"><small>Share</small><h2>'+label+'</h2>'+links.map(([n,h])=>'<a class="option" target="_blank" rel="noopener" href="'+h+'">'+n+'</a>').join('')+'<button class="option" id="copyLink">Copy link</button></article>')
  const c=document.getElementById('copyLink');c.onclick=()=>navigator.clipboard.writeText(url).then(()=>{c.textContent='Link copied'},()=>prompt('Copy this link',url))
 }
 
