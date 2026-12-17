@@ -221,7 +221,7 @@ let mode='all',results=[]
 const pin='<svg aria-hidden="true" width="19" height="23" viewBox="0 0 20 24" fill="none" stroke="currentColor" stroke-width="1.45"><path d="M3 2h14v19l-7-5-7 5Z"/></svg>'
 function listing(){
  const words=fold(query.value).split(' ')
- results=guides.map((g,i)=>i).filter(i=>(!activeArea||activeArea.ids.has(i))&&(mode!=="air"||matchingStays(guides[i]).length)&&(!nation.value||countries(guides[i]).includes(nation.value))&&(!year.value||guides[i].date.startsWith(year.value))&&words.every(w=>keys[i].includes(w)))
+ results=guides.map((g,i)=>i).filter(i=>(!activeArea||activeArea.ids.has(i))&&(mode!=="air"||matchingStays(guides[i]).length)&&(!["h","f","a"].includes(mode)||guides[i][mode])&&(!nation.value||countries(guides[i]).includes(nation.value))&&(!year.value||guides[i].date.startsWith(year.value))&&words.every(w=>keys[i].includes(w)))
  $('.total').textContent=storyCount(results.length)
  visitLinks()
  if(mode==='air'){const n=results.reduce((sum,i)=>sum+matchingStays(guides[i]).length,0);$('.total').textContent=n+(n===1?' stay':' stays')}
@@ -262,7 +262,9 @@ function airEntry(g,i){
 }
 
 function recommend(g,label,key){
- const name=g[key],q=name+(countries(g).length>1||name.includes(g.country)?'':', '+g.country)
+ const name=g[key]
+ if(!name)return ''
+ const q=name+(countries(g).length>1||name.includes(g.country)?'':', '+g.country)
  return `<section><small>${label}</small><div>${link(name,q)}<p>${g[key+'d']}</p>${key==='h'?stayBlocks(g):''}</div></section>`
 }
 function gallery(g){
@@ -292,12 +294,12 @@ function fullStory(i){
  <div class="byline"><small>${g.country} · ${when(g)}</small><div><a class="perma mapTrip" href="#map/guide-${slugs[i]}" aria-label="Map for ${g.place}">Map</a><a class="perma" href="#guide-${slugs[i]}" aria-label="Link to ${g.place}">Story link</a></div></div>
  <h2>${g.place}</h2>
  <div class="columns">
- <div class="plan">${recommend(g,'Where to stay','h')}${recommend(g,'Where to eat','f')}${recommend(g,'What to do','a')}
- <section class="ask"><small>Ask before booking</small><p>“${g.t}”</p></section>
+ <div class="plan"${g.h||g.f||g.a||g.t||extra.length?'':' hidden'}>${recommend(g,'Where to stay','h')}${recommend(g,'Where to eat','f')}${recommend(g,'What to do','a')}
+ ${g.t?`<section class="ask"><small>Ask before booking</small><p>“${g.t}”</p></section>`:''}
  ${extra.length?'<div class="direct">'+extra.map(a=>link(...a)).join('')+'</div>':''}
  </div>
  <div class="prose"><h3 class="diary">${g.title}</h3>
- ${g.body.split('¶').map(t=>'<p>'+t+'</p>').join('')}
+ ${(g.body||'').split('¶').filter(Boolean).map(t=>'<p>'+t+'</p>').join('')}
  ${gallery(g)}
  ${i===0?'<button class="underline" onclick="readPage(33,32)">See Nicola’s hotel inspection on page 32</button>':''}
  ${g.comic?`<button class="comicLink" onclick="trip(${g.comic})"><img alt="" loading="lazy" src="trips/${g.comic}/cover.webp"><span><small>Turtleman · Issue ${g.comic}</small>${getTrip(g.comic).title}</span></button>`:''}

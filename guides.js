@@ -865,6 +865,26 @@ const guides=[
   }
  },
  {
+  "date": "202511",
+  "country": "Australia",
+  "place": "The Rocks, Sydney",
+  "title": "Harbour Rocks",
+  "h": "Harbour Rocks by Ode Hotels, 34 Harrington Street, Sydney",
+  "hd": "",
+  "f": "",
+  "fd": "",
+  "a": "",
+  "ad": "",
+  "t": "",
+  "body": "Stayed at Harbour Rocks by Ode Hotels from 7 to 9 November 2025.",
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Sydney"
+   ]
+  }
+ },
+ {
   "date": "202509",
   "country": "Japan",
   "place": "Tokyo & Kyoto",
@@ -926,6 +946,26 @@ const guides=[
   "stops": {
    "Indonesia": [
     "Nusa Lembongan"
+   ]
+  }
+ },
+ {
+  "date": "202508",
+  "country": "Australia",
+  "place": "Brisbane",
+  "title": "IPSANZ Annual Conference",
+  "h": "The Westin Brisbane, 111 Mary Street",
+  "hd": "",
+  "f": "",
+  "fd": "",
+  "a": "",
+  "ad": "",
+  "t": "",
+  "body": "The 38th IPSANZ Annual Conference at The Westin Brisbane, 29 to 31 August 2025, with the conference dinner on the Saturday.",
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Brisbane"
    ]
   }
  },
@@ -1022,6 +1062,66 @@ const guides=[
    "Australia": [
     "Melbourne",
     "South Wharf"
+   ]
+  }
+ },
+ {
+  "date": "202504",
+  "country": "Australia",
+  "place": "Brisbane",
+  "title": "IPTA Annual Conference",
+  "h": "W Brisbane, 81 North Quay",
+  "hd": "",
+  "f": "",
+  "fd": "",
+  "a": "",
+  "ad": "",
+  "t": "",
+  "body": "The IPTA 2025 Annual Conference at the W Brisbane, 2 to 4 April 2025.",
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Brisbane"
+   ]
+  }
+ },
+ {
+  "date": "202502",
+  "country": "United States",
+  "place": "Louisville",
+  "title": "Running USA Industry Conference",
+  "h": "Galt House Hotel, Louisville",
+  "hd": "",
+  "f": "",
+  "fd": "",
+  "a": "",
+  "ad": "",
+  "t": "",
+  "body": "Ian flew to Louisville via San Francisco and Washington for the 2025 Running USA Industry Conference, 1 to 6 February 2025, and stayed at the Galt House Hotel.",
+  "comic": null,
+  "stops": {
+   "United States": [
+    "Louisville"
+   ]
+  }
+ },
+ {
+  "date": "202501",
+  "country": "Australia",
+  "place": "Point Lookout",
+  "title": "Sandcastles",
+  "h": "Sandcastles 2, Point Lookout",
+  "hd": "",
+  "f": "",
+  "fd": "",
+  "a": "",
+  "ad": "",
+  "t": "",
+  "body": "Stayed at Sandcastles 2, Point Lookout, on 25 and 26 January 2025.",
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Point Lookout"
    ]
   }
  },
@@ -1210,6 +1310,26 @@ const guides=[
   }
  },
  {
+  "date": "202408",
+  "country": "Australia",
+  "place": "The Rocks, Sydney",
+  "title": "Sydney Harbour Hotel",
+  "h": "Sydney Harbour Hotel, The Rocks",
+  "hd": "",
+  "f": "",
+  "fd": "",
+  "a": "",
+  "ad": "",
+  "t": "",
+  "body": "Stayed at the Sydney Harbour Hotel in The Rocks from 16 to 18 August 2024.",
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Sydney"
+   ]
+  }
+ },
+ {
   "date": "202406",
   "country": "Indonesia",
   "place": "Labuan Bajo & Gili Air",
@@ -1289,6 +1409,46 @@ const guides=[
   "stops": {
    "Australia": [
     "Canberra"
+   ]
+  }
+ },
+ {
+  "date": "202403",
+  "country": "Australia",
+  "place": "Noosa",
+  "title": "The Cove Noosa",
+  "h": "The Cove Noosa, Apartment 7",
+  "hd": "",
+  "f": "",
+  "fd": "",
+  "a": "",
+  "ad": "",
+  "t": "",
+  "body": "Stayed at The Cove Noosa, Apartment 7, from 8 to 11 March 2024.",
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Noosa"
+   ]
+  }
+ },
+ {
+  "date": "202401",
+  "country": "Australia",
+  "place": "Abbotsford, Melbourne",
+  "title": "Warehouse apartment",
+  "h": "Luxury warehouse apartment close to CBD, Abbotsford",
+  "hd": "",
+  "f": "",
+  "fd": "",
+  "a": "",
+  "ad": "",
+  "t": "",
+  "body": "Stayed in a warehouse apartment in Abbotsford from 11 to 15 January 2024.",
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Melbourne"
    ]
   }
  },
@@ -1373,6 +1533,26 @@ const guides=[
   "stops": {
    "Australia": [
     "Melbourne"
+   ]
+  }
+ },
+ {
+  "date": "202310",
+  "country": "Australia",
+  "place": "Sydney",
+  "title": "QT Sydney",
+  "h": "QT Sydney",
+  "hd": "",
+  "f": "",
+  "fd": "",
+  "a": "",
+  "ad": "",
+  "t": "",
+  "body": "Stayed at QT Sydney from 3 to 5 October 2023.",
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Sydney"
    ]
   }
  },
@@ -1672,6 +1852,26 @@ const guides=[
   }
  },
  {
+  "date": "202204",
+  "country": "United Kingdom",
+  "place": "London",
+  "title": "London",
+  "h": "",
+  "hd": "",
+  "f": "",
+  "fd": "",
+  "a": "",
+  "ad": "",
+  "t": "",
+  "body": "In London from 27 to 29 April 2022.",
+  "comic": null,
+  "stops": {
+   "United Kingdom": [
+    "London"
+   ]
+  }
+ },
+ {
   "date": "202109",
   "country": "Australia",
   "place": "Caloundra",
@@ -1892,6 +2092,46 @@ const guides=[
     "Noosaville",
     "Gold Coast",
     "Mermaid Beach"
+   ]
+  }
+ },
+ {
+  "date": "201905",
+  "country": "Australia",
+  "place": "Brisbane",
+  "title": "LESANZ Annual Conference",
+  "h": "Howard Smith Wharves, Brisbane",
+  "hd": "",
+  "f": "",
+  "fd": "",
+  "a": "",
+  "ad": "",
+  "t": "",
+  "body": "The LESANZ national conference at Howard Smith Wharves, 15 to 17 May 2019, with the committee dinner on the first night.",
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Brisbane"
+   ]
+  }
+ },
+ {
+  "date": "201904",
+  "country": "Australia",
+  "place": "Gold Coast",
+  "title": "IPTA Annual Conference",
+  "h": "Sheraton Grand Mirage Resort, Main Beach",
+  "hd": "",
+  "f": "",
+  "fd": "",
+  "a": "",
+  "ad": "",
+  "t": "",
+  "body": "The IPTA 2019 Annual Conference at the Sheraton Grand Mirage Resort on the Gold Coast, 10 to 13 April 2019.",
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Gold Coast"
    ]
   }
  },
@@ -2451,6 +2691,26 @@ const guides=[
   "stops": {
    "Australia": [
     "Noosa"
+   ]
+  }
+ },
+ {
+  "date": "201611",
+  "country": "Australia",
+  "place": "Sydney",
+  "title": "IP Statistics for Decision Makers",
+  "h": "",
+  "hd": "",
+  "f": "",
+  "fd": "",
+  "a": "",
+  "ad": "",
+  "t": "",
+  "body": "The IP Statistics for Decision Makers conference in Sydney, 15 and 16 November 2016.",
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Sydney"
    ]
   }
  },
