@@ -3382,7 +3382,7 @@ const guides=[
   "a": "North Gorge Walk",
   "ad": "In July the humpbacks go past close to the headland. Bring binoculars and patience.",
   "t": "Does the ferry booking include the car, or is that separate?",
-  "body": "We went to Straddie in July for the whales. The whales went past in July for us.¶I counted eleven from the deck. Viv counted two hundred, but she was counting waves.",
+  "body": "We went to Straddie in July for the whales. The whales went past in July for us.¶I counted eleven from the deck. Viv counted two hundred, but he was counting waves.",
   "comic": null,
   "stays": [
    {

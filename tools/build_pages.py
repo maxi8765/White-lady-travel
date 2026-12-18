@@ -28,7 +28,7 @@ from urllib.parse import quote
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
-SITE = "https://maxi8765.github.io/White-lady-travel/"
+SITE = "https://whiteladytravel.com/"
 NAME = "White Lady Travel"
 AUTHOR = "Nicola Maxwell"
 ROOT = Path(__file__).resolve().parent.parent
