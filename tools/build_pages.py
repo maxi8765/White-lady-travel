@@ -189,6 +189,7 @@ const url={url_js},title={title_js},n=document.getElementById('native'),c=docume
 if(navigator.share){{n.hidden=false;n.onclick=()=>navigator.share({{title,url}}).catch(()=>{{}})}}
 c.onclick=()=>navigator.clipboard.writeText(url).then(()=>{{c.textContent='Link copied'}},()=>{{prompt('Copy this link',url)}})
 </script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "318589241fe44265bc02ce779039217b"}}'></script><!-- End Cloudflare Web Analytics -->
 </html>
 """
 
