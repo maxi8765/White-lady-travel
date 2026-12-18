@@ -1032,7 +1032,7 @@ const guides=[
   "a": "High Street, Northcote",
   "ad": "Walk the strip from Westgarth to the Peacock Inn and stop wherever the record shops make you.",
   "t": "Is the entrance on High Street or around the back?",
-  "body": "I had one night in Melbourne for work, so I booked the street Time Out had just named the coolest in the world.¶Everyone on it already knew. I was the only person with a wheelie bag.",
+  "body": "We had one night in Melbourne, so I booked us onto the street Time Out had just named the coolest in the world.¶Everyone on it already knew. We were the only people with a wheelie bag and two children looking for the nearest toilet.",
   "comic": null,
   "stays": [
    {
@@ -3382,7 +3382,7 @@ const guides=[
   "a": "North Gorge Walk",
   "ad": "In July the humpbacks go past close to the headland. Bring binoculars and patience.",
   "t": "Does the ferry booking include the car, or is that separate?",
-  "body": "We went to Straddie in July for the whales. The whales went past in July for us.¶I counted eleven from the deck. Viv counted two hundred, but he was counting waves.",
+  "body": "We went to Straddie in July for the whales. The whales went past in July for us.¶I counted eleven from the deck. The big kids counted two hundred, but they were counting waves. Viv slept through all of it.",
   "comic": null,
   "stays": [
    {
@@ -3700,7 +3700,7 @@ const guides=[
   "a": "Portobello Road Market",
   "ad": "Saturday is antiques and crowds. Friday is easier.",
   "t": "How steep are the stairs to the studio?",
-  "body": "In Amsterdam the studio stairs were so steep I carried the suitcase up backwards.¶In London we lived in Notting Hill for a week and nobody once fell in love with us in a bookshop.",
+  "body": "This was Ian’s trip. He had a solar conference in Amsterdam and took his daughter along, then the two of them went on to London.¶I’m told the studio stairs were so steep he carried the suitcase up backwards. In Notting Hill they lived for a week by the market and nobody once fell in love with them in a bookshop.",
   "comic": null,
   "stays": [
    {
@@ -3785,7 +3785,7 @@ const guides=[
   "a": "Dolores Park",
   "ad": "Take a picnic up the hill and look back over the city.",
   "t": "Is street parking permit only?",
-  "body": "Everyone warns you about San Francisco in July. In the Mission it was warm, sunny and full of burritos.¶We went back across town to the fog once, to check it was still there.",
+  "body": "Ian went to San Francisco for a solar trade show and stayed in the Mission.¶Everyone warns you about San Francisco in July. In the Mission it was warm, sunny and full of burritos, so he says.",
   "comic": null,
   "stays": [
    {
@@ -4065,7 +4065,7 @@ const guides=[
   "a": "The canals of Treviso",
   "ad": "Walk the river channels and the old walls in a loop. It’s the Venice nobody photographs.",
   "t": "How far is it from the train station with luggage?",
-  "body": "One night in Treviso, which is where the cheap flights to Venice actually land.¶I liked it better than Venice. Don’t tell Venice.",
+  "body": "Ian had meetings near Treviso and stayed one night on the river.¶He liked it better than Venice. Don’t tell Venice.",
   "comic": null,
   "stays": [
    {
@@ -4150,7 +4150,7 @@ const guides=[
   "a": "Canal Saint-Martin",
   "ad": "Walk up from the eleventh on a summer evening and join everyone sitting on the edge.",
   "t": "Is there a lift to the duplex?",
-  "body": "Late June in Munich and Paris is the best idea I have ever had, along with everyone else in Europe.¶In Paris we ate dinner on the balcony every night and pretended we lived there.",
+  "body": "Ian’s trip. A solar conference in Munich, then Paris with his daughter.¶He came home with photos of the Eiffel Tower, the Mona Lisa and a great many skulls from the catacombs, which I gather were her choice.",
   "comic": null,
   "stays": [
    {
@@ -4197,7 +4197,7 @@ const guides=[
   "a": "Tianzifang",
   "ad": "Get lost in the lanes before the shops open, then get lost again after.",
   "t": "Is the lane entrance easy to find at night?",
-  "body": "I chose the flat for the bath. In Shanghai in May that was a mistake. A cold shower would have been better.¶We spent the evenings walking under the plane trees in the old French Concession instead.",
+  "body": "Ian was in Shanghai for the big solar expo. He chose the flat for the bath.¶In Shanghai in May a cold shower would have been better, he admits. He spent the evenings walking under the plane trees in the old French Concession instead.",
   "comic": null,
   "stays": [
    {
@@ -4366,7 +4366,7 @@ const guides=[
   "a": "Fuxing Park",
   "ad": "Go in the morning for the tai chi, the ballroom dancing and the card games.",
   "t": "How warm does the bungalow get in December?",
-  "body": "Our bungalow had its own cinema. We watched one film and then fell asleep, which is what happens at the actual cinema too.¶December in Shanghai is cold, damp and full of dumplings, two of which are good.",
+  "body": "Another of Ian’s Shanghai trips. This time the bungalow had its own cinema.¶He watched one film and fell asleep, which is what happens at the actual cinema too.",
   "comic": null,
   "stays": [
    {
@@ -4448,7 +4448,7 @@ const guides=[
   "a": "Piazza dei Signori, Treviso",
   "ad": "Have an aperitivo under the arches and watch the town walk past.",
   "t": "How many bridges from the station to the attic?",
-  "body": "One night in an attic in Venice, three bridges and two wrong turns from the station.¶Then three nights in Treviso, where everything was ten minutes away and nothing was underwater.",
+  "body": "Ian’s trip again. One night in an attic in Venice, three bridges and two wrong turns from the station, in a fog so thick he photographed it.¶Then three nights in Treviso, where everything was ten minutes away and nothing was underwater.",
   "comic": null,
   "stays": [
    {
@@ -4568,7 +4568,7 @@ const guides=[
   "a": "Adelaide Botanic Garden",
   "ad": "Walk through to the Palm House and the Bicentennial Conservatory.",
   "t": "Is there off-street parking?",
-  "body": "Two nights in Adelaide in August, in a cottage called Tango.¶It takes two. There were two of us. The listing was right about everything.",
+  "body": "Ian and his daughter had two nights in Adelaide in a cottage called Tango.¶They rode bikes through the Park Lands and visited the pandas. It takes two, and there were two of them.",
   "comic": null,
   "stays": [
    {
@@ -4699,7 +4699,7 @@ const guides=[
   "a": "kunanyi/Mount Wellington",
   "ad": "Drive to the summit for the view, and bring a coat even in November.",
   "t": "Is it walking distance to Salamanca?",
-  "body": "Hobart in November. Warm in the apartment and four seasons on the mountain.¶We went to the market on Saturday and came home with a chopping board.",
+  "body": "Hobart in November with the children. Warm in the apartment and four seasons on the mountain.¶The highlight was feeding the kangaroos at Bonorong, which beat MONA, at least according to the people who were feeding the kangaroos.",
   "comic": null,
   "stays": [
    {
