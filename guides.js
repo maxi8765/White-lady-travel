@@ -3219,7 +3219,7 @@ const guides=[
    {
     "name": "A Treasure in a World Heritage City",
     "area": "Ban Khili, Luang Prabang",
-    "room": null,
+    "room": "7282093",
     "details": "Whole house · First two nights",
     "tip": "I’d take the house on the peninsula if most of the day will be spent walking between the temples and the river.",
     "cities": [
@@ -3230,7 +3230,7 @@ const guides=[
    {
     "name": "Time Stops in Matata GH’s Bungalow 1",
     "area": "Ban Aham, Luang Prabang",
-    "room": null,
+    "room": "4310297",
     "details": "Private room · Second two nights",
     "tip": "The second booking was a private room. Check which facilities you’ll be sharing before you move out of a whole house.",
     "cities": [
@@ -3373,7 +3373,7 @@ const guides=[
    {
     "name": "Classic Mullumbimby Home",
     "area": "Mullumbimby, NSW",
-    "room": null,
+    "room": "17401689",
     "details": "Whole house",
     "tip": "I’d take a house with enough room for everyone to have dinner inside if the weather turns.",
     "cities": [
