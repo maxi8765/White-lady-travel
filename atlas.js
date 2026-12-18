@@ -30,7 +30,7 @@
 ;
 // Simplified Natural Earth world outlines from the QGIS world map.
 // Geographic centres are approximate and independent of the accommodation information.
-const coordinates={
+const coordinates={"Liverpool":[53.408, -2.991],"Gympie":[-26.19, 152.665],"Treviso":[45.666, 12.243],"Newcastle":[-32.927, 151.776],"Edinburgh":[55.953, -3.189],"Piombino":[42.925, 10.526],"Tlayacapan":[18.956, -98.981],"New Brighton":[-28.509, 153.553],"Coolangatta":[-28.168, 153.536],"Ubud":[-8.507, 115.263],"San Mateo Río Hondo":[16.111, -96.454],"Camogli":[44.349, 9.155],"Callian":[43.623, 6.753],"Uluwatu":[-8.815, 115.087],"Crosby":[53.49, -3.03],"Wickham":[-32.92, 151.757],"Toowong":[-27.485, 152.992],"Cottesloe":[-31.994, 115.752],"Venice":[45.44, 12.316],"Northcote":[-37.77, 144.998],"Uralla":[-30.641, 151.501],
 "Louisville":[38.253,-85.759],"Point Lookout":[-27.427,153.537],
 "Gjirokastër":[40.075,20.138],"Sarandë":[39.874,20.007],
 "Buenos Aires":[-34.604,-58.382],"Mendoza":[-32.89,-68.844],"San Telmo":[-34.621,-58.372],

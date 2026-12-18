@@ -1021,6 +1021,40 @@ const guides=[
   ]
  },
  {
+  "date": "202509",
+  "country": "Australia",
+  "place": "Northcote, Melbourne",
+  "title": "One night on the coolest street",
+  "h": "Heart of Northcote",
+  "hd": "A private studio a few steps off High Street. Bring earplugs if you want to sleep before the last tram.",
+  "f": "Lune Croissanterie, Fitzroy",
+  "fd": "Go early on the way into town. The queue is part of the experience and moves faster than it looks.",
+  "a": "High Street, Northcote",
+  "ad": "Walk the strip from Westgarth to the Peacock Inn and stop wherever the record shops make you.",
+  "t": "Is the entrance on High Street or around the back?",
+  "body": "I had one night in Melbourne for work, so I booked the street Time Out had just named the coolest in the world.¶Everyone on it already knew. I was the only person with a wheelie bag.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "Heart of Northcote",
+    "area": "Northcote, Melbourne",
+    "room": "597329818733863277",
+    "details": "Apartment · High Street",
+    "tip": "I’d ask for the quieter side. High Street keeps going well after the bars stop pretending to close.",
+    "cities": [
+     "Melbourne"
+    ],
+    "country": "Australia"
+   }
+  ],
+  "stops": {
+   "Australia": [
+    "Melbourne",
+    "Northcote"
+   ]
+  }
+ },
+ {
   "date": "202508",
   "country": "Indonesia",
   "place": "Nusa Lembongan",
@@ -1476,6 +1510,17 @@ const guides=[
      "Bali"
     ],
     "country": "Indonesia"
+   },
+   {
+    "name": "Central Ubud Villa • Infinity Pool • Walk Everywhere",
+    "area": "Ubud, Bali",
+    "room": "19021370",
+    "details": "Villa · Private pool",
+    "tip": "Five minutes’ walk from the Yoga Barn. Bring mosquito spray for the jungle side.",
+    "cities": [
+     "Ubud"
+    ],
+    "country": "Indonesia"
    }
   ],
   "stops": {
@@ -1511,6 +1556,40 @@ const guides=[
    293,
    294
   ]
+ },
+ {
+  "date": "202408",
+  "country": "Australia",
+  "place": "New Brighton",
+  "title": "Listening to the waves",
+  "h": "Listening to waves at New Brighton ‘Beach House’",
+  "hd": "Three bedrooms under tall trees with the beach a short walk away.",
+  "f": "Hotel Brunswick",
+  "fd": "Sit in the beer garden under the fig trees and order the fish.",
+  "a": "New Brighton beach to the Brunswick River",
+  "ad": "Walk south along the sand at low tide and finish at the river mouth.",
+  "t": "How do we get down to the beach from the house?",
+  "body": "It was one night, which is exactly the right length for a beach house when you have to leave before anyone gets settled.¶The listing promised the sound of waves. It delivered, mostly at three in the morning.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "Listening to waves at New Brighton ‘Beach House’",
+    "area": "New Brighton, NSW",
+    "room": "53114009",
+    "details": "Holiday home · 100 metres to the beach",
+    "tip": "Ask which bedroom faces the trees. That’s the one where you actually hear the waves.",
+    "cities": [
+     "New Brighton"
+    ],
+    "country": "Australia"
+   }
+  ],
+  "stops": {
+   "Australia": [
+    "New Brighton",
+    "Brunswick Heads"
+   ]
+  }
  },
  {
   "date": "202406",
@@ -1656,6 +1735,19 @@ const guides=[
   "photos": [
    304,
    305
+  ],
+  "stays": [
+   {
+    "name": "Luxury warehouse apartment close to CBD",
+    "area": "Melbourne",
+    "room": "17365886",
+    "details": "Loft · Warehouse",
+    "tip": "Towering ceilings. Ask how warm it stays in January.",
+    "cities": [
+     "Melbourne"
+    ],
+    "country": "Australia"
+   }
   ]
  },
  {
@@ -1684,6 +1776,85 @@ const guides=[
    306,
    307
   ]
+ },
+ {
+  "date": "202312",
+  "country": "Australia",
+  "place": "Coolangatta",
+  "title": "New Year in the pink",
+  "h": "The Pink Hotel Coolangatta",
+  "hd": "A mid-century motel painted the colour of a strawberry milkshake, right across from the beach.",
+  "f": "Rainbow Bay Surf Club",
+  "fd": "Get a table on the deck and watch the surfers at Snapper Rocks.",
+  "a": "Point Danger",
+  "ad": "Walk up to the headland on New Year’s Day and stand with one foot in each state.",
+  "t": "Is there parking, or do we leave the car somewhere in New South Wales?",
+  "body": "I wanted to see in the New Year somewhere pink. It turns out there is exactly one option.¶At midnight we were on the balcony. At 12:05 everyone else was on theirs too.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "The Artist Suite, The Pink Hotel",
+    "area": "Coolangatta, Gold Coast",
+    "room": "38532764",
+    "details": "Boutique hotel · Mid-century",
+    "tip": "Book early for New Year. Ask for a room away from the street if you want to hear the countdown and nothing after it.",
+    "cities": [
+     "Coolangatta"
+    ],
+    "country": "Australia"
+   }
+  ],
+  "stops": {
+   "Australia": [
+    "Gold Coast",
+    "Coolangatta"
+   ]
+  }
+ },
+ {
+  "date": "202312",
+  "country": "Mexico",
+  "place": "Tlayacapan & the Sierra Sur",
+  "title": "A loft on the plaza and a mud cabin",
+  "h": "Rancho Efraín",
+  "hd": "A mud cabin on a ranch in the pine forests of the Sierra Sur. Very quiet, very cold at night.",
+  "f": "The market, Tlayacapan",
+  "fd": "Eat at the stalls by the plaza and buy a clay pot you can’t possibly fit in the luggage.",
+  "a": "Ex-convento de San Juan Bautista",
+  "ad": "The sixteenth-century monastery in Tlayacapan is on the UNESCO list and has the mummies to prove it.",
+  "t": "How far up the dirt road is the cabin, and will a hire car make it?",
+  "body": "Tlayacapan is a Pueblo Mágico, which as far as I could tell means there is always a brass band somewhere.¶Then we drove to a mud cabin in the mountains of Oaxaca. It was the quietest place I have ever slept, until the rooster.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "Entire loft Don Porfirio in Magical Tlayacapan",
+    "area": "Tlayacapan, Morelos",
+    "room": "48791856",
+    "details": "Loft · Main square",
+    "tip": "Ask whether there’s a fiesta. If there is, earplugs. If there isn’t, there will be.",
+    "cities": [
+     "Tlayacapan"
+    ],
+    "country": "Mexico"
+   },
+   {
+    "name": "Mud cabin, Rancho Efraín",
+    "area": "San Mateo Río Hondo, Oaxaca",
+    "room": "737893095788098537",
+    "details": "Cabin · Mountain ranch",
+    "tip": "Bring warm clothes. It’s Oaxaca, but it’s also a mountain in December.",
+    "cities": [
+     "San Mateo Río Hondo"
+    ],
+    "country": "Mexico"
+   }
+  ],
+  "stops": {
+   "Mexico": [
+    "Tlayacapan",
+    "San Mateo Río Hondo"
+   ]
+  }
  },
  {
   "date": "202311",
@@ -1806,6 +1977,52 @@ const guides=[
   "photos": [
    314,
    315
+  ],
+  "stays": [
+   {
+    "name": "Rome Colosseo Luxury downtown",
+    "area": "Rome",
+    "room": "5968401",
+    "details": "Apartment · Eighteenth-century building",
+    "tip": "Three bedrooms by the Colosseum. Ask about the stairs before the lift.",
+    "cities": [
+     "Rome"
+    ],
+    "country": "Italy"
+   },
+   {
+    "name": "Old Town 1-Bedroom Apartment",
+    "area": "Piombino, Tuscany",
+    "room": "3279864",
+    "details": "Apartment · Historic centre",
+    "tip": "Ground floor in the old town. Handy for the Elba ferry.",
+    "cities": [
+     "Piombino"
+    ],
+    "country": "Italy"
+   },
+   {
+    "name": "Panorama Paradiso",
+    "area": "Ruta di Camogli, Liguria",
+    "room": "912931718090964912",
+    "details": "Apartment · Sea view",
+    "tip": "High above Camogli. Ask about parking on the hill.",
+    "cities": [
+     "Camogli"
+    ],
+    "country": "Italy"
+   },
+   {
+    "name": "L’agapanthe",
+    "area": "Callian, Provence",
+    "room": "917265829931150010",
+    "details": "House · Hilltop village",
+    "tip": "At the foot of the castle. Park at the bottom and walk up.",
+    "cities": [
+     "Callian"
+    ],
+    "country": "France"
+   }
   ]
  },
  {
@@ -1833,7 +2050,65 @@ const guides=[
   "photos": [
    316,
    317
+  ],
+  "stays": [
+   {
+    "name": "Amazing loft, Paris La Fayette",
+    "area": "9th arrondissement, Paris",
+    "room": "46308484",
+    "details": "Loft · Five bedrooms",
+    "tip": "Near the covered passages. Ask about the lift for luggage.",
+    "cities": [
+     "Paris"
+    ],
+    "country": "France"
+   },
+   {
+    "name": "Princes Cottage",
+    "area": "Norwich",
+    "room": "50609870",
+    "details": "Medieval townhouse · Elm Hill",
+    "tip": "Moments from Elm Hill. Expect low beams.",
+    "cities": [
+     "Norwich"
+    ],
+    "country": "United Kingdom"
+   }
   ]
+ },
+ {
+  "date": "202308",
+  "country": "Australia",
+  "place": "Cottesloe, Perth",
+  "title": "Two nights by the beach in Perth",
+  "h": "Cottesloe beachside apartment",
+  "hd": "A short walk from the sand, the Indiana and the sunset.",
+  "f": "Indiana Cottesloe",
+  "fd": "Book a table by the window and time it for sunset over the Indian Ocean.",
+  "a": "Cottesloe Beach",
+  "ad": "Swim out to the pylon if the water’s calm. Watch someone else do it if it isn’t.",
+  "t": "Can we check in late if the flight from the east is delayed?",
+  "body": "I went to Perth for two nights on the way to Europe. Nobody does this. It’s like stopping in Adelaide on the way to Sydney.¶But the sun went down into the sea, which it never does at home, and I watched every minute of it.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "Cottesloe beachside apartment",
+    "area": "Cottesloe, Perth",
+    "room": "767166318685365897",
+    "details": "Apartment · Beachside",
+    "tip": "I’d book the ground floor if you’re arriving with luggage straight off the flight.",
+    "cities": [
+     "Perth"
+    ],
+    "country": "Australia"
+   }
+  ],
+  "stops": {
+   "Australia": [
+    "Perth",
+    "Cottesloe"
+   ]
+  }
  },
  {
   "date": "202305",
@@ -1906,6 +2181,19 @@ const guides=[
   "photos": [
    322,
    323
+  ],
+  "stays": [
+   {
+    "name": "Lotus Gogh City Luxury and Boutique Apartment",
+    "area": "Hobart",
+    "room": "31063137",
+    "details": "Apartment · Antiques and modern",
+    "tip": "Every room has something to look at. Ask which bedroom is quietest.",
+    "cities": [
+     "Hobart"
+    ],
+    "country": "Australia"
+   }
   ]
  },
  {
@@ -2152,6 +2440,52 @@ const guides=[
    339,
    340
   ]
+ },
+ {
+  "date": "202204",
+  "country": "United Kingdom",
+  "place": "Edinburgh & Crosby",
+  "title": "Victoria Street and the iron men",
+  "h": "Victoria Street flat",
+  "hd": "A two-bedroom flat on the curved street everyone photographs, a minute below the castle.",
+  "f": "Oink, Victoria Street",
+  "fd": "Hog roast rolls from a shop window. Get the crackling.",
+  "a": "Another Place, Crosby Beach",
+  "ad": "A hundred cast-iron men by Antony Gormley stand along the shore looking out to sea. Go at low tide to meet them properly.",
+  "t": "How many flights of stairs up to the flat?",
+  "body": "Our flat was on Victoria Street, which the listing called Diagon Alley. Every tourist in Edinburgh agreed and stood outside our door.¶In Crosby the beach was full of iron men staring at the horizon. Nobody stood outside our door.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "Spacious 2Bed in Heart of Old Town (Diagon Alley)",
+    "area": "Victoria Street, Edinburgh",
+    "room": "7028596",
+    "details": "Apartment · Old Town",
+    "tip": "It’s a minute from the Royal Mile, so ask how many stairs before you book. Edinburgh flats are all stairs.",
+    "cities": [
+     "Edinburgh"
+    ],
+    "country": "United Kingdom"
+   },
+   {
+    "name": "Lovely Crosby Home Very Close to the Beach",
+    "area": "Crosby, Merseyside",
+    "room": "18022434",
+    "details": "Apartment · Near the beach",
+    "tip": "Ask about parking on the street. Crosby is easy, Liverpool isn’t.",
+    "cities": [
+     "Crosby"
+    ],
+    "country": "United Kingdom"
+   }
+  ],
+  "stops": {
+   "United Kingdom": [
+    "Edinburgh",
+    "Crosby",
+    "Liverpool"
+   ]
+  }
  },
  {
   "date": "202109",
@@ -2410,6 +2744,72 @@ const guides=[
   ]
  },
  {
+  "date": "201909",
+  "country": "Australia",
+  "place": "Sydney",
+  "title": "A long weekend in a stylish flat",
+  "h": "Stylish Flat @ Amazing Location",
+  "hd": "A designer flat in the inner city, which the listing describes, accurately, as stylish.",
+  "f": "Bourke Street Bakery, Surry Hills",
+  "fd": "Get there before the pork and fennel sausage rolls run out.",
+  "a": "Bondi to Coogee coastal walk",
+  "ad": "Start at Bondi and stop for a swim at Bronte on the way.",
+  "t": "Is the long weekend a problem for check-in?",
+  "body": "It was the October long weekend and the whole of Sydney had left town except us.¶We had the coastal walk almost to ourselves, along with the other people who had also stayed for exactly that reason.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "Stylish Flat @ Amazing Location",
+    "area": "Sydney",
+    "room": "6442238",
+    "details": "Apartment · City fringe",
+    "tip": "Ask about the building’s lifts before you book with a pram.",
+    "cities": [
+     "Sydney"
+    ],
+    "country": "Australia"
+   }
+  ],
+  "stops": {
+   "Australia": [
+    "Sydney"
+   ]
+  }
+ },
+ {
+  "date": "201908",
+  "country": "Australia",
+  "place": "Armidale",
+  "title": "A retreat behind the house",
+  "h": "Quiet beautifully appointed Retreat",
+  "hd": "A detached cottage behind the main house, two blocks from town.",
+  "f": "New England Brewing Co., Uralla",
+  "fd": "Drive twenty minutes south for a tasting paddle and a pie.",
+  "a": "Saumarez Homestead",
+  "ad": "An Edwardian mansion on a farm on the edge of town, with gardens that come back to life in spring.",
+  "t": "Is there a heater, and how many?",
+  "body": "I keep going back to Armidale. Somebody I love lives there, and in August so does the frost.¶The cottage was perfect. I lay in bed listening to the heater work harder than anyone I know.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "Quiet beautifully appointed Retreat",
+    "area": "Armidale, NSW",
+    "room": "37331841",
+    "details": "Cottage · Central",
+    "tip": "Ask for extra blankets. Armidale in late winter doesn’t care what the calendar says.",
+    "cities": [
+     "Armidale"
+    ],
+    "country": "Australia"
+   }
+  ],
+  "stops": {
+   "Australia": [
+    "Armidale"
+   ]
+  }
+ },
+ {
   "date": "201907",
   "country": "Australia",
   "place": "Noosaville & Mermaid Beach",
@@ -2437,6 +2837,53 @@ const guides=[
   ]
  },
  {
+  "date": "201907",
+  "country": "Australia",
+  "place": "Newcastle & Toowong",
+  "title": "Newcastle to Brisbane",
+  "h": "Modern Two Bedrooms+Study Apartment, Toowong",
+  "hd": "A furnished apartment near the river with a study for the bits of work you brought on holiday.",
+  "f": "Merewether Surfhouse",
+  "fd": "Breakfast upstairs with the whole of the beach below.",
+  "a": "Newcastle Ocean Baths",
+  "ad": "The art deco baths are free. The water in July is not, emotionally.",
+  "t": "Is there a lift, or do we carry the suitcases up?",
+  "body": "We broke the drive north with a night in Newcastle. I swam in the ocean baths in July to prove a point. Nobody asked me what the point was.¶Then a week in Toowong, which is close enough to Brisbane to feel like home and far enough to still count as a trip.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "2 BR Wickham Apartment",
+    "area": "Wickham, Newcastle",
+    "room": "23224308",
+    "details": "Apartment · New build",
+    "tip": "Ask which side faces the rail yards. Wickham is changing faster than the listing photos.",
+    "cities": [
+     "Newcastle"
+    ],
+    "country": "Australia"
+   },
+   {
+    "name": "Modern Two Bedrooms+Study Apartment",
+    "area": "Toowong, Brisbane",
+    "room": "12545416",
+    "details": "Apartment · Two bathrooms",
+    "tip": "Check the parking height if you’re driving anything with a roof box.",
+    "cities": [
+     "Brisbane"
+    ],
+    "country": "Australia"
+   }
+  ],
+  "stops": {
+   "Australia": [
+    "Newcastle",
+    "Wickham",
+    "Brisbane",
+    "Toowong"
+   ]
+  }
+ },
+ {
   "date": "201905",
   "country": "Australia",
   "place": "Brisbane",
@@ -2460,6 +2907,72 @@ const guides=[
   ]
  },
  {
+  "date": "201905",
+  "country": "Australia",
+  "place": "Collins Street, Melbourne",
+  "title": "Top floor opposite the Town Hall",
+  "h": "Boutique Top Floor 1920s Apartment in City’s Heart",
+  "hd": "A 1920s top-floor flat opposite the Town Hall, at the corner of Collins and Swanston.",
+  "f": "Pellegrini’s Espresso Bar",
+  "fd": "Sit at the counter, order the spaghetti and don’t ask for the menu.",
+  "a": "Hosier Lane",
+  "ad": "Go early before the tour groups and see what’s been painted over since last time.",
+  "t": "How many flights to the top floor?",
+  "body": "The apartment was so central that the trams were part of the furniture.¶We walked everywhere for three days and never once needed to know where we were going.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "Boutique Top Floor 1920s Apartment in City’s Heart",
+    "area": "Collins Street, Melbourne",
+    "room": "31323561",
+    "details": "Apartment · 1920s building",
+    "tip": "There’s no better location. There are also stairs. Ask about both.",
+    "cities": [
+     "Melbourne"
+    ],
+    "country": "Australia"
+   }
+  ],
+  "stops": {
+   "Australia": [
+    "Melbourne"
+   ]
+  }
+ },
+ {
+  "date": "201905",
+  "country": "Germany",
+  "place": "Munich",
+  "title": "A cosy apartment in May",
+  "h": "Cosy Apartment",
+  "hd": "One room, well equipped and close to the U-Bahn.",
+  "f": "Viktualienmarkt",
+  "fd": "Graze the stalls for lunch and finish with a beer under the maypole.",
+  "a": "Englischer Garten",
+  "ad": "Walk up to the Eisbach to watch the river surfers, then on to the Chinese Tower.",
+  "t": "Is there somewhere to leave luggage after check-out?",
+  "body": "The listing said cosy. Germans are precise people.¶Outside it was May and the beer gardens had opened, so we spent very little time testing the cosiness.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "Cosy Apartment",
+    "area": "Munich",
+    "room": "8121588",
+    "details": "Apartment · One room",
+    "tip": "Thirty square metres is exactly what it sounds like. Pack accordingly.",
+    "cities": [
+     "Munich"
+    ],
+    "country": "Germany"
+   }
+  ],
+  "stops": {
+   "Germany": [
+    "Munich"
+   ]
+  }
+ },
+ {
   "date": "201904",
   "country": "Australia",
   "place": "Gold Coast",
@@ -2481,7 +2994,66 @@ const guides=[
   "photos": [
    362,
    363
+  ],
+  "stays": [
+   {
+    "name": "Stunning Ocean View from 34th Floor",
+    "area": "Surfers Paradise, Gold Coast",
+    "room": "31475418",
+    "details": "Apartment · 34th floor",
+    "tip": "The view is the point. Ask about the lift wait at check-out time.",
+    "cities": [
+     "Gold Coast"
+    ],
+    "country": "Australia"
+   }
   ]
+ },
+ {
+  "date": "201904",
+  "country": "Australia",
+  "place": "Gympie & Armidale",
+  "title": "Easter in two country towns",
+  "h": "Nest Cottage 2",
+  "hd": "One of a pair of three-bedroom cottages within walking distance of the Armidale CBD.",
+  "f": "New England Brewing Co., Uralla",
+  "fd": "Stop on the way in for a beer and a toasted sandwich.",
+  "a": "Mary Street, Gympie",
+  "ad": "Walk the old gold-rush main street and count the verandahs.",
+  "t": "Is the cottage pet friendly, and does that include the cat?",
+  "body": "Easter started in a 1950s Queenslander in Gympie with high ceilings and a very fresh coat of paint.¶It ended in Armidale, where the leaves were starting to turn and I wore every jumper I’d packed.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "McLeod’s Cottage",
+    "area": "Gympie, Queensland",
+    "room": "33785061",
+    "details": "Queenslander · 1950s",
+    "tip": "Ask whether the ceiling fans work in every room. April in Gympie isn’t autumn yet.",
+    "cities": [
+     "Gympie"
+    ],
+    "country": "Australia"
+   },
+   {
+    "name": "Nest Cottage 2",
+    "area": "Armidale, NSW",
+    "room": "10365938",
+    "details": "Cottage · Walk to town",
+    "tip": "There are two cottages side by side. Book both if you’re bringing family.",
+    "cities": [
+     "Armidale"
+    ],
+    "country": "Australia"
+   }
+  ],
+  "stops": {
+   "Australia": [
+    "Gympie",
+    "Armidale",
+    "Uralla"
+   ]
+  }
  },
  {
   "date": "201903",
@@ -2540,6 +3112,40 @@ const guides=[
   ]
  },
  {
+  "date": "201901",
+  "country": "Australia",
+  "place": "Noosaville",
+  "title": "A townhouse on the river",
+  "h": "Noosa River townhouse",
+  "hd": "A self-contained townhouse thirty seconds from the river.",
+  "f": "Noosa Boathouse",
+  "fd": "Eat upstairs on the floating restaurant and watch the paddleboarders fall in.",
+  "a": "Noosa Everglades",
+  "ad": "Take a boat up the river into the everglades and keep your hands inside.",
+  "t": "Is it the same townhouse as the photos, or one of several?",
+  "body": "We booked the budget option. It had the same river as everyone else.¶We spent most of the weekend watching other people’s holidays drift past on hired boats.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "2 Bedroom (Budget) townhouse, Noosa River",
+    "area": "Noosaville, Queensland",
+    "room": "23768939",
+    "details": "Townhouse · Riverfront",
+    "tip": "It says budget. The river view doesn’t know that.",
+    "cities": [
+     "Noosaville"
+    ],
+    "country": "Australia"
+   }
+  ],
+  "stops": {
+   "Australia": [
+    "Noosa",
+    "Noosaville"
+   ]
+  }
+ },
+ {
   "date": "201812",
   "country": "Australia",
   "place": "Balmain, Sydney",
@@ -2563,6 +3169,17 @@ const guides=[
     "cities": [
      "Sydney",
      "Balmain"
+    ],
+    "country": "Australia"
+   },
+   {
+    "name": "Lovely Balmain Terrace near Ferry",
+    "area": "Balmain, Sydney",
+    "room": "6939964",
+    "details": "Terrace · Two bedrooms",
+    "tip": "Two minutes to the ferry. Take it to the city instead of driving.",
+    "cities": [
+     "Sydney"
     ],
     "country": "Australia"
    }
@@ -2690,6 +3307,30 @@ const guides=[
   "photos": [
    376,
    377
+  ],
+  "stays": [
+   {
+    "name": "The Lion Cottage",
+    "area": "Adelaide",
+    "room": "1646927",
+    "details": "Cottage · Old-fashioned",
+    "tip": "Like visiting your grandmother, in the best way.",
+    "cities": [
+     "Adelaide"
+    ],
+    "country": "Australia"
+   },
+   {
+    "name": "The Manager’s Residence",
+    "area": "Armidale, NSW",
+    "room": "13416564",
+    "details": "Apartment · CBD",
+    "tip": "Fireplaces and polished floors in the middle of town.",
+    "cities": [
+     "Armidale"
+    ],
+    "country": "Australia"
+   }
   ]
  },
  {
@@ -2714,7 +3355,53 @@ const guides=[
   "photos": [
    378,
    379
+  ],
+  "stays": [
+   {
+    "name": "Entire Home 5 Rooms Chinatown",
+    "area": "Chinatown, Singapore",
+    "room": "15946383",
+    "details": "Apartment · Five bedrooms",
+    "tip": "Right in Chinatown. Check the bathroom arrangements for a big group.",
+    "cities": [
+     "Singapore"
+    ],
+    "country": "Singapore"
+   }
   ]
+ },
+ {
+  "date": "201807",
+  "country": "Australia",
+  "place": "Point Lookout",
+  "title": "Whales from the deck",
+  "h": "Beach Boys Pet Friendly House",
+  "hd": "A three-bedroom house with a big deck, a good kitchen and room for the dog.",
+  "f": "The Point Restaurant",
+  "fd": "Book a window table for lunch and keep one eye on the water.",
+  "a": "North Gorge Walk",
+  "ad": "In July the humpbacks go past close to the headland. Bring binoculars and patience.",
+  "t": "Does the ferry booking include the car, or is that separate?",
+  "body": "We went to Straddie in July for the whales. The whales went past in July for us.¶I counted eleven from the deck. Viv counted two hundred, but she was counting waves.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "Beach Boys Pet Friendly House",
+    "area": "Point Lookout, Queensland",
+    "room": "11909759",
+    "details": "House · Three bedrooms",
+    "tip": "Ask if the deck faces the ocean. In July it’s the best seat for the whales.",
+    "cities": [
+     "Point Lookout"
+    ],
+    "country": "Australia"
+   }
+  ],
+  "stops": {
+   "Australia": [
+    "Point Lookout"
+   ]
+  }
  },
  {
   "date": "201806",
@@ -2786,6 +3473,17 @@ const guides=[
     "room": "6947055",
     "details": "July visit · Loft",
     "tip": "Ask which floor the bathroom is on. You’ll find out how much that matters on the first night with a baby.",
+    "cities": [
+     "Sydney"
+    ],
+    "country": "Australia"
+   },
+   {
+    "name": "Bustling Darlinghurst Apt",
+    "area": "Darlinghurst, Sydney",
+    "room": "18556999",
+    "details": "Apartment · Stanley Street",
+    "tip": "On the corner of Stanley and Crown. Lively at night.",
     "cities": [
      "Sydney"
     ],
@@ -2952,6 +3650,19 @@ const guides=[
   "photos": [
    392,
    393
+  ],
+  "stays": [
+   {
+    "name": "Tamarind Condominium",
+    "area": "Sentul East, Kuala Lumpur",
+    "room": "19613464",
+    "details": "Condo · Three bedrooms",
+    "tip": "Five kilometres from KLCC. Grab is easier than the trains from here.",
+    "cities": [
+     "Kuala Lumpur"
+    ],
+    "country": "Malaysia"
+   }
   ]
  },
  {
@@ -2978,6 +3689,53 @@ const guides=[
   ]
  },
  {
+  "date": "201709",
+  "country": "Netherlands & United Kingdom",
+  "place": "Amsterdam & London",
+  "title": "A studio near De Hallen, a flat in Notting Hill",
+  "h": "Delightful Notting Hill flat",
+  "hd": "A two-bedroom maisonette near Portobello Road with a big kitchen.",
+  "f": "Foodhallen, De Hallen",
+  "fd": "An old tram depot full of food stalls a few minutes from the studio.",
+  "a": "Portobello Road Market",
+  "ad": "Saturday is antiques and crowds. Friday is easier.",
+  "t": "How steep are the stairs to the studio?",
+  "body": "In Amsterdam the studio stairs were so steep I carried the suitcase up backwards.¶In London we lived in Notting Hill for a week and nobody once fell in love with us in a bookshop.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "Cozy modern studio with balcony",
+    "area": "Oud-West, Amsterdam",
+    "room": "10360317",
+    "details": "Room · Balcony",
+    "tip": "Ask about the stairs. Dutch staircases are basically ladders with ambition.",
+    "cities": [
+     "Amsterdam"
+    ],
+    "country": "Netherlands"
+   },
+   {
+    "name": "Delightful Notting Hill flat",
+    "area": "Notting Hill, London",
+    "room": "3565491",
+    "details": "Maisonette · Near Portobello",
+    "tip": "Go on a weekday if you want to see the market rather than the people seeing the market.",
+    "cities": [
+     "London"
+    ],
+    "country": "United Kingdom"
+   }
+  ],
+  "stops": {
+   "Netherlands": [
+    "Amsterdam"
+   ],
+   "United Kingdom": [
+    "London"
+   ]
+  }
+ },
+ {
   "date": "201707",
   "country": "New Caledonia",
   "place": "Nouméa & the Isle of Pines",
@@ -3000,7 +3758,53 @@ const guides=[
   "photos": [
    395,
    396
+  ],
+  "stays": [
+   {
+    "name": "Surreal Bayview Flat",
+    "area": "Nouméa",
+    "room": "18945503",
+    "details": "Apartment · Bay view",
+    "tip": "Two big bedrooms, each with its own bathroom.",
+    "cities": [
+     "Nouméa"
+    ],
+    "country": "New Caledonia"
+   }
   ]
+ },
+ {
+  "date": "201707",
+  "country": "United States",
+  "place": "The Mission, San Francisco",
+  "title": "A sunny house in the Mission",
+  "h": "Gorgeous Mission House!",
+  "hd": "A light-filled renovated flat in the Mission with the exclamation mark included.",
+  "f": "Tartine Bakery",
+  "fd": "The morning bun is worth the queue. The queue is long.",
+  "a": "Dolores Park",
+  "ad": "Take a picnic up the hill and look back over the city.",
+  "t": "Is street parking permit only?",
+  "body": "Everyone warns you about San Francisco in July. In the Mission it was warm, sunny and full of burritos.¶We went back across town to the fog once, to check it was still there.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "Gorgeous Mission House!",
+    "area": "Mission District, San Francisco",
+    "room": "1211904",
+    "details": "Apartment · Renovated",
+    "tip": "The fog stays west. The Mission is where the sun lives.",
+    "cities": [
+     "San Francisco"
+    ],
+    "country": "United States"
+   }
+  ],
+  "stops": {
+   "United States": [
+    "San Francisco"
+   ]
+  }
  },
  {
   "date": "201706",
@@ -3028,6 +3832,40 @@ const guides=[
    397,
    398
   ]
+ },
+ {
+  "date": "201704",
+  "country": "Australia",
+  "place": "Perth",
+  "title": "A beachside sanctuary",
+  "h": "Idyllic Beachside Sanctuary",
+  "hd": "A studio with its own entrance at the back of a restored character home near the beach.",
+  "f": "Little Creatures, Fremantle",
+  "fd": "Beer and pizza in the old crocodile farm on the harbour.",
+  "a": "Fremantle Markets",
+  "ad": "Go Friday to Sunday and finish at the Roundhouse to watch the boats.",
+  "t": "Is there a kitchenette or just a kettle?",
+  "body": "Perth in April is still summer pretending to be autumn.¶I spent the weekend walking from the studio to the sea and back again, which was the whole plan.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "Idyllic Beachside Sanctuary",
+    "area": "Perth",
+    "room": "12326677",
+    "details": "Guest suite · Character home",
+    "tip": "Private entrance, so arrival time doesn’t matter. Confirm the key arrangement anyway.",
+    "cities": [
+     "Perth"
+    ],
+    "country": "Australia"
+   }
+  ],
+  "stops": {
+   "Australia": [
+    "Perth",
+    "Fremantle"
+   ]
+  }
  },
  {
   "date": "201702",
@@ -3070,6 +3908,39 @@ const guides=[
   ]
  },
  {
+  "date": "201702",
+  "country": "Australia",
+  "place": "New Brighton",
+  "title": "A house with a magnesium pool",
+  "h": "Large home with infrared sauna and magnesium pool",
+  "hd": "A four-bedroom family home with a ten-metre pool and the ocean audible from the deck.",
+  "f": "Mullumbimby Farmers Market",
+  "fd": "Friday morning at the showground. Bring a bag and come back with more than fits in it.",
+  "a": "New Brighton beach",
+  "ad": "Walk to the river mouth at Brunswick Heads and back.",
+  "t": "Is the sauna included, or is it extra?",
+  "body": "The listing had an infrared sauna, a magnesium pool and an ocean. In February we only needed two of them.¶I never found out what an infrared sauna does. It looked very healthy from the pool.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "Large home with infrared sauna and magnesium pool",
+    "area": "New Brighton, NSW",
+    "room": "16099217",
+    "details": "House · Four bedrooms",
+    "tip": "The pool isn’t heated. In February that’s the point.",
+    "cities": [
+     "New Brighton"
+    ],
+    "country": "Australia"
+   }
+  ],
+  "stops": {
+   "Australia": [
+    "New Brighton"
+   ]
+  }
+ },
+ {
   "date": "201701",
   "country": "United Kingdom & China",
   "place": "Surrey to Norfolk via Shanghai",
@@ -3100,6 +3971,39 @@ const guides=[
    401,
    402
   ]
+ },
+ {
+  "date": "201701",
+  "country": "Australia",
+  "place": "Mullumbimby",
+  "title": "Seeta’s cottage",
+  "h": "Seeta’s Cosy Cottage Apartment",
+  "hd": "A self-contained one-bedroom cottage at the back of a house in Mullumbimby.",
+  "f": "Mullumbimby Farmers Market",
+  "fd": "Friday mornings. The coffee is good and the dreadlocks are better.",
+  "a": "Crystal Castle",
+  "ad": "Drive up into the hills to the gardens and the very large crystals.",
+  "t": "Is there air conditioning or just ceiling fans?",
+  "body": "One night in Mullum on Australia Day, which in Mullum isn’t really a thing.¶We found a drum circle instead. It was more fun than a barbecue.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "Seeta’s Cosy Cottage Apartment",
+    "area": "Mullumbimby, NSW",
+    "room": "731468",
+    "details": "Cottage · One bedroom",
+    "tip": "It’s attached to the back of the house. Ask about the garden gate.",
+    "cities": [
+     "Mullumbimby"
+    ],
+    "country": "Australia"
+   }
+  ],
+  "stops": {
+   "Australia": [
+    "Mullumbimby"
+   ]
+  }
  },
  {
   "date": "201612",
@@ -3148,6 +4052,39 @@ const guides=[
    405,
    406
   ]
+ },
+ {
+  "date": "201611",
+  "country": "Italy",
+  "place": "Treviso",
+  "title": "An island in the Cagnan Grando",
+  "h": "Via Trevisi Apartments",
+  "hd": "An apartment on the little island in the river where the fish market has been since 1854.",
+  "f": "The Pescheria, Treviso",
+  "fd": "The fish market on its own island. Have a spritz at the bar beside it afterwards.",
+  "a": "The canals of Treviso",
+  "ad": "Walk the river channels and the old walls in a loop. It’s the Venice nobody photographs.",
+  "t": "How far is it from the train station with luggage?",
+  "body": "One night in Treviso, which is where the cheap flights to Venice actually land.¶I liked it better than Venice. Don’t tell Venice.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "Via Trevisi Apartments",
+    "area": "Treviso",
+    "room": "15545463",
+    "details": "Apartment · Historic centre",
+    "tip": "Right by the fish market. Ask whether that means early mornings.",
+    "cities": [
+     "Treviso"
+    ],
+    "country": "Italy"
+   }
+  ],
+  "stops": {
+   "Italy": [
+    "Treviso"
+   ]
+  }
  },
  {
   "date": "201609",
@@ -3202,6 +4139,86 @@ const guides=[
   ]
  },
  {
+  "date": "201606",
+  "country": "Germany & France",
+  "place": "Munich & Paris",
+  "title": "Maxvorstadt to the eleventh",
+  "h": "Duplex with a long balcony on a quiet square",
+  "hd": "A sunny duplex in the eleventh with three balconies over Square Gardette.",
+  "f": "Augustiner-Keller, Munich",
+  "fd": "The beer garden under the chestnut trees. Bring your own pretzel if you must, but don’t.",
+  "a": "Canal Saint-Martin",
+  "ad": "Walk up from the eleventh on a summer evening and join everyone sitting on the edge.",
+  "t": "Is there a lift to the duplex?",
+  "body": "Late June in Munich and Paris is the best idea I have ever had, along with everyone else in Europe.¶In Paris we ate dinner on the balcony every night and pretended we lived there.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "2 room flat in Munich’s Maxvorstadt",
+    "area": "Maxvorstadt, Munich",
+    "room": "5357354",
+    "details": "Apartment · Metro at the door",
+    "tip": "The museums are around the corner. Allow a whole day for the Pinakotheks.",
+    "cities": [
+     "Munich"
+    ],
+    "country": "Germany"
+   },
+   {
+    "name": "Duplex with a long balcony on a quiet square",
+    "area": "11th arrondissement, Paris",
+    "room": "7079360",
+    "details": "Duplex · Square Gardette",
+    "tip": "Three balconies over the square. Ask which bedroom gets the morning sun.",
+    "cities": [
+     "Paris"
+    ],
+    "country": "France"
+   }
+  ],
+  "stops": {
+   "Germany": [
+    "Munich"
+   ],
+   "France": [
+    "Paris"
+   ]
+  }
+ },
+ {
+  "date": "201605",
+  "country": "China",
+  "place": "Huaihai Road, Shanghai",
+  "title": "A big bath on Huaihai Road",
+  "h": "Apt with big bath room and tub on Huaihai Rd",
+  "hd": "A comfortable flat in an old lane neighbourhood, with a bathtub you could swim in.",
+  "f": "Jian Guo 328",
+  "fd": "Shanghainese home cooking. Order the scallion oil noodles and the braised pork.",
+  "a": "Tianzifang",
+  "ad": "Get lost in the lanes before the shops open, then get lost again after.",
+  "t": "Is the lane entrance easy to find at night?",
+  "body": "I chose the flat for the bath. In Shanghai in May that was a mistake. A cold shower would have been better.¶We spent the evenings walking under the plane trees in the old French Concession instead.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "Apt with big bath room and tub on Huaihai Rd",
+    "area": "Huaihai Road, Shanghai",
+    "room": "12663902",
+    "details": "Apartment · Old neighbourhood",
+    "tip": "The tub is real. Ask whether the hot water is.",
+    "cities": [
+     "Shanghai"
+    ],
+    "country": "China"
+   }
+  ],
+  "stops": {
+   "China": [
+    "Shanghai"
+   ]
+  }
+ },
+ {
   "date": "201604",
   "country": "Laos & Thailand",
   "place": "Bangkok & Luang Prabang",
@@ -3237,6 +4254,17 @@ const guides=[
      "Luang Prabang"
     ],
     "country": "Laos"
+   },
+   {
+    "name": "Private Balcony Room, Mooncome homestay",
+    "area": "Bangkok",
+    "room": "7211855",
+    "details": "Homestay · Ten cats",
+    "tip": "You live with the family and the cats. Mostly the cats.",
+    "cities": [
+     "Bangkok"
+    ],
+    "country": "Thailand"
    }
   ],
   "stops": {
@@ -3294,6 +4322,72 @@ const guides=[
   ]
  },
  {
+  "date": "201602",
+  "country": "Australia",
+  "place": "Byron Bay",
+  "title": "Byron Bliss",
+  "h": "Byron Bliss Studio",
+  "hd": "A self-contained garden flat with its own courtyard.",
+  "f": "The Rails, Jonson Street",
+  "fd": "Live music, cold beer and the best thing to do in Byron.",
+  "a": "Cape Byron Walking Track",
+  "ad": "Go at sunrise and be the first people in Australia to see it.",
+  "t": "Can we leave the car there on the last day?",
+  "body": "Two nights in Byron in February. The studio had a garden and the garden had a hammock.¶We went to The Rails both nights. It is the best thing to do in Byron, and I will not be taking questions.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "Byron Bliss Studio",
+    "area": "Byron Bay, NSW",
+    "room": "5146382",
+    "details": "Garden flat · Private courtyard",
+    "tip": "Forty square metres and a courtyard. Plenty for two.",
+    "cities": [
+     "Byron Bay"
+    ],
+    "country": "Australia"
+   }
+  ],
+  "stops": {
+   "Australia": [
+    "Byron Bay"
+   ]
+  }
+ },
+ {
+  "date": "201512",
+  "country": "China",
+  "place": "Le’an Fang, Shanghai",
+  "title": "A little green bungalow",
+  "h": "“A Little Green”",
+  "hd": "A detached green bungalow with a courtyard and its own cinema, tucked into an old lane off Huaihai Middle Road.",
+  "f": "Jian Guo 328",
+  "fd": "It’s still the place for Shanghainese home cooking in winter.",
+  "a": "Fuxing Park",
+  "ad": "Go in the morning for the tai chi, the ballroom dancing and the card games.",
+  "t": "How warm does the bungalow get in December?",
+  "body": "Our bungalow had its own cinema. We watched one film and then fell asleep, which is what happens at the actual cinema too.¶December in Shanghai is cold, damp and full of dumplings, two of which are good.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "“A Little Green”, a private cinema in the “Nightly Green” shopping street",
+    "area": "Le’an Fang, Huaihai Middle Road, Shanghai",
+    "room": "9034035",
+    "details": "Bungalow · Courtyard",
+    "tip": "It has a projector and a screen. Bring a film.",
+    "cities": [
+     "Shanghai"
+    ],
+    "country": "China"
+   }
+  ],
+  "stops": {
+   "China": [
+    "Shanghai"
+   ]
+  }
+ },
+ {
   "date": "201511",
   "country": "Indonesia",
   "place": "Gili Trawangan",
@@ -3316,7 +4410,76 @@ const guides=[
   "photos": [
    414,
    415
+  ],
+  "stays": [
+   {
+    "name": "Gili T Beachfront Yin 1 Seaview",
+    "area": "Gili Trawangan",
+    "room": "2609362",
+    "details": "Apartment · Beachfront",
+    "tip": "Sunrise over Gili Meno from the bed.",
+    "cities": [
+     "Gili Trawangan"
+    ],
+    "country": "Indonesia"
+   },
+   {
+    "name": "Toraja Bambu 1",
+    "area": "Padang Padang, Uluwatu",
+    "room": "6203786",
+    "details": "Bungalow · Sea view",
+    "tip": "Traditional bungalows over Padang Padang. Lots of steps to the beach.",
+    "cities": [
+     "Uluwatu"
+    ],
+    "country": "Indonesia"
+   }
   ]
+ },
+ {
+  "date": "201511",
+  "country": "Italy",
+  "place": "Venice & Treviso",
+  "title": "An attic in Venice",
+  "h": "La Casetta, Treviso",
+  "hd": "A small flat in the heart of Treviso, five minutes from Piazza dei Signori.",
+  "f": "Cantina Do Mori, Venice",
+  "fd": "One of the oldest bacari. Stand at the bar, eat cicchetti and don’t sit down.",
+  "a": "Piazza dei Signori, Treviso",
+  "ad": "Have an aperitivo under the arches and watch the town walk past.",
+  "t": "How many bridges from the station to the attic?",
+  "body": "One night in an attic in Venice, three bridges and two wrong turns from the station.¶Then three nights in Treviso, where everything was ten minutes away and nothing was underwater.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "Entire home/apt in Venice",
+    "area": "Cannaregio, Venice",
+    "room": "4803002",
+    "details": "Attic · Third floor",
+    "tip": "Halfway between the station and the Rialto. Halfway is still a lot of bridges with a suitcase.",
+    "cities": [
+     "Venice"
+    ],
+    "country": "Italy"
+   },
+   {
+    "name": "La Casetta, city near Venice",
+    "area": "Treviso",
+    "room": "8451995",
+    "details": "Flat · Historic centre",
+    "tip": "Ten minutes’ walk from the station. Easier than any Venice arrival.",
+    "cities": [
+     "Treviso"
+    ],
+    "country": "Italy"
+   }
+  ],
+  "stops": {
+   "Italy": [
+    "Venice",
+    "Treviso"
+   ]
+  }
  },
  {
   "date": "201509",
@@ -3392,6 +4555,39 @@ const guides=[
    418,
    419
   ]
+ },
+ {
+  "date": "201508",
+  "country": "Australia",
+  "place": "Adelaide",
+  "title": "Tango",
+  "h": "Tango...it takes 2",
+  "hd": "A character cottage on the eastern side of the Adelaide CBD.",
+  "f": "Adelaide Central Market",
+  "fd": "Go on Saturday morning and eat your way from one end to the other.",
+  "a": "Adelaide Botanic Garden",
+  "ad": "Walk through to the Palm House and the Bicentennial Conservatory.",
+  "t": "Is there off-street parking?",
+  "body": "Two nights in Adelaide in August, in a cottage called Tango.¶It takes two. There were two of us. The listing was right about everything.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "Tango...it takes 2",
+    "area": "Adelaide",
+    "room": "3846456",
+    "details": "Cottage · East End",
+    "tip": "Full of character, as they say. Ask how much of it creaks.",
+    "cities": [
+     "Adelaide"
+    ],
+    "country": "Australia"
+   }
+  ],
+  "stops": {
+   "Australia": [
+    "Adelaide"
+   ]
+  }
  },
  {
   "date": "201506",
@@ -3490,6 +4686,39 @@ const guides=[
    425,
    426
   ]
+ },
+ {
+  "date": "201411",
+  "country": "Australia",
+  "place": "Hobart",
+  "title": "Ashley Court",
+  "h": "Ashley Court 3",
+  "hd": "A warm, spacious apartment that gets the morning sun.",
+  "f": "Salamanca Market",
+  "fd": "Saturday morning. Eat a scallop pie and buy a Huon pine chopping board you don’t need.",
+  "a": "kunanyi/Mount Wellington",
+  "ad": "Drive to the summit for the view, and bring a coat even in November.",
+  "t": "Is it walking distance to Salamanca?",
+  "body": "Hobart in November. Warm in the apartment and four seasons on the mountain.¶We went to the market on Saturday and came home with a chopping board.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "Ashley Court 3",
+    "area": "Hobart",
+    "room": "421609",
+    "details": "Apartment · Morning sun",
+    "tip": "There are three apartments. If one is booked, ask about the others.",
+    "cities": [
+     "Hobart"
+    ],
+    "country": "Australia"
+   }
+  ],
+  "stops": {
+   "Australia": [
+    "Hobart"
+   ]
+  }
  },
  {
   "date": "201308",
