@@ -4536,7 +4536,7 @@ const guides=[
    {
     "name": "Classic Mullumbimby Home",
     "area": "Mullumbimby, NSW",
-    "room": "17401689",
+    "room": "",
     "details": "Whole house",
     "tip": "I’d take a house with enough room for everyone to have dinner inside if the weather turns.",
     "cities": [
