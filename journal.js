@@ -375,7 +375,9 @@ const captions={27:'The view across the water in the Galápagos',38:'Nicola and 
  481:'Feeding a kangaroo at Bonorong',
  482:'Brunch at Cafe 63, Indooroopilly'
 }
-const direct={0:[['Casa Blanca','Casa Blanca San Cristobal Galapagos'],['Casa Opuntia','Casa Opuntia San Cristobal Galapagos'],['Española','Isla Española Galapagos']],1:[['Angermeyer Waterfront Inn','https://angermeyerwaterfrontinn.com/'],['Los Gemelos','Los Gemelos Galapagos']],3:[['Casa del Sol rooms','https://www.casadelsolhotels.com/rooms'],['El Albergue dining','https://en.elalbergue.com/food-beverages/']],4:[['Isolina','https://www.isolina.pe/']],11:[['Kurrawa dining','https://www.kurrawasurf.com.au/bar-and-bistro']]}
+const directBy={'202612|San Cristóbal':[['Casa Blanca','Casa Blanca San Cristobal Galapagos'],['Casa Opuntia','Casa Opuntia San Cristobal Galapagos'],['Española','Isla Española Galapagos']],'202612|Santa Cruz':[['Angermeyer Waterfront Inn','https://angermeyerwaterfrontinn.com/'],['Los Gemelos','Los Gemelos Galapagos']],'202612|Ollantaytambo & Machu Picchu':[['Casa del Sol rooms','https://www.casadelsolhotels.com/rooms'],['El Albergue dining','https://en.elalbergue.com/food-beverages/']],'202612|Lima':[['Isolina','https://www.isolina.pe/']],'202609|Gold Coast':[['Kurrawa dining','https://www.kurrawasurf.com.au/bar-and-bistro']]}
+const gi=k=>guides.findIndex(g=>g.date+'|'+g.place===k)
+const direct={};for(const k in directBy)direct[gi(k)]=directBy[k]
 const nation=$('#nation'),year=$('#year'),query=$('#query'),list=$('#list'),clear=$('#clear')
 const months='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')
 const when=g=>(g.date.length>4?months[Number(g.date.slice(4))-1]+' ':'')+g.date.slice(0,4)
@@ -512,7 +514,7 @@ nation.onchange=()=>{
 }
 year.onchange=query.oninput=()=>listing()
 document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>choose(b.dataset.mode))
-const feature=[[0,'San Cristóbal, Galápagos','Three hotels worth a look and one question to ask about the sea lions.'],[3,'Machu Picchu, Peru','Where to sleep before an early start and where to have lunch before the train.'],[2,'Quito, Ecuador','A room in the old town, potato soup and a market selling second-hand number plates.']]
+const feature=[[gi('202612|San Cristóbal'),'San Cristóbal, Galápagos','Three hotels worth a look and one question to ask about the sea lions.'],[gi('202612|Ollantaytambo & Machu Picchu'),'Machu Picchu, Peru','Where to sleep before an early start and where to have lunch before the train.'],[gi('202612|Quito'),'Quito, Ecuador','A room in the old town, potato soup and a market selling second-hand number plates.']]
 $('#featured').innerHTML=feature.map(([i,label,line])=>{
  const g=guides[i],p=g.photos[0]
  return `<button class="card" onclick="story(${i})"><img alt="${captions[p]}" src="photos/${p}.webp" style="object-position:center ${p===61?'39%':p===76?'42%':'50%'}"><small>${label}</small><h3>${g.title}</h3><p>${line}</p></button>`
