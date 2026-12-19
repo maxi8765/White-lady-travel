@@ -372,7 +372,8 @@ const captions={27:'The view across the water in the Galápagos',38:'Nicola and 
  478:'Cycling through the Park Lands',
  479:'In the Adelaide Zoo',
  480:'A koala at Bonorong',
- 481:'Feeding a kangaroo at Bonorong'
+ 481:'Feeding a kangaroo at Bonorong',
+ 482:'Brunch at Cafe 63, Indooroopilly'
 }
 const direct={0:[['Casa Blanca','Casa Blanca San Cristobal Galapagos'],['Casa Opuntia','Casa Opuntia San Cristobal Galapagos'],['Española','Isla Española Galapagos']],1:[['Angermeyer Waterfront Inn','https://angermeyerwaterfrontinn.com/'],['Los Gemelos','Los Gemelos Galapagos']],3:[['Casa del Sol rooms','https://www.casadelsolhotels.com/rooms'],['El Albergue dining','https://en.elalbergue.com/food-beverages/']],4:[['Isolina','https://www.isolina.pe/']],11:[['Kurrawa dining','https://www.kurrawasurf.com.au/bar-and-bistro']]}
 const nation=$('#nation'),year=$('#year'),query=$('#query'),list=$('#list'),clear=$('#clear')
@@ -609,7 +610,7 @@ function showMap(key){
  if(!mapReady){
   mapReady=new Promise((resolve,reject)=>{
    const lib=document.createElement('script')
-   lib.src='atlas.js?v=10'
+   lib.src='atlas.js?v=11'
    lib.onload=resolve
    lib.onerror=reject
    document.head.appendChild(lib)

@@ -165,6 +165,30 @@ const guides=[
   }
  },
  {
+  "date": "202612",
+  "country": "Australia",
+  "place": "Indooroopilly",
+  "title": "Brunch for six at Cafe 63",
+  "h": "",
+  "hd": "",
+  "f": "Cafe 63, Indooroopilly",
+  "fd": "Big breakfasts, a long menu and tables that fit the whole family. Ask for one inside if the afternoon storm is coming.",
+  "a": "Indooroopilly Shopping Centre",
+  "ad": "Walk it off afterwards. In December allow extra time, because so has everyone else.",
+  "t": "",
+  "body": "The Saturday before Christmas, with everyone home at once. We got a table for six without a booking, which in December counts as a travel win.¶The plates came back empty. The teenagers had opinions on the menu. Viv had opinions on his phone.",
+  "comic": null,
+  "stops": {
+   "Australia": [
+    "Brisbane",
+    "Indooroopilly"
+   ]
+  },
+  "photos": [
+   482
+  ]
+ },
+ {
   "date": "202611",
   "country": "Chile",
   "place": "Santiago",
