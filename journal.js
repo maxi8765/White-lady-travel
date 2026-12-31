@@ -373,7 +373,8 @@ const captions={27:'The view across the water in the Galápagos',38:'Nicola and 
  479:'In the Adelaide Zoo',
  480:'A koala at Bonorong',
  481:'Feeding a kangaroo at Bonorong',
- 482:'Brunch at Cafe 63, Indooroopilly'
+ 482:'Brunch at Cafe 63, Indooroopilly',
+ 483:'Drinks on the verandah, Pomona'
 }
 const directBy={'202612|San Cristóbal':[['Casa Blanca','Casa Blanca San Cristobal Galapagos'],['Casa Opuntia','Casa Opuntia San Cristobal Galapagos'],['Española','Isla Española Galapagos']],'202612|Santa Cruz':[['Angermeyer Waterfront Inn','https://angermeyerwaterfrontinn.com/'],['Los Gemelos','Los Gemelos Galapagos']],'202612|Ollantaytambo & Machu Picchu':[['Casa del Sol rooms','https://www.casadelsolhotels.com/rooms'],['El Albergue dining','https://en.elalbergue.com/food-beverages/']],'202612|Lima':[['Isolina','https://www.isolina.pe/']],'202609|Gold Coast':[['Kurrawa dining','https://www.kurrawasurf.com.au/bar-and-bistro']]}
 const gi=k=>guides.findIndex(g=>g.date+'|'+g.place===k)
@@ -612,7 +613,7 @@ function showMap(key){
  if(!mapReady){
   mapReady=new Promise((resolve,reject)=>{
    const lib=document.createElement('script')
-   lib.src='atlas.js?v=11'
+   lib.src='atlas.js?v=12'
    lib.onload=resolve
    lib.onerror=reject
    document.head.appendChild(lib)

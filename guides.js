@@ -2,6 +2,42 @@ const guides=[
  {
   "date": "202612",
   "country": "Australia",
+  "place": "Pomona",
+  "title": "Seeing out the year on the verandah",
+  "h": "A Queenslander on Louis Bazzo Drive, Pomona",
+  "hd": "A big wraparound verandah looking over lawn and rainforest, with room for the whole family and the chairs to match.",
+  "f": "The Pomona Hotel",
+  "fd": "The old country pub in the middle of town. Go for a counter meal and a cold one after the walk.",
+  "a": "Mount Cooroora",
+  "ad": "Climb it in the cool of the morning. The view goes all the way to the coast, and the King of the Mountain runners do it in about 25 minutes, which is not the point.",
+  "t": "Is the verandah screened, and how much rain does the lawn take before the drive gets soft?",
+  "body": "Three days in Pomona to see out the year. We spent most of them on the verandah, which was the plan.¶The rain came and went, the lawn stayed green and the conversation never stopped. By the last evening the Hawaiian shirts were out, which in our family is how you know it’s New Year’s Eve.",
+  "comic": null,
+  "stays": [
+   {
+    "name": "Queenslander on Louis Bazzo Drive",
+    "area": "Pomona, Noosa hinterland",
+    "room": "",
+    "details": "Whole house · Wraparound verandah",
+    "tip": "Bring a book. You won’t read it, but it’s nice to have on the verandah.",
+    "cities": [
+     "Pomona"
+    ],
+    "country": "Australia"
+   }
+  ],
+  "stops": {
+   "Australia": [
+    "Pomona"
+   ]
+  },
+  "photos": [
+   483
+  ]
+ },
+ {
+  "date": "202612",
+  "country": "Australia",
   "place": "Indooroopilly",
   "title": "Brunch for six at Cafe 63",
   "h": "",
