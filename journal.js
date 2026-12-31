@@ -515,10 +515,11 @@ nation.onchange=()=>{
 }
 year.onchange=query.oninput=()=>listing()
 document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>choose(b.dataset.mode))
-const feature=[[gi('202612|San Cristóbal'),'San Cristóbal, Galápagos','Three hotels worth a look and one question to ask about the sea lions.'],[gi('202612|Ollantaytambo & Machu Picchu'),'Machu Picchu, Peru','Where to sleep before an early start and where to have lunch before the train.'],[gi('202612|Quito'),'Quito, Ecuador','A room in the old town, potato soup and a market selling second-hand number plates.']]
-$('#featured').innerHTML=feature.map(([i,label,line])=>{
- const g=guides[i],p=g.photos[0]
- return `<button class="card" onclick="story(${i})"><img alt="${captions[p]}" src="photos/${p}.webp" style="object-position:center ${p===61?'39%':p===76?'42%':'50%'}"><small>${label}</small><h3>${g.title}</h3><p>${line}</p></button>`
+const latestOrder=guides.map((g,i)=>i).sort((a,b)=>(guides[b].date.slice(0,4)+(guides[b].date.slice(4,6)||'00')).localeCompare(guides[a].date.slice(0,4)+(guides[a].date.slice(4,6)||'00'))||a-b)
+$('#featured').innerHTML=latestOrder.filter(i=>(guides[i].photos||[]).length).slice(0,3).map(i=>{
+ const g=guides[i],p=g.photos[0],line=((g.body||'').split('¶')[0]||'').replace(/<[^>]+>/g,'')
+ const label=g.place+(g.country&&g.country!==g.place?', '+g.country:'')
+ return `<button class="card" onclick="story(${i})"><img alt="${captions[p]||''}" src="photos/${p}.webp" style="object-position:center ${p===61?'39%':p===76?'42%':'50%'}"><small>${label}</small><h3>${g.title}</h3><p>${line}</p></button>`
 }).join('')
 function mapTo(q){return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q)}
 function link(text,url){return `<a href="${url.startsWith('https://')?url:mapTo(url)}" target="_blank" rel="noopener noreferrer">${text}</a>`}
